@@ -1,0 +1,75 @@
+<!-- Baseline Reference: Precision Dark Developer SaaS -->
+<section class="dp-hero">
+  <div class="dp-container">
+    <span class="dp-pill">RELEASE 2.4 · SUB-MILLISECOND TRACING</span>
+    <h1 class="dp-title">Built for systems that cannot stall.</h1>
+    <p class="dp-subtitle">
+      Inspect every distributed span, isolate P99 tail latency, and ship deterministic fixes from a keyboard-first obsidian workbench.
+    </p>
+    <div class="dp-actions">
+      <a href="#start" class="dp-btn-primary">Start tracing</a>
+      <code class="dp-cmd">npx @kinetix/cli init</code>
+    </div>
+  </div>
+</section>
+
+<style>
+  .dp-hero {
+    color-scheme: only dark;
+    background-color: var(--color-bg, #09090b);
+    background-image: var(--glow-top, radial-gradient(60% 45% at 50% 0%, rgba(56, 189, 248, 0.12), transparent 70%));
+    color: var(--color-text, #fafafa);
+    padding: clamp(5rem, 9vw, 8rem) 1.5rem;
+    text-align: center;
+    font-family: var(--font-body, system-ui, sans-serif);
+  }
+  .dp-container { max-width: var(--container-max, 1140px); margin: 0 auto; }
+  .dp-pill {
+    display: inline-block;
+    font-family: var(--font-mono, monospace);
+    font-size: 0.75rem;
+    color: var(--color-accent, #38bdf8);
+    border: 1px solid var(--color-border, rgba(255, 255, 255, 0.08));
+    background: var(--color-surface, #121216);
+    padding: 0.375rem 0.75rem;
+    border-radius: var(--radius-pill, 9999px);
+    margin-bottom: 1.5rem;
+  }
+  .dp-title {
+    font-size: var(--text-hero, clamp(2.5rem, 5.2vw, 4.25rem));
+    font-weight: 600;
+    letter-spacing: var(--tracking-tight, -0.03em);
+    line-height: var(--leading-display, 1.08);
+    max-width: 15ch;
+    margin: 0 auto 1.25rem;
+  }
+  .dp-subtitle {
+    color: var(--color-text-muted, #a1a1aa);
+    line-height: var(--leading-body, 1.6);
+    max-width: 56ch;
+    margin: 0 auto 2rem;
+  }
+  .dp-actions {
+    display: inline-flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.75rem;
+  }
+  .dp-btn-primary {
+    background: var(--color-text, #fafafa);
+    color: var(--color-on-accent, #09090b);
+    padding: 0.75rem 1.25rem;
+    border-radius: var(--radius-button, 8px);
+    font-weight: 600;
+    text-decoration: none;
+  }
+  .dp-cmd {
+    font-family: var(--font-mono, monospace);
+    font-size: 0.875rem;
+    background: var(--color-surface, #121216);
+    border: 1px solid var(--color-border, rgba(255, 255, 255, 0.08));
+    color: var(--color-text-muted, #a1a1aa);
+    padding: 0.75rem 1rem;
+    border-radius: var(--radius-button, 8px);
+  }
+</style>

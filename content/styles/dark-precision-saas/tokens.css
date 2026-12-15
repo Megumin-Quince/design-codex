@@ -1,0 +1,52 @@
+:root {
+  /* Obsidian Surfaces */
+  --color-bg: #09090b;
+  --color-surface: #121216;
+  --color-surface-elevated: #18181d;
+  --color-surface-glass: rgba(18, 18, 22, 0.72);
+
+  /* High-Contrast Typography & Hairlines */
+  --color-text: #fafafa;
+  --color-text-muted: #a1a1aa;
+  --color-text-subtle: #71717a;
+  --color-border: rgba(255, 255, 255, 0.08);
+  --color-border-hover: rgba(255, 255, 255, 0.18);
+
+  /* Technical Accent */
+  --color-accent: #38bdf8;
+  --color-accent-hover: #7dd3fc;
+  --color-accent-muted: rgba(56, 189, 248, 0.14);
+  --color-on-accent: #09090b;
+  --color-ok: #34d399;
+  --color-warn: #fbbf24;
+
+  /* Typography Scale */
+  --font-display: "Inter", -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif;
+  --font-body: "Inter", -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --text-hero: clamp(2.5rem, 5.2vw, 4.25rem);
+  --text-section: clamp(1.75rem, 3.2vw, 2.75rem);
+  --text-card-title: 1.125rem;
+  --text-body-lg: 1.125rem;
+  --text-body: 0.9375rem;
+  --text-caption: 0.75rem;
+
+  --tracking-tight: -0.03em;
+  --leading-display: 1.08;
+  --leading-body: 1.6;
+
+  /* Radii & Spacing */
+  --radius-button: 8px;
+  --radius-card: 16px;
+  --radius-pill: 9999px;
+
+  --container-max: 1140px;
+  --space-section: clamp(4.5rem, 8vw, 7rem);
+  --space-bento-gap: 1rem;
+
+  /* Motion & Atmosphere */
+  --ease-precision: cubic-bezier(0.16, 1, 0.3, 1);
+  --duration-fast: 150ms;
+  --glow-top: radial-gradient(60% 45% at 50% 0%, rgba(56, 189, 248, 0.12), transparent 70%);
+}

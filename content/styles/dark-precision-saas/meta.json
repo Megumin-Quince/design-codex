@@ -1,0 +1,49 @@
+{
+  "slug": "dark-precision-saas",
+  "version": "1.0.0",
+  "name": {
+    "en": "Precision Dark Developer SaaS",
+    "zh": "精密暗黑开发者 SaaS 风"
+  },
+  "tagline": {
+    "en": "Obsidian surfaces, 1px translucent hairlines, and high-density telemetry interfaces built for developer tools.",
+    "zh": "深邃黑曜石基底、1px 半透明发丝边框与高信噪比遥测工作台，专为开发者工具与 AI SaaS 打造。"
+  },
+  "description": {
+    "en": "A disciplined dark-mode product standard emphasizing crisp contrast, keyboard-first workflows, and subtle radial atmosphere without neon bloat.",
+    "zh": "克制的高精度暗黑产品规范，强调清晰的对比度、键盘优先交互与微弱顶部光晕，拒绝廉价霓虹光效。"
+  },
+  "category": "developer-saas",
+  "colorScheme": "dark",
+  "palette": [
+    { "name": "Obsidian", "hex": "#09090B" },
+    { "name": "Surface", "hex": "#121216" },
+    { "name": "Ink", "hex": "#FAFAFA" },
+    { "name": "Accent", "hex": "#38BDF8" }
+  ],
+  "typography": {
+    "display": "Inter",
+    "body": "Inter",
+    "mono": "JetBrains Mono"
+  },
+  "tags": ["dark", "saas", "developer-tools", "bento", "telemetry", "minimal"],
+  "bestFor": {
+    "en": [
+      "Developer Tools & CLIs",
+      "Observability & Infra SaaS",
+      "AI Coding & Workflow Platforms",
+      "Technical Documentation Portals"
+    ],
+    "zh": [
+      "开发者工具与 CLI 产品",
+      "可观测性与云原生 SaaS",
+      "AI 编程与工作流平台",
+      "技术基础设施产品官网"
+    ]
+  },
+  "verifiedWith": ["Claude", "Gemini", "GPT"],
+  "author": {
+    "name": "Design Codex Core",
+    "github": "Megumin-Quince"
+  }
+}

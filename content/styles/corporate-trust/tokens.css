@@ -1,0 +1,53 @@
+:root {
+  /* Surfaces */
+  --color-bg: #ffffff;
+  --color-surface: #f8fafc;
+  --color-surface-subtle: #f1f5f9;
+  --color-surface-navy: #0f172a;
+
+  /* Typography & Hairlines */
+  --color-text: #0f172a;
+  --color-text-muted: #475569;
+  --color-text-subtle: #64748b;
+  --color-text-inverse: #f8fafc;
+  --color-border: #e2e8f0;
+  --color-border-strong: #cbd5e1;
+
+  /* Brand & Semantic Accents */
+  --color-accent: #2563eb;
+  --color-accent-hover: #1d4ed8;
+  --color-accent-soft: #eff6ff;
+  --color-on-accent: #ffffff;
+  --color-success: #059669;
+  --color-success-soft: #ecfdf5;
+
+  /* Typography Scale */
+  --font-display: "Inter", -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif;
+  --font-body: "Inter", -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --text-hero: clamp(2.375rem, 4.5vw, 3.75rem);
+  --text-section: clamp(1.75rem, 3vw, 2.5rem);
+  --text-card-title: 1.125rem;
+  --text-body-lg: 1.125rem;
+  --text-body: 0.9375rem;
+  --text-caption: 0.8125rem;
+
+  --tracking-tight: -0.025em;
+  --leading-tight: 1.12;
+  --leading-body: 1.6;
+
+  /* Radii & Spacing */
+  --radius-button: 8px;
+  --radius-card: 12px;
+  --radius-badge: 6px;
+
+  --container-max: 1200px;
+  --space-section: clamp(4rem, 7vw, 6.5rem);
+  --space-grid-gap: 1.5rem;
+
+  /* Motion & Elevation */
+  --ease-standard: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --duration-fast: 160ms;
+  --shadow-widget: 0 20px 45px -20px rgba(15, 23, 42, 0.14), 0 1px 3px rgba(15, 23, 42, 0.06);
+}

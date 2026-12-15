@@ -1,0 +1,49 @@
+{
+  "slug": "hardware-minimal",
+  "version": "1.0.0",
+  "name": {
+    "en": "Flagship Hardware Narrative",
+    "zh": "旗舰硬件极简叙事风"
+  },
+  "tagline": {
+    "en": "Gallery-grade whitespace, monumental typography, and disciplined scroll cadence for flagship physical products.",
+    "zh": "画廊级大留白、纪念碑式大字排版与克制的叙事节奏，专为旗舰硬件与消费电子发布页打造。"
+  },
+  "description": {
+    "en": "An architectural product-launch standard that prioritizes optical breathing room, tactile surface contrast, and progressive technical revelation over decorative chrome.",
+    "zh": "以视觉呼吸感、柔和材质对比和渐进式参数揭示为核心的硬件发布页规范，彻底剥离多余装饰与渐变噪声。"
+  },
+  "category": "hardware",
+  "colorScheme": "light",
+  "palette": [
+    { "name": "Canvas", "hex": "#FFFFFF" },
+    { "name": "Surface", "hex": "#F5F5F7" },
+    { "name": "Ink", "hex": "#1D1D1F" },
+    { "name": "Accent", "hex": "#0071E3" }
+  ],
+  "typography": {
+    "display": "SF Pro Display / Inter",
+    "body": "Inter",
+    "mono": "JetBrains Mono"
+  },
+  "tags": ["minimal", "editorial", "product-launch", "spacious", "light"],
+  "bestFor": {
+    "en": [
+      "Consumer Hardware Launches",
+      "Audio & Wearables",
+      "Industrial Design Studios",
+      "Flagship Single-Product Pages"
+    ],
+    "zh": [
+      "消费级硬件新品发布页",
+      "声学设备与智能穿戴",
+      "工业设计工作室官网",
+      "旗舰单品故事长页"
+    ]
+  },
+  "verifiedWith": ["Claude", "Gemini", "GPT"],
+  "author": {
+    "name": "Design Codex Core",
+    "github": "Megumin-Quince"
+  }
+}

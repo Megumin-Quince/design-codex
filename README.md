@@ -1,36 +1,79 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Design Codex
 
-## Getting Started
+**Open-source library of live interactive web design benchmarks for humans and machine-readable `DESIGN.md` + CSS token packages for AI coding agents.**
 
-First, run the development server:
+> **中文简介**：Design Codex 是一个面向 AI 编程时代的开源设计标准库——给人提供可切换桌面/平板/手机断点的**活网页交互 Demo**，给 AI 提供结构化的 **`DESIGN.md` 规范、单一真源 `tokens.css` 变量与防跑偏禁用清单**。支持一键复制英文/中文任务包装提示词，以及 `/llms.txt` 与 `/specs/[slug]` 纯文本接口直连。
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+---
+
+## Why Design Codex?
+
+AI coding agents can write React, Tailwind, and HTML effortlessly—but without strict aesthetic guardrails, outputs converge on generic purple gradients, noisy drop shadows, and inconsistent spacing.
+
+Design Codex solves this with a dual-surface architecture:
+- **For Humans (`/`, `/styles/[slug]`)**: Inspect live, responsive interactive demos in isolated `iframe` viewports (`Desktop`, `768px Tablet`, `390px Mobile`), browse visual palettes, and copy an AI-ready prompt pack in one click.
+- **For AI Agents (`/llms.txt`, `/specs/[slug]`, `/specs/[slug]/tokens.css`)**: Fetch clean, zero-HTML Markdown specifications and raw CSS custom properties directly.
+
+---
+
+## Included Benchmark Standards
+
+| Slug | Name (EN / 中文) | Category | Mode |
+| :--- | :--- | :--- | :--- |
+| `hardware-minimal` | Flagship Hardware Narrative / 旗舰硬件极简叙事风 | `hardware` | `light` |
+| `corporate-trust` | Modern Enterprise Trust / 现代科技企业信任官网 | `enterprise` | `light` |
+| `dark-precision-saas` | Precision Dark Developer SaaS / 精密暗黑开发者 SaaS 风 | `developer-saas` | `dark` |
+
+---
+
+## Project Structure
+
+```text
+design-codex/
+├── content/styles/<slug>/       # Framework-agnostic design standards (meta.json, DESIGN.md, tokens.css, snippet.html)
+├── src/demos/<slug>/Page.tsx    # Interactive live demos consuming tokens.css dynamically
+├── src/lib/                     # Bilingual i18n dictionary, fs content loader, prompt & llms.txt builders
+├── src/components/              # Gallery UI, Workbench tabs, Markdown viewer, Locale switcher
+├── src/app/(site)/              # Human gallery, workbench, and contributing guide
+├── src/app/preview/[slug]/      # Chrome-free isolated iframe preview route
+├── src/app/llms.txt/            # AI discovery index
+├── src/app/specs/[slug]/        # Plain Markdown specification & raw tokens.css endpoints
+└── scripts/validate-styles.mjs  # CI validator for schema, tokens, DESIGN.md sections & registry
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+---
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Quick Start
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npm install
+npm run dev
+```
 
-## Learn More
+Open `http://localhost:3000`.
 
-To learn more about Next.js, take a look at the following resources:
+### Validation & Build
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+```bash
+npm run validate   # Validate all content/styles/* folders and src/demos/registry.ts
+npm run lint       # Run ESLint
+npm run build      # Build production Next.js bundle
+```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+---
 
-## Deploy on Vercel
+## Deployment (Vercel / Cloudflare Pages / VPS)
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Design Codex is file-system driven with zero database dependencies:
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+1. Copy `.env.example` to `.env.local` and set `NEXT_PUBLIC_SITE_URL` to your custom domain (e.g. `https://designcodex.dev`) and `NEXT_PUBLIC_GITHUB_URL` to your repository.
+2. Push to GitHub and connect the repo to **Vercel** or **Cloudflare Pages**, then bind your custom domain in the platform DNS settings.
+3. Because everything runs as standard Next.js App Router + static file reads, you can also self-host on any Node.js VPS (`npm run build && npm start`) behind Nginx/Caddy at any time.
+
+---
+
+## Contributing & License
+
+We welcome curated community pull requests! Read [CONTRIBUTING.md](./CONTRIBUTING.md) before submitting a new style standard.
+
+Licensed under the [MIT License](./LICENSE).

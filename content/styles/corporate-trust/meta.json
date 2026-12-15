@@ -1,0 +1,49 @@
+{
+  "slug": "corporate-trust",
+  "version": "1.0.0",
+  "name": {
+    "en": "Modern Enterprise Trust",
+    "zh": "现代科技企业信任官网"
+  },
+  "tagline": {
+    "en": "Crisp structural grids, authoritative metric proof, and balanced editorial clarity for B2B platforms.",
+    "zh": "清晰的结构网格、权威的数据背书与理性的秩序感，专为高信任度 B2B 企业门户打造。"
+  },
+  "description": {
+    "en": "An executive B2B standard combining an asymmetric product-led hero, live interactive workflow telemetry, and hairline compliance matrices.",
+    "zh": "结合非对称产品主视觉、交互式实时账本预览与严谨安全合规矩阵的现代 B2B 企业官网规范。"
+  },
+  "category": "enterprise",
+  "colorScheme": "light",
+  "palette": [
+    { "name": "Canvas", "hex": "#FFFFFF" },
+    { "name": "Surface", "hex": "#F8FAFC" },
+    { "name": "Ink", "hex": "#0F172A" },
+    { "name": "Accent", "hex": "#2563EB" }
+  ],
+  "typography": {
+    "display": "Inter",
+    "body": "Inter",
+    "mono": "JetBrains Mono"
+  },
+  "tags": ["enterprise", "b2b", "fintech", "trust", "structured", "light"],
+  "bestFor": {
+    "en": [
+      "B2B Infrastructure & Fintech",
+      "Enterprise Cloud Platforms",
+      "Security & Compliance Vendors",
+      "Global Treasury & API Products"
+    ],
+    "zh": [
+      "B2B 基础设施与金融科技",
+      "企业级云平台官网",
+      "安全与合规服务商",
+      "全球支付与 API 产品门户"
+    ]
+  },
+  "verifiedWith": ["Claude", "Gemini", "GPT"],
+  "author": {
+    "name": "Design Codex Core",
+    "github": "Megumin-Quince"
+  }
+}
