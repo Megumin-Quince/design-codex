@@ -1,0 +1,174 @@
+{
+  "meta": {
+    "siteTitle": "Design Codex — 开源 AI 设计标准库",
+    "siteTitleTemplate": "%s | Design Codex",
+    "siteDescription": "面向 AI 编程时代的开源设计标准库：给人提供可交互的标杆网页 Demo，给 AI 提供机器可读的 DESIGN.md 规范与 CSS Tokens。",
+    "contributingTitle": "参与贡献",
+    "contributingDescription": "了解如何向 Design Codex 贡献精选 AI 设计标准、可交互 Demo 与多语言翻译。",
+    "styleNotFoundTitle": "未找到该设计标准",
+    "notFoundTitle": "页面未找到",
+    "notFoundDesc": "你访问的设计标准或页面不存在，或已被移动。",
+    "notFoundBack": "返回设计标准库"
+  },
+  "nav": {
+    "explore": "设计标准库",
+    "llmsTxt": "llms.txt",
+    "contribute": "参与贡献",
+    "github": "GitHub",
+    "mainNavAria": "主导航",
+    "switchLangAria": "切换界面语言"
+  },
+  "categories": {
+    "hardware": "硬件发布页",
+    "enterprise": "企业门户",
+    "developer-saas": "开发者 SaaS"
+  },
+  "hero": {
+    "badge": "面向 AI 编程的开源设计标准库",
+    "title": "别再让 AI 写出千篇一律的“AI 味”网页。",
+    "subtitle": "给人看的可交互标杆 Demo，给 AI 吃的结构化 DESIGN.md 规范与 CSS Tokens。一键复制标准包或直连 /specs 接口，让任何 AI 稳定还原大厂级审美。",
+    "primaryCta": "浏览设计标准",
+    "secondaryCta": "查看 /llms.txt",
+    "aiReadyNote": "兼容 Cursor、Claude Code、Antigravity、Gemini 与 GPT"
+  },
+  "workflow": {
+    "step1Title": "1. 挑选中意的活网页风格",
+    "step1Desc": "在工作台直接操作真实交互 Demo，支持桌面、平板与手机断点切换，而非死板的截图。",
+    "step2Title": "2. 一键复制 AI 设计规范包",
+    "step2Desc": "自动打包 DESIGN.md 排版哲学、单一真源 CSS 变量、禁用清单与精简基准 HTML。",
+    "step3Title": "3. 稳定生成高水准前端代码",
+    "step3Desc": "也可直接把 /specs/[slug] 或 /llms.txt 链接丢给编程 Agent，自动读取整套规范。"
+  },
+  "gallery": {
+    "searchPlaceholder": "搜索风格名称、行业场景或标签...",
+    "allCategories": "全部分类",
+    "allThemes": "全部明暗",
+    "lightTheme": "浅色",
+    "darkTheme": "深色",
+    "resultsCount": "{count} 套标准",
+    "emptyTitle": "没有找到匹配的设计标准",
+    "emptyDesc": "试试清空搜索关键词或切换其他分类筛选。",
+    "resetFilters": "重置筛选",
+    "openWorkbench": "预览与规范",
+    "copyPrompt": "复制 AI 规范",
+    "copied": "已复制",
+    "verifiedLabel": "已实测",
+    "paletteAria": "核心调色板"
+  },
+  "workbench": {
+    "backToGallery": "返回标准库",
+    "promptModeLabel": "提示词模式",
+    "promptModeEn": "英文原版规范",
+    "promptModeLocalized": "中文任务包装",
+    "copyAiPrompt": "一键复制 AI 规范",
+    "copySpecUrl": "复制 /specs 链接",
+    "copiedPrompt": "已复制 AI 规范",
+    "copiedUrl": "已复制规范链接",
+    "openFullscreen": "全屏独立预览",
+    "bestForTitle": "适用场景",
+    "verifiedTitle": "已验证模型",
+    "authorLabel": "策展贡献者",
+    "byAuthor": "由 {author} 策展",
+    "inspectorAria": "设计标准检查器",
+    "iframeTitle": "{name} 实时交互演示",
+    "colorSchemes": {
+      "light": "浅色",
+      "dark": "深色"
+    },
+    "tabs": {
+      "preview": "实时交互预览",
+      "spec": "DESIGN.md 规范",
+      "tokens": "CSS Tokens",
+      "snippet": "基准代码与用法"
+    },
+    "previewControls": {
+      "desktop": "桌面端",
+      "tablet": "平板 (768px)",
+      "mobile": "手机 (390px)",
+      "reload": "刷新预览",
+      "isolatedNote": "独立 iframe 沙箱渲染，直接消费 content/styles/{slug}/tokens.css"
+    },
+    "specTab": {
+      "rawEndpointLabel": "AI 直读接口",
+      "copyMarkdown": "复制 DESIGN.md",
+      "copiedMarkdown": "已复制"
+    },
+    "tokensTab": {
+      "paletteTitle": "核心调色板",
+      "tableTitle": "解析自 tokens.css 的设计变量（单一真源）",
+      "rawCssTitle": "tokens.css 源码",
+      "copyCss": "复制 tokens.css",
+      "copiedCss": "已复制",
+      "tokenNameCol": "变量名",
+      "tokenValueCol": "变量值",
+      "clickToCopy": "点击任意值即可复制",
+      "categories": {
+        "colors": "色彩系统",
+        "typography": "字体与排版",
+        "spacing": "间距与圆角",
+        "motion": "动效与质感",
+        "other": "其他变量"
+      }
+    },
+    "snippetTab": {
+      "baselineTitle": "精简基准 HTML + CSS 参考片段",
+      "copySnippet": "复制 snippet.html",
+      "copiedSnippet": "已复制",
+      "agentUsageTitle": "如何喂给你的 AI 编程工具？",
+      "agentUsageDesc": "支持链接直读与提示词粘贴两种方式，适配主流 AI IDE 与对话窗口。",
+      "cursorTipTitle": "方式一：直接让 Agent 读 /specs 链接",
+      "cursorTipBody": "将 /specs 链接粘贴到 Cursor、Claude Code 或 Antigravity 中，指示 AI 先读取该规范再生成页面。",
+      "urlTipTitle": "方式二：粘贴完整 AI Prompt 包",
+      "urlTipBody": "点击上方“一键复制 AI 规范”（推荐中文项目选“中文任务包装”），末尾补充一句你的业务需求即可。"
+    }
+  },
+  "contributing": {
+    "eyebrow": "开源策展规范",
+    "title": "向 Design Codex 贡献设计标准",
+    "subtitle": "本项目采用「严格策展式开源（Curated Open Source）」：纯文件驱动、规范层与框架解耦，由自动化校验与人工审美双重把关。",
+    "philosophyTitle": "宁缺毋滥，质量优先",
+    "philosophyBody": "每个 PR 只需在 content/styles/[slug]/ 下提交一套自包含的设计标准文件夹。我们不收录直接照搬大厂商标/版权素材的页面，而是将其抽象为原创虚构品牌的通用设计语法。",
+    "anatomyTitle": "标准目录结构",
+    "anatomyDesc": "每套标准由 4 个规范文件与 src/demos/registry.ts 中注册的可交互 Demo 组成。",
+    "checklistTitle": "PR 合入检查清单",
+    "checklistItems": [
+      "使用原创虚构品牌与文案（不包含第三方商标、版权图片或扒站源码）。",
+      "提供完整的 8 章节 DESIGN.md，并明确列出 AI 禁用项（Anti-Patterns）。",
+      "tokens.css 在 :root 中定义不少于 8 个标准 CSS 变量，且 Demo 直接消费该文件。",
+      "交互 Demo 在桌面端、768px 平板与 390px 手机端均无溢出与对比度问题。",
+      "meta.json 提供完整的英文（`en`）文案；其他语种翻译为可选项。",
+      "同步更新 README.md 与 docs/README.*.md，并通过 `npm run validate`、`npm run lint` 与 `npm run build`。"
+    ],
+    "commandsTitle": "本地校验命令",
+    "aiProtocolTitle": "AI 机器直读接口",
+    "aiProtocolDesc": "合入主分支的每套标准都会自动生成纯文本 Markdown 与 CSS 变量端点，方便各类 Agent 自动检索。",
+    "backHome": "返回设计标准库"
+  },
+  "footer": {
+    "tagline": "AI 时代的开源设计标准库：为人提供活网页预览，为 AI 提供可执行规范。",
+    "license": "MIT 开源协议 · 策展式社区共建",
+    "endpoints": "AI 接口",
+    "community": "开源项目",
+    "githubRepo": "GitHub 仓库",
+    "languageLabel": "切换语言"
+  },
+  "promptTemplate": {
+    "title": "设计规范指令包：{name}（{englishName}）",
+    "source": "来源：Design Codex ({url})",
+    "metaLine": "风格标识：`{slug}` | 分类：`{category}` | 色彩模式：`{colorScheme}` | 版本：`{version}`",
+    "instructionsHeading": "给 AI 的执行指令",
+    "instructionsIntro": "请严格按照下方提供的一整套设计标准，为我的业务需求构建网页界面：",
+    "rules": [
+      "**视觉与结构遵循**：严格执行 `DESIGN.md` 中的色彩对比度、字体阶梯、区块节奏、组件结构与禁用清单（Anti-Patterns），禁止退化为通用的紫蓝渐变卡片堆叠。",
+      "**变量单一真源**：将 `tokens.css` 中的 CSS 自定义属性原封不动引入样式根作用域（或映射到你使用的 Tailwind CSS 主题变量中）。",
+      "**语言与内容替换**：请使用**自然、地道的简体中文**编写页面文案，并将所有示例品牌名与内容替换为我自己的产品/业务内容（不要照搬演示品牌名称）。",
+      "**响应式与无障碍**：确保桌面端、平板（768px）和手机端（390px）布局无溢出，所有交互按钮具备清晰的聚焦态与语义化标签，遵循 `prefers-reduced-motion`，且禁止使用 Emoji 作为结构图标。"
+    ],
+    "sectionSpec": "1. 核心设计规范（DESIGN.md）",
+    "sectionTokens": "2. CSS 变量标准（tokens.css）",
+    "sectionSnippet": "3. 基准结构参考（snippet.html）",
+    "requirementsHeading": "我的产品 / 页面需求",
+    "requirementsHint1": "请在此处补充你要生成的页面主题、目标用户与核心功能模块：",
+    "requirementsHint2": "例如：“请参考以上标准，为我的【产品名称/行业】生成一个包含 Hero、核心能力、数据背书与底部 CTA 的完整官网首页。”"
+  }
+}

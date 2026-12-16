@@ -20,7 +20,7 @@ export async function GET(
     });
   }
 
-  const markdown = buildAiPrompt(style, "en", SITE_CONFIG.siteUrl);
+  const markdown = buildAiPrompt(style, { siteUrl: SITE_CONFIG.siteUrl });
 
   return new Response(markdown, {
     status: 200,

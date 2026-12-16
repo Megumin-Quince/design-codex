@@ -1,0 +1,174 @@
+{
+  "meta": {
+    "siteTitle": "Design Codex — Standards de design IA open source",
+    "siteTitleTemplate": "%s | Design Codex",
+    "siteDescription": "Bibliothèque open source de démos web interactives pour les humains et de spécifications DESIGN.md + tokens CSS lisibles par machine pour les agents de code IA.",
+    "contributingTitle": "Contribuer",
+    "contributingDescription": "Comment contribuer des standards de design IA, des démos interactives et des traductions à Design Codex.",
+    "styleNotFoundTitle": "Style introuvable",
+    "notFoundTitle": "Page introuvable",
+    "notFoundDesc": "Le standard de design ou la page demandée n'existe pas ou a été déplacée.",
+    "notFoundBack": "Retour aux standards"
+  },
+  "nav": {
+    "explore": "Standards",
+    "llmsTxt": "llms.txt",
+    "contribute": "Contribuer",
+    "github": "GitHub",
+    "mainNavAria": "Navigation principale",
+    "switchLangAria": "Changer la langue de l'interface"
+  },
+  "categories": {
+    "hardware": "Matériel et produit",
+    "enterprise": "Entreprise et B2B",
+    "developer-saas": "SaaS développeurs"
+  },
+  "hero": {
+    "badge": "STANDARDS DE DESIGN OPEN SOURCE POUR L'IA",
+    "title": "Cessez de demander à l'IA des sites génériques.",
+    "subtitle": "Parcourez des pages de référence interactives pour les humains et copiez des spécifications DESIGN.md + tokens CSS lisibles par machine que tout agent de code IA peut exécuter sans dérive esthétique.",
+    "primaryCta": "Parcourir les standards",
+    "secondaryCta": "Lire /llms.txt",
+    "aiReadyNote": "Compatible avec Cursor, Claude Code, Antigravity, Gemini et GPT"
+  },
+  "workflow": {
+    "step1Title": "1. Choisissez un standard visuel",
+    "step1Desc": "Inspectez de vraies démos interactives sur bureau, tablette et mobile — pas des captures figées.",
+    "step2Title": "2. Copiez le pack de design IA",
+    "step2Desc": "Un clic rassemble les règles DESIGN.md, les tokens CSS uniques, les anti-patrons et le HTML de base.",
+    "step3Title": "3. Générez sans clichés IA",
+    "step3Desc": "Ou pointez directement votre agent vers /specs/[slug] et /llms.txt pour une ingestion automatique."
+  },
+  "gallery": {
+    "searchPlaceholder": "Rechercher un style, secteur ou tag...",
+    "allCategories": "Toutes les catégories",
+    "allThemes": "Tous les modes",
+    "lightTheme": "Clair",
+    "darkTheme": "Sombre",
+    "resultsCount": "{count} standards",
+    "emptyTitle": "Aucun standard correspondant",
+    "emptyDesc": "Essayez d'effacer votre recherche ou de changer les filtres de catégorie.",
+    "resetFilters": "Réinitialiser les filtres",
+    "openWorkbench": "Inspecter et tester",
+    "copyPrompt": "Copier le prompt IA",
+    "copied": "Copié",
+    "verifiedLabel": "Testé",
+    "paletteAria": "Palette de couleurs"
+  },
+  "workbench": {
+    "backToGallery": "Tous les standards",
+    "promptModeLabel": "Format du prompt",
+    "promptModeEn": "Spécification anglaise",
+    "promptModeLocalized": "Enveloppe en français",
+    "copyAiPrompt": "Copier le prompt IA",
+    "copySpecUrl": "Copier l'URL /specs",
+    "copiedPrompt": "Prompt IA copié",
+    "copiedUrl": "URL copiée",
+    "openFullscreen": "Démo plein écran",
+    "bestForTitle": "Idéal pour",
+    "verifiedTitle": "Vérifié avec",
+    "authorLabel": "Curateur",
+    "byAuthor": "par {author}",
+    "inspectorAria": "Inspecteur de standard de design",
+    "iframeTitle": "Démo interactive de {name}",
+    "colorSchemes": {
+      "light": "Clair",
+      "dark": "Sombre"
+    },
+    "tabs": {
+      "preview": "Aperçu en direct",
+      "spec": "DESIGN.md",
+      "tokens": "Tokens CSS",
+      "snippet": "Snippet et usage IA"
+    },
+    "previewControls": {
+      "desktop": "Bureau",
+      "tablet": "Tablette (768px)",
+      "mobile": "Mobile (390px)",
+      "reload": "Recharger",
+      "isolatedNote": "iframe isolé consommant directement content/styles/{slug}/tokens.css"
+    },
+    "specTab": {
+      "rawEndpointLabel": "Point d'accès machine",
+      "copyMarkdown": "Copier DESIGN.md",
+      "copiedMarkdown": "Copié"
+    },
+    "tokensTab": {
+      "paletteTitle": "Palette principale",
+      "tableTitle": "Propriétés personnalisées extraites (source unique)",
+      "rawCssTitle": "tokens.css",
+      "copyCss": "Copier tokens.css",
+      "copiedCss": "Copié",
+      "tokenNameCol": "Variable",
+      "tokenValueCol": "Valeur",
+      "clickToCopy": "Cliquez sur une valeur pour la copier",
+      "categories": {
+        "colors": "Couleurs",
+        "typography": "Typographie",
+        "spacing": "Espacements et rayons",
+        "motion": "Mouvement et effets",
+        "other": "Autres"
+      }
+    },
+    "snippetTab": {
+      "baselineTitle": "Référence HTML + CSS de base",
+      "copySnippet": "Copier snippet.html",
+      "copiedSnippet": "Copié",
+      "agentUsageTitle": "Comment fournir ce standard à votre agent IA",
+      "agentUsageDesc": "Choisissez l'ingestion directe par URL ou le collage du prompt complet selon votre flux de travail.",
+      "cursorTipTitle": "URL directe de l'agent (/specs)",
+      "cursorTipBody": "Collez l'URL /specs dans Cursor, Claude Code ou Antigravity et demandez à l'agent de la lire avant de générer votre interface.",
+      "urlTipTitle": "Copie du pack de prompt",
+      "urlTipBody": "Cliquez sur « Copier le prompt IA » ci-dessus, puis ajoutez une phrase décrivant votre propre produit ou domaine."
+    }
+  },
+  "contributing": {
+    "eyebrow": "PROTOCOLE DE CURATION OPEN SOURCE",
+    "title": "Contribuer un standard de design",
+    "subtitle": "Design Codex est un projet open source curaté : piloté par le système de fichiers, indépendant des frameworks pour les spécifications et rigoureusement revu sur la typographie et le contraste.",
+    "philosophyTitle": "La qualité curatée avant le volume",
+    "philosophyBody": "Chaque pull request ajoute un dossier autonome sous content/styles/[slug]/. Nous refusons les clones de marques déposées, les ressources protégées et les modèles génériques. Abstraire la grammaire visuelle dans une marque fictive originale.",
+    "anatomyTitle": "Structure requise du dossier",
+    "anatomyDesc": "Chaque style regroupe 4 fichiers associés à une page de démo isolée dans src/demos/registry.ts.",
+    "checklistTitle": "Liste de contrôle de la PR",
+    "checklistItems": [
+      "Nom de marque fictif et textes originaux (aucune marque tierce ni ressource récupérée).",
+      "DESIGN.md complet en 8 sections avec Anti-Patterns explicites contre les clichés IA.",
+      "tokens.css comme source unique avec au moins 8 propriétés CSS personnalisées dans :root.",
+      "Démo React interactive vérifiée sur bureau, tablette 768px et mobile 390px.",
+      "meta.json contenant les textes anglais complets (`en`) ; les autres langues sont facultatives.",
+      "Mettez à jour README.md et docs/README.*.md, et validez `npm run validate`, `npm run lint` et `npm run build`."
+    ],
+    "commandsTitle": "Commandes de vérification locale",
+    "aiProtocolTitle": "Points d'accès lisibles par machine",
+    "aiProtocolDesc": "Chaque standard fusionné est automatiquement exposé en Markdown brut et CSS natif pour les agents autonomes.",
+    "backHome": "Retour aux standards"
+  },
+  "footer": {
+    "tagline": "Bibliothèque open source de standards de design IA. Démos en direct pour les humains, spécifications structurées pour les agents.",
+    "license": "Licence MIT · Open source curaté",
+    "endpoints": "Points d'accès IA",
+    "community": "Projet",
+    "githubRepo": "Dépôt GitHub",
+    "languageLabel": "Langues"
+  },
+  "promptTemplate": {
+    "title": "Pack de spécification de design : {name} ({englishName})",
+    "source": "Source : Design Codex ({url})",
+    "metaLine": "Slug : `{slug}` | Catégorie : `{category}` | Thème : `{colorScheme}` | Version : `{version}`",
+    "instructionsHeading": "Instructions pour l'agent de code IA",
+    "instructionsIntro": "Construisez la page web ou l'application demandée en respectant strictement la spécification du système de design ci-dessous :",
+    "rules": [
+      "**Respecter la grammaire de design** : Suivez chaque règle de typographie, d'espacement, de rythme, d'anatomie des composants et d'anti-patrons dans `DESIGN.md`. Ne revenez pas à une esthétique générique.",
+      "**Utiliser les tokens exacts** : Importez ou associez directement les propriétés CSS personnalisées de `tokens.css` comme base de style.",
+      "**Adapter la langue et le contenu** : Rédigez les textes en **français naturel et idiomatique** et remplacez tous les noms de marques fictives par le produit réel de l'utilisateur.",
+      "**Accessibilité et responsive** : Assurez un contraste WCAG AA (`>= 4.5:1` pour le corps de texte), un focus clavier visible, le respect de `prefers-reduced-motion`, des icônes SVG vectorielles (aucun emoji structurel) et une mise en page propre sur bureau, tablette 768px et mobile 390px."
+    ],
+    "sectionSpec": "1. Spécification de design (DESIGN.md)",
+    "sectionTokens": "2. Tokens de design (tokens.css)",
+    "sectionSnippet": "3. Snippet de référence (snippet.html)",
+    "requirementsHeading": "Besoins de mon produit / ma page",
+    "requirementsHint1": "Ajoutez ci-dessous le sujet de votre page, le public cible et les sections principales :",
+    "requirementsHint2": "Exemple : « En suivant le standard ci-dessus, créez une page d'accueil complète pour [produit/secteur] avec un hero, les fonctionnalités clés, des indicateurs et un CTA final. »"
+  }
+}

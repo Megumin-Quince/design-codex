@@ -1,0 +1,174 @@
+{
+  "meta": {
+    "siteTitle": "Design Codex — オープンソース AI デザイン標準ライブラリ",
+    "siteTitleTemplate": "%s | Design Codex",
+    "siteDescription": "人間のためのインタラクティブなベンチマークデモと、AI コーディングエージェント向けの機械可読な DESIGN.md 仕様・CSS トークンを備えたオープンソースライブラリ。",
+    "contributingTitle": "コントリビュート",
+    "contributingDescription": "Design Codex に厳選された AI デザイン標準、インタラクティブデモ、翻訳を貢献する方法。",
+    "styleNotFoundTitle": "スタイルが見つかりません",
+    "notFoundTitle": "ページが見つかりません",
+    "notFoundDesc": "お探しのデザイン標準またはページは存在しないか、移動された可能性があります。",
+    "notFoundBack": "標準ライブラリに戻る"
+  },
+  "nav": {
+    "explore": "標準ライブラリ",
+    "llmsTxt": "llms.txt",
+    "contribute": "コントリビュート",
+    "github": "GitHub",
+    "mainNavAria": "メインナビゲーション",
+    "switchLangAria": "表示言語を切り替え"
+  },
+  "categories": {
+    "hardware": "ハードウェア・製品",
+    "enterprise": "エンタープライズ・B2B",
+    "developer-saas": "開発者向け SaaS"
+  },
+  "hero": {
+    "badge": "AI 向け厳選オープンソースデザイン標準",
+    "title": "ありきたりな AI 生成サイトから卒業しよう。",
+    "subtitle": "人間が操作できるライブベンチマークページと、AI コーディングエージェントがデザインのブレなく実装できる機械可読の DESIGN.md 仕様 + CSS トークンを提供します。",
+    "primaryCta": "デザイン標準を見る",
+    "secondaryCta": "/llms.txt を読む",
+    "aiReadyNote": "Cursor、Claude Code、Antigravity、Gemini、GPT に対応"
+  },
+  "workflow": {
+    "step1Title": "1. ライブ標準スタイルを選ぶ",
+    "step1Desc": "静止画ではなく、デスクトップ・タブレット・モバイルの各ビューポートで実際のインタラクティブデモを確認できます。",
+    "step2Title": "2. AI デザインパックをコピー",
+    "step2Desc": "DESIGN.md のルール、単一ソースの CSS トークン、禁止事項、ベースライン HTML をワンクリックで取得できます。",
+    "step3Title": "3. AI 臭さのない UI を生成",
+    "step3Desc": "または /specs/[slug] や /llms.txt の URL をエージェントに渡して、仕様を直接読み込ませることもできます。"
+  },
+  "gallery": {
+    "searchPlaceholder": "スタイル名、業種、タグで検索...",
+    "allCategories": "すべてのカテゴリ",
+    "allThemes": "すべて",
+    "lightTheme": "ライト",
+    "darkTheme": "ダーク",
+    "resultsCount": "{count} 件の標準",
+    "emptyTitle": "一致するデザイン標準がありません",
+    "emptyDesc": "検索キーワードをクリアするか、カテゴリフィルターを変更してみてください。",
+    "resetFilters": "フィルターをリセット",
+    "openWorkbench": "プレビューと仕様",
+    "copyPrompt": "プロンプトをコピー",
+    "copied": "コピーしました",
+    "verifiedLabel": "検証済み",
+    "paletteAria": "カラーパレット"
+  },
+  "workbench": {
+    "backToGallery": "標準一覧へ戻る",
+    "promptModeLabel": "プロンプト形式",
+    "promptModeEn": "英語仕様（原文）",
+    "promptModeLocalized": "日本語タスクラッパー",
+    "copyAiPrompt": "AI プロンプトをコピー",
+    "copySpecUrl": "/specs URL をコピー",
+    "copiedPrompt": "プロンプトをコピー済み",
+    "copiedUrl": "仕様 URL をコピー済み",
+    "openFullscreen": "全画面デモ",
+    "bestForTitle": "適した用途",
+    "verifiedTitle": "検証済みモデル",
+    "authorLabel": "キュレーター",
+    "byAuthor": "キュレーター: {author}",
+    "inspectorAria": "デザイン標準インスペクター",
+    "iframeTitle": "{name} インタラクティブデモ",
+    "colorSchemes": {
+      "light": "ライト",
+      "dark": "ダーク"
+    },
+    "tabs": {
+      "preview": "ライブプレビュー",
+      "spec": "DESIGN.md",
+      "tokens": "CSS トークン",
+      "snippet": "スニペットと使い方"
+    },
+    "previewControls": {
+      "desktop": "デスクトップ",
+      "tablet": "タブレット (768px)",
+      "mobile": "モバイル (390px)",
+      "reload": "再読み込み",
+      "isolatedNote": "content/styles/{slug}/tokens.css を直接参照する独立 iframe"
+    },
+    "specTab": {
+      "rawEndpointLabel": "機械可読エンドポイント",
+      "copyMarkdown": "DESIGN.md をコピー",
+      "copiedMarkdown": "コピーしました"
+    },
+    "tokensTab": {
+      "paletteTitle": "コアパレット",
+      "tableTitle": "抽出されたカスタムプロパティ（単一ソース）",
+      "rawCssTitle": "tokens.css",
+      "copyCss": "tokens.css をコピー",
+      "copiedCss": "コピーしました",
+      "tokenNameCol": "変数名",
+      "tokenValueCol": "値",
+      "clickToCopy": "任意の値をクリックしてコピー",
+      "categories": {
+        "colors": "カラー",
+        "typography": "タイポグラフィ",
+        "spacing": "余白・角丸",
+        "motion": "モーション・効果",
+        "other": "その他"
+      }
+    },
+    "snippetTab": {
+      "baselineTitle": "ベースライン HTML + CSS リファレンス",
+      "copySnippet": "snippet.html をコピー",
+      "copiedSnippet": "コピーしました",
+      "agentUsageTitle": "AI エージェントへの渡し方",
+      "agentUsageDesc": "ワークフローに合わせて、URL 直接読み込みまたはプロンプト貼り付けのどちらかを選べます。",
+      "cursorTipTitle": "直接 URL を渡す (/specs)",
+      "cursorTipBody": "Cursor、Claude Code、Antigravity に /specs URL を貼り付け、UI を構築する前に仕様を取得するよう指示します。",
+      "urlTipTitle": "プロンプトパックを貼り付ける",
+      "urlTipBody": "上の「AI プロンプトをコピー」をクリックし、末尾に自身のプロダクトや要件を一文追加してください。"
+    }
+  },
+  "contributing": {
+    "eyebrow": "オープンソース・キュレーション規約",
+    "title": "デザイン標準をコントリビュートする",
+    "subtitle": "Design Codex は厳格にキュレーションされたオープンソースです。ファイルシステム駆動で仕様層はフレームワーク非依存、タイポグラフィとコントラストを丁寧にレビューします。",
+    "philosophyTitle": "量より厳選された品質",
+    "philosophyBody": "各 PR では content/styles/[slug]/ 配下に完結したフォルダを追加します。既存商標のクローン、著作権保護素材、汎用テンプレートの大量投稿はお断りし、架空のオリジナルブランドとして設計文法を抽象化します。",
+    "anatomyTitle": "必須フォルダ構成",
+    "anatomyDesc": "各スタイルは 4 つの仕様ファイルと、src/demos/registry.ts に登録された独立デモページで構成されます。",
+    "checklistTitle": "PR 受け入れチェックリスト",
+    "checklistItems": [
+      "オリジナルの架空ブランド名とコピーであること（第三者の商標やスクレイピング素材は不可）。",
+      "AI の定番パターンを禁止する Anti-Patterns を明記した全 8 セクションの DESIGN.md。",
+      ":root に 8 個以上の CSS カスタムプロパティを定義した単一ソースの tokens.css。",
+      "デスクトップ・768px タブレット・390px モバイルで検証済みのインタラクティブ React デモ。",
+      "meta.json に完全な英語（`en`）テキストが含まれていること（他言語は任意）。",
+      "README.md と docs/README.*.md を更新し、`npm run validate`・`npm run lint`・`npm run build` を通過すること。"
+    ],
+    "commandsTitle": "ローカル検証コマンド",
+    "aiProtocolTitle": "機械可読エンドポイント",
+    "aiProtocolDesc": "マージされたすべての標準は、自律型コーディングエージェント向けにプレーン Markdown と生 CSS として自動公開されます。",
+    "backHome": "標準ライブラリに戻る"
+  },
+  "footer": {
+    "tagline": "オープンソースの AI デザイン標準ライブラリ。人間にはライブデモ、エージェントには構造化仕様を。",
+    "license": "MIT ライセンス · キュレーション型オープンソース",
+    "endpoints": "AI エンドポイント",
+    "community": "プロジェクト",
+    "githubRepo": "GitHub リポジトリ",
+    "languageLabel": "言語"
+  },
+  "promptTemplate": {
+    "title": "デザイン標準仕様パック: {name}（{englishName}）",
+    "source": "出典: Design Codex ({url})",
+    "metaLine": "スラッグ: `{slug}` | カテゴリ: `{category}` | カラースキーム: `{colorScheme}` | バージョン: `{version}`",
+    "instructionsHeading": "AI コーディングエージェントへの指示",
+    "instructionsIntro": "以下のデザインシステム仕様に厳密に従って、指定された Web ページまたはアプリケーションを構築してください。",
+    "rules": [
+      "**デザイン文法の厳守**: `DESIGN.md` のタイポグラフィ、余白、レイアウトリズム、コンポーネント構造、および禁止事項（Anti-Patterns）をすべて守り、汎用テンプレート的な見た目に戻さないこと。",
+      "**トークンの直接利用**: `tokens.css` の CSS カスタムプロパティをそのまま読み込み（または Tailwind CSS のテーマ変数へマッピングし）、スタイリングの基盤とすること。",
+      "**言語とコンテンツの適応**: **自然で読みやすい日本語**で画面コピーを作成し、サンプルの架空ブランド名はすべてユーザー自身の製品・事業内容に置き換えること。",
+      "**アクセシビリティとレスポンシブ対応**: 本文コントラスト WCAG AA（`>= 4.5:1`）、キーボードフォーカス表示、`prefers-reduced-motion` 対応、ベクター SVG アイコン（構造アイコンへの絵文字禁止）、およびデスクトップ・768px タブレット・390px モバイルでの崩れのないレイアウトを確保すること。"
+    ],
+    "sectionSpec": "1. デザイン仕様（DESIGN.md）",
+    "sectionTokens": "2. デザイントークン（tokens.css）",
+    "sectionSnippet": "3. ベースライン参照スニペット（snippet.html）",
+    "requirementsHeading": "プロダクト・ページの要件",
+    "requirementsHint1": "以下に、生成したいページのテーマ、ターゲットユーザー、主要セクションを記入してください。",
+    "requirementsHint2": "例：「上記の標準を参考に、【製品名・業種】向けにヒーロー、主要機能、数値実績、CTA を備えた完全なランディングページを作成してください。」"
+  }
+}

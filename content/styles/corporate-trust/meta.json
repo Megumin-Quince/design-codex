@@ -3,15 +3,33 @@
   "version": "1.0.0",
   "name": {
     "en": "Modern Enterprise Trust",
-    "zh": "现代科技企业信任官网"
+    "zh-CN": "现代科技企业信任官网",
+    "zh-TW": "現代科技企業信任官網",
+    "ja": "モダン・エンタープライズ・トラスト",
+    "ko": "모던 엔터프라이즈 트러스트",
+    "es": "Confianza empresarial moderna",
+    "fr": "Confiance entreprise moderne",
+    "de": "Modernes Enterprise-Vertrauen"
   },
   "tagline": {
     "en": "Crisp structural grids, authoritative metric proof, and balanced editorial clarity for B2B platforms.",
-    "zh": "清晰的结构网格、权威的数据背书与理性的秩序感，专为高信任度 B2B 企业门户打造。"
+    "zh-CN": "清晰的结构网格、权威的数据背书与理性的秩序感，专为高信任度 B2B 企业门户打造。",
+    "zh-TW": "清晰的結構網格、權威的數據背書與理性的秩序感，專為高信任度 B2B 企業門戶打造。",
+    "ja": "明快な構造グリッド、信頼性の高い指標提示、均衡の取れた編集的明瞭さを備えた B2B プラットフォーム標準。",
+    "ko": "명확한 구조적 그리드, 권위 있는 지표 증명, 균형 잡힌 편집적 명료함을 갖춘 B2B 플랫폼 스타일.",
+    "es": "Retículas estructurales nítidas, métricas de respaldo y claridad editorial equilibrada para plataformas B2B.",
+    "fr": "Grilles structurelles nettes, preuves chiffrées fiables et clarté éditoriale équilibrée pour plateformes B2B.",
+    "de": "Klare Strukturraster, belastbare Kennzahlen und ausgewogene redaktionelle Präzision für B2B-Plattformen."
   },
   "description": {
     "en": "An executive B2B standard combining an asymmetric product-led hero, live interactive workflow telemetry, and hairline compliance matrices.",
-    "zh": "结合非对称产品主视觉、交互式实时账本预览与严谨安全合规矩阵的现代 B2B 企业官网规范。"
+    "zh-CN": "结合非对称产品主视觉、交互式实时账本预览与严谨安全合规矩阵的现代 B2B 企业官网规范。",
+    "zh-TW": "結合非對稱產品主視覺、互動式即時帳本預覽與嚴謹安全合規矩陣的現代 B2B 企業官網規範。",
+    "ja": "非対称のプロダクト主導ヒーロー、インタラクティブなリアルタイム台帳プレビュー、繊細な罫線のコンプライアンス行列を組み合わせた B2B 標準。",
+    "ko": "비대칭 제품 중심 히어로, 인터랙티브 실시간 원장 텔레메트리, 정교한 헤어라인 컴플라이언스 매트릭스를 결합한 B2B 표준.",
+    "es": "Estándar B2B ejecutivo que combina un hero asimétrico centrado en el producto, telemetría interactiva en vivo y matrices de cumplimiento limpias.",
+    "fr": "Standard B2B exécutif combinant un hero asymétrique orienté produit, une télémétrie interactive en direct et des matrices de conformité fines.",
+    "de": "B2B-Standard auf Entscheiderniveau mit asymmetrischem Produkt-Hero, interaktiver Live-Telemetrie und feinen Compliance-Matrizen."
   },
   "category": "enterprise",
   "colorScheme": "light",
@@ -34,11 +52,47 @@
       "Security & Compliance Vendors",
       "Global Treasury & API Products"
     ],
-    "zh": [
+    "zh-CN": [
       "B2B 基础设施与金融科技",
       "企业级云平台官网",
       "安全与合规服务商",
       "全球支付与 API 产品门户"
+    ],
+    "zh-TW": [
+      "B2B 基礎設施與金融科技",
+      "企業級雲端平台官網",
+      "安全與合規服務商",
+      "全球支付與 API 產品門戶"
+    ],
+    "ja": [
+      "B2B インフラ・フィンテック",
+      "エンタープライズクラウド基盤",
+      "セキュリティ・コンプライアンス製品",
+      "グローバル決済・API サービス"
+    ],
+    "ko": [
+      "B2B 인프라 및 핀테크",
+      "엔터프라이즈 클라우드 플랫폼",
+      "보안 및 컴플라이언스 솔루션",
+      "글로벌 자금 결제 및 API 제품"
+    ],
+    "es": [
+      "Infraestructura B2B y fintech",
+      "Plataformas cloud empresariales",
+      "Proveedores de seguridad y cumplimiento",
+      "Productos globales de tesorería y API"
+    ],
+    "fr": [
+      "Infrastructure B2B et fintech",
+      "Plateformes cloud d'entreprise",
+      "Acteurs sécurité et conformité",
+      "Produits mondiaux de trésorerie et d'API"
+    ],
+    "de": [
+      "B2B-Infrastruktur & Fintech",
+      "Enterprise-Cloud-Plattformen",
+      "Sicherheits- & Compliance-Anbieter",
+      "Globale Treasury- & API-Produkte"
     ]
   },
   "verifiedWith": ["Claude", "Gemini", "GPT"],

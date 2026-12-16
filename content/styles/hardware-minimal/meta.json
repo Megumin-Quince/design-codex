@@ -3,15 +3,33 @@
   "version": "1.0.0",
   "name": {
     "en": "Flagship Hardware Narrative",
-    "zh": "旗舰硬件极简叙事风"
+    "zh-CN": "旗舰硬件极简叙事风",
+    "zh-TW": "旗艦硬體極簡敘事風",
+    "ja": "フラッグシップ・ハードウェア・ナラティブ",
+    "ko": "플래그십 하드웨어 내러티브",
+    "es": "Narrativa minimalista de hardware",
+    "fr": "Narration matérielle minimaliste",
+    "de": "Flaggschiff-Hardware-Narrativ"
   },
   "tagline": {
     "en": "Gallery-grade whitespace, monumental typography, and disciplined scroll cadence for flagship physical products.",
-    "zh": "画廊级大留白、纪念碑式大字排版与克制的叙事节奏，专为旗舰硬件与消费电子发布页打造。"
+    "zh-CN": "画廊级大留白、纪念碑式大字排版与克制的叙事节奏，专为旗舰硬件与消费电子发布页打造。",
+    "zh-TW": "畫廊級大留白、紀念碑式大字排版與克制的敘事節奏，專為旗艦硬體與消費電子發表頁打造。",
+    "ja": "ギャラリー級の余白、堂々としたタイポグラフィ、節度あるスクロールリズムで魅せるフラッグシップ製品向けスタイル。",
+    "ko": "갤러리급 여백, 압도적인 타이포그래피, 절제된 스크롤 리듬을 갖춘 플래그십 하드웨어 제품 런칭 스타일.",
+    "es": "Espacio en blanco de galería, tipografía monumental y ritmo de desplazamiento disciplinado para productos insignia.",
+    "fr": "Espaces blancs dignes d'une galerie, typographie monumentale et rythme de défilement maîtrisé pour produits phares.",
+    "de": "Galeriewürdiger Weißraum, monumentale Typografie und disziplinierter Scroll-Rhythmus für Flaggschiff-Hardware."
   },
   "description": {
     "en": "An architectural product-launch standard that prioritizes optical breathing room, tactile surface contrast, and progressive technical revelation over decorative chrome.",
-    "zh": "以视觉呼吸感、柔和材质对比和渐进式参数揭示为核心的硬件发布页规范，彻底剥离多余装饰与渐变噪声。"
+    "zh-CN": "以视觉呼吸感、柔和材质对比和渐进式参数揭示为核心的硬件发布页规范，彻底剥离多余装饰与渐变噪声。",
+    "zh-TW": "以視覺呼吸感、柔和材質對比和漸進式參數揭示為核心的硬體發表頁規範，徹底剝離多餘裝飾與漸層雜訊。",
+    "ja": "装飾的な要素を排し、視覚的な余白、触覚的な質感コントラスト、段階的な技術仕様の開示を重視した製品発表ページ標準。",
+    "ko": "불필요한 장식을 배제하고 시각적 여유, 촉각적 표면 대비, 점진적인 기술 사양 공개에 집중한 건축적 제품 런칭 표준.",
+    "es": "Estándar arquitectónico de lanzamiento que prioriza el aire visual, el contraste táctil de superficies y la revelación técnica progresiva frente al adorno.",
+    "fr": "Standard architectural de lancement privilégiant la respiration visuelle, le contraste tactile des surfaces et la révélation technique progressive.",
+    "de": "Architektonischer Produktlaunch-Standard mit Fokus auf optische Luftigkeit, haptischen Flächenkontrast und schrittweise Technik-Enthüllung."
   },
   "category": "hardware",
   "colorScheme": "light",
@@ -34,11 +52,47 @@
       "Industrial Design Studios",
       "Flagship Single-Product Pages"
     ],
-    "zh": [
+    "zh-CN": [
       "消费级硬件新品发布页",
       "声学设备与智能穿戴",
       "工业设计工作室官网",
       "旗舰单品故事长页"
+    ],
+    "zh-TW": [
+      "消費級硬體新品發表頁",
+      "聲學設備與智慧穿戴",
+      "工業設計工作室官網",
+      "旗艦單品故事長頁"
+    ],
+    "ja": [
+      "コンシューマーハードウェア発表ページ",
+      "オーディオ・ウェアラブル製品",
+      "インダストリアルデザインスタジオ",
+      "フラッグシップ単品ランディングページ"
+    ],
+    "ko": [
+      "소비자 하드웨어 신제품 런칭",
+      "오디오 및 웨어러블 기기",
+      "산업 디자인 스튜디오",
+      "플래그십 단일 제품 스토리 페이지"
+    ],
+    "es": [
+      "Lanzamientos de hardware de consumo",
+      "Audio y wearables",
+      "Estudios de diseño industrial",
+      "Páginas insignia de producto único"
+    ],
+    "fr": [
+      "Lancements de matériel grand public",
+      "Audio et objets connectés",
+      "Studios de design industriel",
+      "Pages phares mono-produit"
+    ],
+    "de": [
+      "Consumer-Hardware-Launches",
+      "Audio & Wearables",
+      "Studios für Industriedesign",
+      "Flaggschiff-Einzelproduktseiten"
     ]
   },
   "verifiedWith": ["Claude", "Gemini", "GPT"],

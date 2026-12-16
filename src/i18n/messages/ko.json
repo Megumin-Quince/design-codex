@@ -1,0 +1,174 @@
+{
+  "meta": {
+    "siteTitle": "Design Codex — 오픈소스 AI 디자인 표준 라이브러리",
+    "siteTitleTemplate": "%s | Design Codex",
+    "siteDescription": "사람을 위한 인터랙티브 벤치마크 데모와 AI 코딩 에이전트를 위한 기계 판독형 DESIGN.md 명세 및 CSS 토큰을 제공하는 오픈소스 라이브러리입니다.",
+    "contributingTitle": "기여하기",
+    "contributingDescription": "Design Codex에 엄선된 AI 디자인 표준, 인터랙티브 데모 및 번역을 기여하는 방법입니다.",
+    "styleNotFoundTitle": "스타일을 찾을 수 없음",
+    "notFoundTitle": "페이지를 찾을 수 없습니다",
+    "notFoundDesc": "요청하신 디자인 표준이나 페이지가 존재하지 않거나 이동되었습니다.",
+    "notFoundBack": "표준 라이브러리로 돌아가기"
+  },
+  "nav": {
+    "explore": "디자인 표준",
+    "llmsTxt": "llms.txt",
+    "contribute": "기여하기",
+    "github": "GitHub",
+    "mainNavAria": "주요 내비게이션",
+    "switchLangAria": "인터페이스 언어 전환"
+  },
+  "categories": {
+    "hardware": "하드웨어 및 제품",
+    "enterprise": "엔터프라이즈 및 B2B",
+    "developer-saas": "개발자 SaaS"
+  },
+  "hero": {
+    "badge": "AI를 위한 엄선된 오픈소스 디자인 표준",
+    "title": "AI가 천편일률적인 웹사이트를 만들게 두지 마세요.",
+    "subtitle": "사람을 위한 인터랙티브 벤치마크 페이지를 탐색하고, 어떤 AI 코딩 에이전트든 디자인 일탈 없이 실행할 수 있는 기계 판독형 DESIGN.md 명세와 CSS 토큰을 복사하세요.",
+    "primaryCta": "표준 둘러보기",
+    "secondaryCta": "/llms.txt 읽기",
+    "aiReadyNote": "Cursor, Claude Code, Antigravity, Gemini 및 GPT 지원"
+  },
+  "workflow": {
+    "step1Title": "1. 라이브 시각 표준 선택",
+    "step1Desc": "정적 스크린샷이 아니라 데스크톱, 태블릿, 모바일 뷰포트에서 실제 인터랙티브 데모를 확인하세요.",
+    "step2Title": "2. AI 디자인 팩 복사",
+    "step2Desc": "한 번의 클릭으로 DESIGN.md 규칙, 단일 진실 공급원 CSS 토큰, 안티패턴 및 기본 HTML을 묶어 복사합니다.",
+    "step3Title": "3. AI 특유의 상투성 없이 생성",
+    "step3Desc": "또는 코딩 에이전트에 /specs/[slug] 및 /llms.txt를 직접 연결해 표준을 자동으로 불러오게 하세요."
+  },
+  "gallery": {
+    "searchPlaceholder": "스타일, 산업군 또는 태그 검색...",
+    "allCategories": "전체 카테고리",
+    "allThemes": "전체 모드",
+    "lightTheme": "라이트",
+    "darkTheme": "다크",
+    "resultsCount": "{count}개 표준",
+    "emptyTitle": "일치하는 디자인 표준이 없습니다",
+    "emptyDesc": "검색어를 지우거나 다른 카테고리 필터를 선택해 보세요.",
+    "resetFilters": "필터 초기화",
+    "openWorkbench": "미리보기 및 명세",
+    "copyPrompt": "AI 프롬프트 복사",
+    "copied": "복사됨",
+    "verifiedLabel": "검증됨",
+    "paletteAria": "색상 팔레트"
+  },
+  "workbench": {
+    "backToGallery": "전체 표준",
+    "promptModeLabel": "프롬프트 형식",
+    "promptModeEn": "영문 원본 명세",
+    "promptModeLocalized": "한국어 작업 래퍼",
+    "copyAiPrompt": "AI 프롬프트 복사",
+    "copySpecUrl": "/specs URL 복사",
+    "copiedPrompt": "프롬프트 복사 완료",
+    "copiedUrl": "명세 URL 복사 완료",
+    "openFullscreen": "전체 화면 데모",
+    "bestForTitle": "적합한 용도",
+    "verifiedTitle": "검증된 모델",
+    "authorLabel": "큐레이터",
+    "byAuthor": "큐레이터: {author}",
+    "inspectorAria": "디자인 표준 인스펙터",
+    "iframeTitle": "{name} 인터랙티브 데모",
+    "colorSchemes": {
+      "light": "라이트",
+      "dark": "다크"
+    },
+    "tabs": {
+      "preview": "라이브 미리보기",
+      "spec": "DESIGN.md",
+      "tokens": "CSS 토큰",
+      "snippet": "스니펫 및 사용법"
+    },
+    "previewControls": {
+      "desktop": "데스크톱",
+      "tablet": "태블릿 (768px)",
+      "mobile": "모바일 (390px)",
+      "reload": "새로고침",
+      "isolatedNote": "content/styles/{slug}/tokens.css를 직접 사용하는 격리된 iframe"
+    },
+    "specTab": {
+      "rawEndpointLabel": "기계 판독 엔드포인트",
+      "copyMarkdown": "DESIGN.md 복사",
+      "copiedMarkdown": "복사됨"
+    },
+    "tokensTab": {
+      "paletteTitle": "핵심 팔레트",
+      "tableTitle": "파싱된 사용자 지정 속성 (단일 진실 공급원)",
+      "rawCssTitle": "tokens.css",
+      "copyCss": "tokens.css 복사",
+      "copiedCss": "복사됨",
+      "tokenNameCol": "변수",
+      "tokenValueCol": "값",
+      "clickToCopy": "원하는 값을 클릭해 복사하세요",
+      "categories": {
+        "colors": "색상",
+        "typography": "타이포그래피",
+        "spacing": "간격 및 모서리",
+        "motion": "모션 및 효과",
+        "other": "기타"
+      }
+    },
+    "snippetTab": {
+      "baselineTitle": "기본 HTML + CSS 레퍼런스",
+      "copySnippet": "snippet.html 복사",
+      "copiedSnippet": "복사됨",
+      "agentUsageTitle": "AI 에이전트에 이 표준을 전달하는 방법",
+      "agentUsageDesc": "워크플로에 따라 설정 없는 URL 직접 불러오기 또는 프롬프트 붙여넣기 중 선택하세요.",
+      "cursorTipTitle": "직접 에이전트 URL (/specs)",
+      "cursorTipBody": "Cursor, Claude Code 또는 Antigravity에 /specs URL을 붙여넣고 UI를 구성하기 전에 먼저 읽어오도록 요청하세요.",
+      "urlTipTitle": "프롬프트 번들 복사",
+      "urlTipBody": "위의 'AI 프롬프트 복사'를 클릭한 뒤, 마지막에 자신의 제품이나 비즈니스 도메인을 한 문장으로 덧붙이세요."
+    }
+  },
+  "contributing": {
+    "eyebrow": "오픈소스 큐레이션 프로토콜",
+    "title": "디자인 표준 기여하기",
+    "subtitle": "Design Codex는 엄선된 오픈소스입니다. 파일 시스템 기반이며 명세 계층은 프레임워크에 독립적이고, 타이포그래피와 대비 완성도를 엄격히 검토합니다.",
+    "philosophyTitle": "양보다 엄선된 품질",
+    "philosophyBody": "각 PR은 content/styles/[slug]/ 아래에 독립된 폴더를 추가합니다. 기존 상표 복제, 저작권이 있는 브랜드 에셋, 일반적인 템플릿은 거절하며, 구조적 문법을 독창적인 가상 브랜드 쇼케이스로 추상화합니다.",
+    "anatomyTitle": "필수 스타일 폴더 구조",
+    "anatomyDesc": "각 스타일은 4개의 파일 디렉터리와 src/demos/registry.ts에 등록된 1개의 격리된 데모 페이지로 구성됩니다.",
+    "checklistTitle": "PR 승인 체크리스트",
+    "checklistItems": [
+      "독창적인 가상 브랜드명 및 카피(제3자 상표나 스크래핑된 에셋 금지).",
+      "AI 상투성을 금지하는 명시적 Anti-Patterns를 포함한 8개 섹션의 완전한 DESIGN.md.",
+      ":root에 8개 이상의 CSS 사용자 지정 속성을 정의한 단일 진실 공급원 tokens.css.",
+      "데스크톱, 768px 태블릿, 390px 모바일에서 검증된 인터랙티브 React 데모.",
+      "meta.json에 완전한 영어(`en`) 텍스트 포함(추가 언어 번역은 선택 사항).",
+      "README.md 및 docs/README.*.md 번역을 업데이트하고 `npm run validate`, `npm run lint`, `npm run build`를 통과."
+    ],
+    "commandsTitle": "로컬 검증 명령어",
+    "aiProtocolTitle": "기계 판독형 엔드포인트",
+    "aiProtocolDesc": "병합된 모든 표준은 자율 코딩 에이전트를 위해 순수 Markdown과 원본 CSS로 자동 노출됩니다.",
+    "backHome": "표준 라이브러리로 돌아가기"
+  },
+  "footer": {
+    "tagline": "오픈소스 AI 디자인 표준 라이브러리. 사람에게는 라이브 데모, 에이전트에게는 구조화된 명세를 제공합니다.",
+    "license": "MIT 라이선스 · 큐레이션 오픈소스",
+    "endpoints": "AI 엔드포인트",
+    "community": "프로젝트",
+    "githubRepo": "GitHub 저장소",
+    "languageLabel": "언어"
+  },
+  "promptTemplate": {
+    "title": "디자인 표준 명세 팩: {name} ({englishName})",
+    "source": "출처: Design Codex ({url})",
+    "metaLine": "슬러그: `{slug}` | 카테고리: `{category}` | 색상 모드: `{colorScheme}` | 버전: `{version}`",
+    "instructionsHeading": "AI 코딩 에이전트 지침",
+    "instructionsIntro": "아래 디자인 시스템 명세를 엄격히 준수하여 요청된 웹 페이지 또는 애플리케이션을 구현하세요:",
+    "rules": [
+      "**디자인 문법 준수**: `DESIGN.md`의 타이포그래피, 간격, 레이아웃 리듬, 컴포넌트 구조 및 금지 사항(Anti-Patterns)을 모두 따르고 일반적인 템플릿 스타일로 회귀하지 마세요.",
+      "**정확한 토큰 사용**: `tokens.css`의 CSS 사용자 지정 속성을 그대로 불러오거나 Tailwind CSS 테마 변수에 직접 매핑하여 스타일 기반으로 사용하세요.",
+      "**언어 및 콘텐츠 현지화**: **자연스럽고 매끄러운 한국어**로 페이지 카피를 작성하고, 모든 가상 브랜드명과 예시 내용을 사용자의 실제 제품 및 비즈니스 내용으로 교체하세요.",
+      "**접근성 및 반응형**: 본문 텍스트 WCAG AA 대비(`>= 4.5:1`), 키보드 포커스 가시성, `prefers-reduced-motion` 준수, 벡터 SVG 아이콘(구조적 이모지 금지), 그리고 데스크톱·768px 태블릿·390px 모바일에서의 깔끔한 레이아웃을 보장하세요."
+    ],
+    "sectionSpec": "1. 디자인 명세 (DESIGN.md)",
+    "sectionTokens": "2. 디자인 토큰 (tokens.css)",
+    "sectionSnippet": "3. 기본 참조 스니펫 (snippet.html)",
+    "requirementsHeading": "내 제품 / 페이지 요구사항",
+    "requirementsHint1": "아래에 생성할 페이지 주제, 대상 사용자 및 핵심 섹션을 작성하세요:",
+    "requirementsHint2": "예: \"위 표준을 참고하여 [제품/산업]을 위한 히어로, 핵심 기능, 지표 증명 및 하단 CTA가 포함된 완성된 랜딩 페이지를 만들어 주세요.\""
+  }
+}

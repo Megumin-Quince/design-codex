@@ -7,7 +7,10 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
-    "validate": "node scripts/validate-styles.mjs"
+    "validate": "node scripts/validate-styles.mjs && node scripts/validate-i18n.mjs",
+    "validate:styles": "node scripts/validate-styles.mjs",
+    "validate:i18n": "node scripts/validate-i18n.mjs",
+    "i18n:sync-nav": "node scripts/validate-i18n.mjs --sync-nav"
   },
   "dependencies": {
     "lucide-react": "^1.89.0",

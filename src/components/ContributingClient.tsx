@@ -1,11 +1,11 @@
 "use client";
 
-import Link from "next/link";
 import { ArrowLeft, CheckCircle2, FolderTree, Terminal } from "lucide-react";
 import { useLocale } from "./LocaleProvider";
+import { LocalizedLink } from "./LocalizedLink";
 
 const DIRECTORY_TREE = `content/styles/<your-slug>/
-├── meta.json       # Bilingual metadata, palette, category, tags
+├── meta.json       # Localized metadata (en required, other locales optional)
 ├── DESIGN.md       # 8-section AI spec + strict anti-patterns
 ├── tokens.css      # :root CSS custom properties (Single Source of Truth)
 └── snippet.html    # ~60-line clean framework-agnostic baseline
@@ -18,13 +18,13 @@ export function ContributingClient() {
 
   return (
     <div className="mx-auto max-w-4xl px-4 pb-20 pt-10 sm:px-6">
-      <Link
+      <LocalizedLink
         href="/"
         className="inline-flex items-center gap-1.5 text-xs font-medium text-neutral-600 transition-colors hover:text-neutral-950"
       >
-        <ArrowLeft className="h-3.5 w-3.5" aria-hidden="true" />
+        <ArrowLeft className="h-3.5 w-3.5 rtl:rotate-180" aria-hidden="true" />
         {t.contributing.backHome}
-      </Link>
+      </LocalizedLink>
 
       <div className="mt-6 border-b border-neutral-200 pb-8">
         <p className="text-xs font-semibold tracking-wider text-neutral-500">
@@ -91,7 +91,7 @@ export function ContributingClient() {
             </h2>
           </div>
           <pre className="codex-code mt-4 overflow-x-auto rounded-xl p-4 text-xs leading-relaxed">
-            <code>{`npm run validate   # Check meta.json, DESIGN.md, tokens.css & registry
+            <code>{`npm run validate   # Check styles, i18n dictionaries & README sync
 npm run lint       # Run ESLint across app and demos
 npm run build      # Verify static pre-rendering & TypeScript`}</code>
           </pre>

@@ -1,0 +1,174 @@
+{
+  "meta": {
+    "siteTitle": "Design Codex — Open-Source AI Design Standards",
+    "siteTitleTemplate": "%s | Design Codex",
+    "siteDescription": "Curated live interactive design benchmarks for humans paired with machine-readable DESIGN.md specifications and CSS tokens for AI coding agents.",
+    "contributingTitle": "Contributing",
+    "contributingDescription": "How to contribute curated AI design standards, live interactive demos, and translations to Design Codex.",
+    "styleNotFoundTitle": "Style Not Found",
+    "notFoundTitle": "Page not found",
+    "notFoundDesc": "The design standard or page you requested does not exist or may have been moved.",
+    "notFoundBack": "Back to Standards"
+  },
+  "nav": {
+    "explore": "Standards",
+    "llmsTxt": "llms.txt",
+    "contribute": "Contribute",
+    "github": "GitHub",
+    "mainNavAria": "Main navigation",
+    "switchLangAria": "Switch interface language"
+  },
+  "categories": {
+    "hardware": "Hardware & Product",
+    "enterprise": "Enterprise & B2B",
+    "developer-saas": "Developer SaaS"
+  },
+  "hero": {
+    "badge": "CURATED OPEN-SOURCE DESIGN STANDARDS FOR AI",
+    "title": "Stop prompting AI for generic websites.",
+    "subtitle": "Browse live interactive benchmark pages for humans, and copy machine-readable DESIGN.md specs + CSS tokens that any AI coding agent can execute with zero aesthetic drift.",
+    "primaryCta": "Browse Standards",
+    "secondaryCta": "Read /llms.txt",
+    "aiReadyNote": "Works with Cursor, Claude Code, Antigravity, Gemini & GPT"
+  },
+  "workflow": {
+    "step1Title": "1. Pick a live visual standard",
+    "step1Desc": "Inspect real interactive demos at desktop, tablet, and mobile viewports—not static screenshots.",
+    "step2Title": "2. Copy the AI Design Pack",
+    "step2Desc": "One click bundles DESIGN.md rules, single-source CSS tokens, anti-patterns, and baseline HTML.",
+    "step3Title": "3. Generate without AI clichés",
+    "step3Desc": "Or point your coding agent directly to /specs/[slug] and /llms.txt for automatic standard ingestion."
+  },
+  "gallery": {
+    "searchPlaceholder": "Search styles, industries, or tags...",
+    "allCategories": "All Categories",
+    "allThemes": "All Modes",
+    "lightTheme": "Light",
+    "darkTheme": "Dark",
+    "resultsCount": "{count} standards",
+    "emptyTitle": "No matching design standards",
+    "emptyDesc": "Try clearing your search query or switching category filters.",
+    "resetFilters": "Reset filters",
+    "openWorkbench": "Inspect & Preview",
+    "copyPrompt": "Copy AI Prompt",
+    "copied": "Copied",
+    "verifiedLabel": "Tested",
+    "paletteAria": "Color palette"
+  },
+  "workbench": {
+    "backToGallery": "All Standards",
+    "promptModeLabel": "Prompt Format",
+    "promptModeEn": "English Spec",
+    "promptModeLocalized": "English Task Wrapper",
+    "copyAiPrompt": "Copy AI Prompt",
+    "copySpecUrl": "Copy /specs URL",
+    "copiedPrompt": "AI Prompt Copied",
+    "copiedUrl": "Spec URL Copied",
+    "openFullscreen": "Fullscreen Demo",
+    "bestForTitle": "Best Suited For",
+    "verifiedTitle": "Verified With",
+    "authorLabel": "Curator",
+    "byAuthor": "by {author}",
+    "inspectorAria": "Design standard inspector",
+    "iframeTitle": "{name} interactive demo",
+    "colorSchemes": {
+      "light": "Light",
+      "dark": "Dark"
+    },
+    "tabs": {
+      "preview": "Live Preview",
+      "spec": "DESIGN.md",
+      "tokens": "CSS Tokens",
+      "snippet": "Snippet & AI Usage"
+    },
+    "previewControls": {
+      "desktop": "Desktop",
+      "tablet": "Tablet (768px)",
+      "mobile": "Mobile (390px)",
+      "reload": "Reload",
+      "isolatedNote": "Isolated iframe consuming content/styles/{slug}/tokens.css directly"
+    },
+    "specTab": {
+      "rawEndpointLabel": "Machine endpoint",
+      "copyMarkdown": "Copy DESIGN.md",
+      "copiedMarkdown": "Copied"
+    },
+    "tokensTab": {
+      "paletteTitle": "Core Palette",
+      "tableTitle": "Parsed Custom Properties (Single Source of Truth)",
+      "rawCssTitle": "tokens.css",
+      "copyCss": "Copy tokens.css",
+      "copiedCss": "Copied",
+      "tokenNameCol": "Variable",
+      "tokenValueCol": "Value",
+      "clickToCopy": "Click any value to copy",
+      "categories": {
+        "colors": "Colors",
+        "typography": "Typography",
+        "spacing": "Spacing & Radii",
+        "motion": "Motion & Effects",
+        "other": "Other"
+      }
+    },
+    "snippetTab": {
+      "baselineTitle": "Baseline HTML + CSS Reference",
+      "copySnippet": "Copy snippet.html",
+      "copiedSnippet": "Copied",
+      "agentUsageTitle": "How to Feed This Standard to Your AI Agent",
+      "agentUsageDesc": "Choose either zero-setup URL ingestion or direct prompt pasting depending on your workflow.",
+      "cursorTipTitle": "Direct Agent URL (/specs)",
+      "cursorTipBody": "Paste the /specs URL into Cursor, Claude Code, or Antigravity and ask the agent to fetch it before scaffolding your UI.",
+      "urlTipTitle": "Prompt Bundle Copy",
+      "urlTipBody": "Click 'Copy AI Prompt' above, then append one sentence describing your own product or business domain."
+    }
+  },
+  "contributing": {
+    "eyebrow": "OPEN-SOURCE CURATION PROTOCOL",
+    "title": "Contribute a Design Standard",
+    "subtitle": "Design Codex is curated open source: file-system driven, framework-agnostic at the spec layer, and strictly reviewed for typographic and contrast craft.",
+    "philosophyTitle": "Curated Quality Over Volume",
+    "philosophyBody": "Every pull request adds a self-contained folder under content/styles/[slug]/. We reject trademarked clones, copyrighted brand assets, and generic template dumps. Abstract the architectural grammar into an original fictional showcase.",
+    "anatomyTitle": "Required Style Folder Anatomy",
+    "anatomyDesc": "Each style is a 4-file directory paired with one isolated demo page in src/demos/registry.ts.",
+    "checklistTitle": "PR Acceptance Checklist",
+    "checklistItems": [
+      "Original fictional brand name & copy (no third-party trademarks or scraped assets).",
+      "Complete 8-section DESIGN.md with explicit Anti-Patterns banning AI clichés.",
+      "Single-source-of-truth tokens.css with >= 8 CSS custom properties on :root.",
+      "Interactive React demo verified at Desktop, 768px Tablet, and 390px Mobile.",
+      "meta.json provides complete English (`en`) copy; additional locale translations are optional.",
+      "Update README.md and all docs/README.*.md translations, and pass `npm run validate`, `npm run lint`, and `npm run build`."
+    ],
+    "commandsTitle": "Local Verification Commands",
+    "aiProtocolTitle": "Machine-Readable Endpoints",
+    "aiProtocolDesc": "Every merged standard is automatically exposed as plain Markdown and raw CSS for autonomous coding agents.",
+    "backHome": "Back to Standards"
+  },
+  "footer": {
+    "tagline": "Open-source AI design standards library. Live demos for humans, structured specs for agents.",
+    "license": "MIT License · Curated Open Source",
+    "endpoints": "AI Endpoints",
+    "community": "Project",
+    "githubRepo": "GitHub Repository",
+    "languageLabel": "Languages"
+  },
+  "promptTemplate": {
+    "title": "Design Standard Specification: {name} ({englishName})",
+    "source": "Source: Design Codex ({url})",
+    "metaLine": "Slug: `{slug}` | Category: `{category}` | Color Scheme: `{colorScheme}` | Version: `{version}`",
+    "instructionsHeading": "Instructions for the AI Coding Agent",
+    "instructionsIntro": "Build the requested web page or application while strictly adhering to the design system specification below:",
+    "rules": [
+      "**Follow the Design Grammar**: Obey every typography, spacing, layout rhythm, component anatomy, and anti-pattern rule in `DESIGN.md`. Do not fall back to generic template aesthetics.",
+      "**Use the Exact Tokens**: Import or map the CSS custom properties from `tokens.css` directly as your styling foundation.",
+      "**Adapt Content Cleanly**: Write natural, idiomatic English copy and replace any fictional example brand names with the user's actual product or domain.",
+      "**Accessibility & Responsiveness**: Ensure WCAG AA contrast (`>= 4.5:1` for body text), keyboard focus visibility, `prefers-reduced-motion` safety, vector SVG icons (no structural emojis), and clean layouts across desktop, 768px tablet, and 390px mobile viewports."
+    ],
+    "sectionSpec": "1. Design Specification (DESIGN.md)",
+    "sectionTokens": "2. Design Tokens (tokens.css)",
+    "sectionSnippet": "3. Baseline Reference Snippet (snippet.html)",
+    "requirementsHeading": "My Product / Page Requirements",
+    "requirementsHint1": "Add your target page topic, audience, and core sections below:",
+    "requirementsHint2": "Example: \"Using the standard above, build a complete landing page for [product/industry] featuring a hero, core capabilities, metric proof, and closing CTA.\""
+  }
+}

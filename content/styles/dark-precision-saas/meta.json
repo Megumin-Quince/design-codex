@@ -3,15 +3,33 @@
   "version": "1.0.0",
   "name": {
     "en": "Precision Dark Developer SaaS",
-    "zh": "精密暗黑开发者 SaaS 风"
+    "zh-CN": "精密暗黑开发者 SaaS 风",
+    "zh-TW": "精密暗黑開發者 SaaS 風",
+    "ja": "プレシジョン・ダーク開発者 SaaS",
+    "ko": "프리시전 다크 개발자 SaaS",
+    "es": "SaaS oscuro de precisión para devs",
+    "fr": "SaaS développeur sombre de précision",
+    "de": "Präzises Dark-Developer-SaaS"
   },
   "tagline": {
     "en": "Obsidian surfaces, 1px translucent hairlines, and high-density telemetry interfaces built for developer tools.",
-    "zh": "深邃黑曜石基底、1px 半透明发丝边框与高信噪比遥测工作台，专为开发者工具与 AI SaaS 打造。"
+    "zh-CN": "深邃黑曜石基底、1px 半透明发丝边框与高信噪比遥测工作台，专为开发者工具与 AI SaaS 打造。",
+    "zh-TW": "深邃黑曜石基底、1px 半透明髮絲邊框與高訊噪比遙測工作台，專為開發者工具與 AI SaaS 打造。",
+    "ja": "黒曜石のサーフェス、1px の半透明ヘアライン境界線、高密度テレメトリ UI を備えた開発者ツール向けダーク標準。",
+    "ko": "옵시디언 표면, 1px 반투명 헤어라인, 고밀도 텔레메트리 인터페이스를 갖춘 개발자 도구 전용 다크 스타일.",
+    "es": "Superficies obsidiana, líneas finas translúcidas de 1px e interfaces de telemetría de alta densidad para herramientas dev.",
+    "fr": "Surfaces obsidienne, filets translucides de 1px et interfaces de télémétrie haute densité pour outils développeurs.",
+    "de": "Obsidian-Flächen, 1px halbtransparente Haarlinien und dichte Telemetrie-Oberflächen für Entwicklertools."
   },
   "description": {
     "en": "A disciplined dark-mode product standard emphasizing crisp contrast, keyboard-first workflows, and subtle radial atmosphere without neon bloat.",
-    "zh": "克制的高精度暗黑产品规范，强调清晰的对比度、键盘优先交互与微弱顶部光晕，拒绝廉价霓虹光效。"
+    "zh-CN": "克制的高精度暗黑产品规范，强调清晰的对比度、键盘优先交互与微弱顶部光晕，拒绝廉价霓虹光效。",
+    "zh-TW": "克制的高精度暗黑產品規範，強調清晰的對比度、鍵盤優先互動與微弱頂部光暈，拒絕廉價霓虹光效。",
+    "ja": "過剰なネオンを排し、鮮明なコントラスト、キーボードファーストの操作性、控えめな放射状グローを重視したダークモード標準。",
+    "ko": "과한 네온 효과를 배제하고 선명한 대비, 키보드 우선 워크플로, 은은한 상단 방사형 분위기를 강조한 다크 모드 표준.",
+    "es": "Estándar en modo oscuro disciplinado que prioriza el contraste nítido, flujos centrados en el teclado y atmósfera radial sutil sin neón excesivo.",
+    "fr": "Standard mode sombre maîtrisé mettant l'accent sur un contraste net, les flux clavier et une atmosphère radiale subtile sans excès néon.",
+    "de": "Disziplinierter Dark-Mode-Standard mit scharfem Kontrast, Keyboard-first-Workflows und dezenter radialer Atmosphäre ohne Neon-Ballast."
   },
   "category": "developer-saas",
   "colorScheme": "dark",
@@ -34,11 +52,47 @@
       "AI Coding & Workflow Platforms",
       "Technical Documentation Portals"
     ],
-    "zh": [
+    "zh-CN": [
       "开发者工具与 CLI 产品",
       "可观测性与云原生 SaaS",
       "AI 编程与工作流平台",
       "技术基础设施产品官网"
+    ],
+    "zh-TW": [
+      "開發者工具與 CLI 產品",
+      "可觀測性與雲原生 SaaS",
+      "AI 開發與工作流平台",
+      "技術基礎設施產品官網"
+    ],
+    "ja": [
+      "開発者ツール・CLI 製品",
+      "オブザーバビリティ・インフラ SaaS",
+      "AI コーディング・ワークフロー基盤",
+      "技術ドキュメントポータル"
+    ],
+    "ko": [
+      "개발자 도구 및 CLI 제품",
+      "옵저버빌리티 및 인프라 SaaS",
+      "AI 코딩 및 워크플로 플랫폼",
+      "기술 문서 포털"
+    ],
+    "es": [
+      "Herramientas para desarrolladores y CLI",
+      "SaaS de observabilidad e infraestructura",
+      "Plataformas de código y flujos con IA",
+      "Portales de documentación técnica"
+    ],
+    "fr": [
+      "Outils développeurs et CLI",
+      "SaaS d'observabilité et d'infrastructure",
+      "Plateformes de code et workflows IA",
+      "Portails de documentation technique"
+    ],
+    "de": [
+      "Entwicklertools & CLIs",
+      "Observability- & Infra-SaaS",
+      "KI-Coding- & Workflow-Plattformen",
+      "Technische Dokumentationsportale"
     ]
   },
   "verifiedWith": ["Claude", "Gemini", "GPT"],

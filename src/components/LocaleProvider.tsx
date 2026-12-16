@@ -5,97 +5,107 @@ import {
   useCallback,
   useContext,
   useEffect,
-  useSyncExternalStore,
+  useMemo,
   type ReactNode,
 } from "react";
-import { DICTIONARY, type UiDictionary } from "@/lib/i18n";
-import type { Locale } from "@/lib/types";
+import { useRouter } from "next/navigation";
+import {
+  LOCALE_COOKIE_NAME,
+  getLocaleConfig,
+  localizePath,
+  stripLocalePrefix,
+  type Locale,
+  type LocaleConfig,
+} from "@/i18n/config";
+import type { UiDictionary } from "@/i18n/dictionaries";
 
 interface LocaleContextValue {
   locale: Locale;
+  config: LocaleConfig;
   setLocale: (next: Locale) => void;
+  localizePath: (href: string) => string;
   t: UiDictionary;
 }
 
-const STORAGE_KEY = "design-codex-locale";
-const listeners = new Set<() => void>();
+const LocaleContext = createContext<LocaleContextValue | null>(null);
 
-function readClientLocale(): Locale {
+export function persistLocaleCookie(locale: Locale) {
   try {
-    const params = new URLSearchParams(window.location.search);
-    const urlLang = params.get("lang");
-    if (urlLang === "zh" || urlLang === "en") return urlLang;
-
-    const saved = window.localStorage.getItem(STORAGE_KEY);
-    if (saved === "zh" || saved === "en") return saved;
-
-    if (navigator.language.toLowerCase().startsWith("zh")) return "zh";
+    document.cookie = `${LOCALE_COOKIE_NAME}=${encodeURIComponent(
+      locale
+    )}; Path=/; Max-Age=31536000; SameSite=Lax`;
   } catch {
-    // Ignore storage/navigator access errors.
+    // Ignore cookie errors in restricted contexts.
   }
-  return "en";
 }
 
-function subscribe(callback: () => void): () => void {
-  listeners.add(callback);
-  const onStorage = (event: StorageEvent) => {
-    if (event.key === STORAGE_KEY) callback();
-  };
-  window.addEventListener("storage", onStorage);
-  return () => {
-    listeners.delete(callback);
-    window.removeEventListener("storage", onStorage);
-  };
-}
-
-function getServerSnapshot(): Locale {
-  return "en";
-}
-
-const LocaleContext = createContext<LocaleContextValue>({
-  locale: "en",
-  setLocale: () => {},
-  t: DICTIONARY.en,
-});
-
-export function LocaleProvider({ children }: { children: ReactNode }) {
-  const locale = useSyncExternalStore(
-    subscribe,
-    readClientLocale,
-    getServerSnapshot
-  );
+export function LocaleProvider({
+  locale,
+  messages,
+  children,
+}: {
+  locale: Locale;
+  messages: UiDictionary;
+  children: ReactNode;
+}) {
+  const router = useRouter();
+  const config = useMemo(() => getLocaleConfig(locale), [locale]);
 
   useEffect(() => {
-    document.documentElement.lang = locale === "zh" ? "zh-CN" : "en";
-  }, [locale]);
+    document.documentElement.lang = config.htmlLang;
+    document.documentElement.dir = config.dir;
+  }, [config.dir, config.htmlLang]);
 
-  const setLocale = useCallback((next: Locale) => {
-    try {
-      window.localStorage.setItem(STORAGE_KEY, next);
-      const url = new URL(window.location.href);
-      if (url.searchParams.has("lang")) {
-        url.searchParams.set("lang", next);
-        window.history.replaceState({}, "", url.toString());
+  const setLocale = useCallback(
+    (next: Locale) => {
+      if (next === locale) return;
+      persistLocaleCookie(next);
+
+      let currentPathname = "/";
+      let search = "";
+      let hash = "";
+      try {
+        currentPathname = window.location.pathname || "/";
+        const params = new URLSearchParams(window.location.search);
+        params.delete("lang");
+        const query = params.toString();
+        search = query ? `?${query}` : "";
+        hash = window.location.hash || "";
+      } catch {
+        // Ignore window access issues.
       }
-    } catch {
-      // Ignore storage/history errors.
-    }
-    listeners.forEach((listener) => listener());
-  }, []);
+
+      const { pathname: stripped } = stripLocalePrefix(currentPathname);
+      router.push(localizePath(next, `${stripped}${search}${hash}`));
+    },
+    [locale, router]
+  );
+
+  const localizeForCurrent = useCallback(
+    (href: string) => localizePath(locale, href),
+    [locale]
+  );
+
+  const value = useMemo<LocaleContextValue>(
+    () => ({
+      locale,
+      config,
+      setLocale,
+      localizePath: localizeForCurrent,
+      t: messages,
+    }),
+    [config, locale, localizeForCurrent, messages, setLocale]
+  );
 
   return (
-    <LocaleContext.Provider
-      value={{
-        locale,
-        setLocale,
-        t: DICTIONARY[locale],
-      }}
-    >
-      {children}
-    </LocaleContext.Provider>
+    <LocaleContext.Provider value={value}>{children}</LocaleContext.Provider>
   );
 }
 
-export function useLocale() {
-  return useContext(LocaleContext);
+export function useLocale(): LocaleContextValue {
+  const ctx = useContext(LocaleContext);
+  if (!ctx) {
+    throw new Error("useLocale must be used within a LocaleProvider");
+  }
+  return ctx;
 }

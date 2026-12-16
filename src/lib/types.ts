@@ -1,18 +1,16 @@
-export type Locale = "en" | "zh";
+export type {
+  Locale,
+  LocaleConfig,
+  LocalizedList,
+  LocalizedRecord,
+  LocalizedText,
+  TextDirection,
+} from "@/i18n/config";
+import type { LocalizedList, LocalizedText } from "@/i18n/config";
 
 export type StyleCategory = "hardware" | "enterprise" | "developer-saas";
 
 export type ColorSchemeMode = "light" | "dark";
-
-export interface BilingualText {
-  en: string;
-  zh: string;
-}
-
-export interface BilingualList {
-  en: string[];
-  zh: string[];
-}
 
 export interface PaletteSwatch {
   name: string;
@@ -22,9 +20,9 @@ export interface PaletteSwatch {
 export interface StyleMeta {
   slug: string;
   version: string;
-  name: BilingualText;
-  tagline: BilingualText;
-  description: BilingualText;
+  name: LocalizedText;
+  tagline: LocalizedText;
+  description: LocalizedText;
   category: StyleCategory;
   colorScheme: ColorSchemeMode;
   palette: PaletteSwatch[];
@@ -34,7 +32,7 @@ export interface StyleMeta {
     mono: string;
   };
   tags: string[];
-  bestFor: BilingualList;
+  bestFor: LocalizedList;
   verifiedWith: string[];
   author: {
     name: string;

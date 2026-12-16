@@ -1,20 +1,23 @@
 "use client";
 
-import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { ArrowUpRight, FileCode2, Layers } from "lucide-react";
+import { stripLocalePrefix } from "@/i18n/config";
 import { SITE_CONFIG } from "@/lib/site-config";
+import { LanguageSwitcher } from "./LanguageSwitcher";
 import { useLocale } from "./LocaleProvider";
+import { LocalizedLink } from "./LocalizedLink";
 
 export function SiteHeader() {
-  const { locale, setLocale, t } = useLocale();
-  const pathname = usePathname();
+  const { t } = useLocale();
+  const pathname = usePathname() ?? "/";
+  const { pathname: cleanPathname } = stripLocalePrefix(pathname);
 
   return (
     <header className="sticky top-0 z-40 border-b border-neutral-200 bg-white/85 backdrop-blur-md">
       <div className="mx-auto flex h-16 max-w-6xl items-center justify-between px-4 sm:px-6">
         <div className="flex items-center gap-8">
-          <Link
+          <LocalizedLink
             href="/"
             className="inline-flex items-center gap-2.5 text-sm font-semibold tracking-tight text-neutral-950"
           >
@@ -34,23 +37,23 @@ export function SiteHeader() {
               />
             </svg>
             <span>{SITE_CONFIG.name}</span>
-          </Link>
+          </LocalizedLink>
 
           <nav
-            aria-label="Main navigation"
+            aria-label={t.nav.mainNavAria}
             className="hidden md:flex items-center gap-6 text-sm"
           >
-            <Link
+            <LocalizedLink
               href="/"
               className={`inline-flex items-center gap-1.5 transition-colors ${
-                pathname === "/"
+                cleanPathname === "/"
                   ? "font-medium text-neutral-950"
                   : "text-neutral-600 hover:text-neutral-950"
               }`}
             >
               <Layers className="h-3.5 w-3.5" aria-hidden="true" />
               {t.nav.explore}
-            </Link>
+            </LocalizedLink>
             <a
               href="/llms.txt"
               target="_blank"
@@ -60,56 +63,27 @@ export function SiteHeader() {
               <FileCode2 className="h-3.5 w-3.5" aria-hidden="true" />
               {t.nav.llmsTxt}
             </a>
-            <Link
+            <LocalizedLink
               href="/contributing"
               className={`transition-colors ${
-                pathname === "/contributing"
+                cleanPathname === "/contributing"
                   ? "font-medium text-neutral-950"
                   : "text-neutral-600 hover:text-neutral-950"
               }`}
             >
               {t.nav.contribute}
-            </Link>
+            </LocalizedLink>
           </nav>
         </div>
 
-        <div className="flex items-center gap-3">
-          <div
-            role="group"
-            aria-label={t.nav.switchLangAria}
-            className="inline-flex items-center rounded-lg border border-neutral-200 bg-neutral-100 p-0.5 text-xs font-medium"
-          >
-            <button
-              type="button"
-              onClick={() => setLocale("en")}
-              aria-pressed={locale === "en"}
-              className={`cursor-pointer rounded-md px-2.5 py-1 transition-colors ${
-                locale === "en"
-                  ? "bg-white text-neutral-950 shadow-xs"
-                  : "text-neutral-600 hover:text-neutral-950"
-              }`}
-            >
-              EN
-            </button>
-            <button
-              type="button"
-              onClick={() => setLocale("zh")}
-              aria-pressed={locale === "zh"}
-              className={`cursor-pointer rounded-md px-2.5 py-1 transition-colors ${
-                locale === "zh"
-                  ? "bg-white text-neutral-950 shadow-xs"
-                  : "text-neutral-600 hover:text-neutral-950"
-              }`}
-            >
-              中文
-            </button>
-          </div>
+        <div className="flex items-center gap-2.5 sm:gap-3">
+          <LanguageSwitcher />
 
           <a
             href={SITE_CONFIG.githubUrl}
             target="_blank"
             rel="noreferrer"
-            className="inline-flex items-center gap-1 rounded-lg border border-neutral-200 bg-white px-3 py-1.5 text-xs font-medium text-neutral-800 transition-colors hover:border-neutral-300 hover:bg-neutral-50"
+            className="inline-flex items-center gap-1 rounded-lg border border-neutral-200 bg-white px-2.5 py-1.5 text-xs font-medium text-neutral-800 transition-colors hover:border-neutral-300 hover:bg-neutral-50 sm:px-3"
           >
             <span>{t.nav.github}</span>
             <ArrowUpRight className="h-3.5 w-3.5 text-neutral-500" aria-hidden="true" />

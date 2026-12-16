@@ -1,7 +1,6 @@
 "use client";
 
 import { useMemo, useState } from "react";
-import Link from "next/link";
 import {
   ArrowRight,
   Check,
@@ -12,10 +11,18 @@ import {
   Sparkles,
   Sun,
 } from "lucide-react";
+import {
+  DEFAULT_LOCALE,
+  formatMessage,
+  getAllLocalizedListValues,
+  getAllLocalizedValues,
+  pickLocalized,
+} from "@/i18n/config";
 import { buildAiPrompt } from "@/lib/prompt-builder";
-import { CATEGORY_LABELS, SITE_CONFIG } from "@/lib/site-config";
+import { SITE_CONFIG, STYLE_CATEGORIES } from "@/lib/site-config";
 import type { ColorSchemeMode, StyleCategory, StyleRecord } from "@/lib/types";
 import { useLocale } from "./LocaleProvider";
+import { LocalizedLink } from "./LocalizedLink";
 import { StyleThumbnail } from "./StyleThumbnail";
 
 export function GalleryClient({ styles }: { styles: StyleRecord[] }) {
@@ -37,23 +44,27 @@ export function GalleryClient({ styles }: { styles: StyleRecord[] }) {
       if (!q) return true;
       const haystack = [
         style.meta.slug,
-        style.meta.name.en,
-        style.meta.name.zh,
-        style.meta.tagline.en,
-        style.meta.tagline.zh,
+        t.categories[style.meta.category],
+        ...getAllLocalizedValues(style.meta.name),
+        ...getAllLocalizedValues(style.meta.tagline),
         ...style.meta.tags,
-        ...style.meta.bestFor.en,
-        ...style.meta.bestFor.zh,
+        ...getAllLocalizedListValues(style.meta.bestFor),
       ]
         .join(" ")
         .toLowerCase();
       return haystack.includes(q);
     });
-  }, [styles, query, categoryFilter, schemeFilter]);
+  }, [styles, query, categoryFilter, schemeFilter, t.categories]);
 
   const handleQuickCopy = (style: StyleRecord) => {
-    const promptMode = locale === "zh" ? "zh-wrapper" : "en";
-    const text = buildAiPrompt(style, promptMode, SITE_CONFIG.siteUrl);
+    const text =
+      locale === DEFAULT_LOCALE
+        ? buildAiPrompt(style, { siteUrl: SITE_CONFIG.siteUrl })
+        : buildAiPrompt(style, {
+            locale,
+            template: t.promptTemplate,
+            siteUrl: SITE_CONFIG.siteUrl,
+          });
     if (typeof navigator !== "undefined" && navigator.clipboard) {
       navigator.clipboard.writeText(text).catch(() => {});
     }
@@ -72,7 +83,7 @@ export function GalleryClient({ styles }: { styles: StyleRecord[] }) {
           <span>{t.hero.badge}</span>
         </div>
 
-        <h1 className="mt-5 text-4xl font-semibold tracking-tight text-neutral-950 sm:text-5xl sm:leading-[1.08]">
+        <h1 className="mt-5 text-balance text-4xl font-semibold tracking-tight text-neutral-950 sm:text-5xl sm:leading-[1.08]">
           {t.hero.title}
         </h1>
 
@@ -86,7 +97,7 @@ export function GalleryClient({ styles }: { styles: StyleRecord[] }) {
             className="inline-flex items-center gap-2 rounded-lg bg-neutral-950 px-4 py-2.5 text-sm font-medium text-white transition-colors hover:bg-neutral-800"
           >
             {t.hero.primaryCta}
-            <ArrowRight className="h-4 w-4" aria-hidden="true" />
+            <ArrowRight className="h-4 w-4 rtl:rotate-180" aria-hidden="true" />
           </a>
           <a
             href="/llms.txt"
@@ -145,7 +156,7 @@ export function GalleryClient({ styles }: { styles: StyleRecord[] }) {
             >
               {t.gallery.allCategories}
             </button>
-            {(Object.keys(CATEGORY_LABELS) as StyleCategory[]).map((cat) => (
+            {STYLE_CATEGORIES.map((cat) => (
               <button
                 key={cat}
                 type="button"
@@ -156,11 +167,9 @@ export function GalleryClient({ styles }: { styles: StyleRecord[] }) {
                     : "border border-neutral-200 bg-white text-neutral-700 hover:bg-neutral-50"
                 }`}
               >
-                {CATEGORY_LABELS[cat][locale]}
+                {t.categories[cat]}
               </button>
             ))}
-
-            <span className="mx-1 hidden h-4 w-px bg-neutral-200 sm:inline-block" />
 
             <div className="inline-flex items-center rounded-lg border border-neutral-200 bg-white p-0.5 text-xs">
               <button
@@ -204,7 +213,7 @@ export function GalleryClient({ styles }: { styles: StyleRecord[] }) {
           <div className="flex items-center gap-3">
             <div className="relative flex-1 sm:w-64 sm:flex-initial">
               <Search
-                className="pointer-events-none absolute left-3 top-1/2 h-3.5 w-3.5 -translate-y-1/2 text-neutral-400"
+                className="pointer-events-none absolute start-3 top-1/2 h-3.5 w-3.5 -translate-y-1/2 text-neutral-400"
                 aria-hidden="true"
               />
               <input
@@ -213,11 +222,13 @@ export function GalleryClient({ styles }: { styles: StyleRecord[] }) {
                 onChange={(e) => setQuery(e.target.value)}
                 placeholder={t.gallery.searchPlaceholder}
                 aria-label={t.gallery.searchPlaceholder}
-                className="w-full rounded-lg border border-neutral-200 bg-white py-1.5 pl-8 pr-3 text-xs text-neutral-900 placeholder:text-neutral-400 focus:border-neutral-400 focus:outline-none"
+                className="w-full rounded-lg border border-neutral-200 bg-white py-1.5 pe-3 ps-8 text-xs text-neutral-900 placeholder:text-neutral-400 focus:border-neutral-400 focus:outline-none"
               />
             </div>
             <span className="shrink-0 font-mono text-xs text-neutral-500">
-              {filteredStyles.length} {t.gallery.resultsCount}
+              {formatMessage(t.gallery.resultsCount, {
+                count: filteredStyles.length,
+              })}
             </span>
           </div>
         </div>
@@ -245,25 +256,31 @@ export function GalleryClient({ styles }: { styles: StyleRecord[] }) {
           <div className="mt-8 grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
             {filteredStyles.map((style) => {
               const isCopied = copiedSlug === style.meta.slug;
+              const styleName = pickLocalized(style.meta.name, locale);
+              const styleTagline = pickLocalized(style.meta.tagline, locale);
+
               return (
                 <article
                   key={style.meta.slug}
                   className="codex-card flex flex-col overflow-hidden rounded-2xl border border-neutral-200 bg-white"
                 >
-                  <Link
+                  <LocalizedLink
                     href={`/styles/${style.meta.slug}`}
                     className="block border-b border-neutral-200"
                   >
                     <StyleThumbnail meta={style.meta} />
-                  </Link>
+                  </LocalizedLink>
 
                   <div className="flex flex-1 flex-col justify-between p-5">
                     <div>
                       <div className="flex items-center justify-between gap-2">
                         <span className="rounded-md bg-neutral-100 px-2 py-0.5 text-[11px] font-medium text-neutral-700">
-                          {CATEGORY_LABELS[style.meta.category][locale]}
+                          {t.categories[style.meta.category]}
                         </span>
-                        <div className="flex items-center gap-1.5" aria-label="Color palette">
+                        <div
+                          className="flex items-center gap-1.5"
+                          aria-label={t.gallery.paletteAria}
+                        >
                           {style.meta.palette.map((swatch) => (
                             <span
                               key={swatch.name}
@@ -275,14 +292,14 @@ export function GalleryClient({ styles }: { styles: StyleRecord[] }) {
                         </div>
                       </div>
 
-                      <Link
+                      <LocalizedLink
                         href={`/styles/${style.meta.slug}`}
                         className="mt-3 block text-base font-semibold tracking-tight text-neutral-950 hover:underline"
                       >
-                        {style.meta.name[locale]}
-                      </Link>
+                        {styleName}
+                      </LocalizedLink>
                       <p className="mt-1.5 text-xs leading-relaxed text-neutral-600">
-                        {style.meta.tagline[locale]}
+                        {styleTagline}
                       </p>
 
                       <div className="mt-3 flex flex-wrap gap-1.5">
@@ -298,13 +315,13 @@ export function GalleryClient({ styles }: { styles: StyleRecord[] }) {
                     </div>
 
                     <div className="mt-5 flex items-center gap-2 border-t border-neutral-100 pt-4">
-                      <Link
+                      <LocalizedLink
                         href={`/styles/${style.meta.slug}`}
                         className="inline-flex flex-1 items-center justify-center gap-1.5 rounded-lg bg-neutral-950 px-3 py-2 text-xs font-medium text-white transition-colors hover:bg-neutral-800"
                       >
                         {t.gallery.openWorkbench}
-                        <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
-                      </Link>
+                        <ArrowRight className="h-3.5 w-3.5 rtl:rotate-180" aria-hidden="true" />
+                      </LocalizedLink>
                       <button
                         type="button"
                         onClick={() => handleQuickCopy(style)}

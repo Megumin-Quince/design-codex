@@ -1,0 +1,174 @@
+{
+  "meta": {
+    "siteTitle": "Design Codex — Open-Source-AI-Designstandards",
+    "siteTitleTemplate": "%s | Design Codex",
+    "siteDescription": "Kuratierte, interaktive Live-Design-Benchmarks für Menschen kombiniert mit maschinenlesbaren DESIGN.md-Spezifikationen und CSS-Tokens für KI-Coding-Agenten.",
+    "contributingTitle": "Mitwirken",
+    "contributingDescription": "So tragen Sie kuratierte KI-Designstandards, interaktive Live-Demos und Übersetzungen zu Design Codex bei.",
+    "styleNotFoundTitle": "Stil nicht gefunden",
+    "notFoundTitle": "Seite nicht gefunden",
+    "notFoundDesc": "Der angeforderte Designstandard oder die Seite existiert nicht oder wurde verschoben.",
+    "notFoundBack": "Zurück zu den Standards"
+  },
+  "nav": {
+    "explore": "Standards",
+    "llmsTxt": "llms.txt",
+    "contribute": "Mitwirken",
+    "github": "GitHub",
+    "mainNavAria": "Hauptnavigation",
+    "switchLangAria": "Oberflächensprache wechseln"
+  },
+  "categories": {
+    "hardware": "Hardware & Produkt",
+    "enterprise": "Enterprise & B2B",
+    "developer-saas": "Entwickler-SaaS"
+  },
+  "hero": {
+    "badge": "KURATIERTE OPEN-SOURCE-DESIGNSTANDARDS FÜR KI",
+    "title": "Schluss mit generischen KI-Websites.",
+    "subtitle": "Entdecken Sie interaktive Live-Referenzseiten für Menschen und kopieren Sie maschinenlesbare DESIGN.md-Spezifikationen + CSS-Tokens, die jeder KI-Coding-Agent ohne ästhetische Abweichung umsetzen kann.",
+    "primaryCta": "Standards entdecken",
+    "secondaryCta": "/llms.txt lesen",
+    "aiReadyNote": "Funktioniert mit Cursor, Claude Code, Antigravity, Gemini & GPT"
+  },
+  "workflow": {
+    "step1Title": "1. Live-Standard auswählen",
+    "step1Desc": "Prüfen Sie echte interaktive Demos auf Desktop, Tablet und Mobilgerät – keine statischen Screenshots.",
+    "step2Title": "2. KI-Designpaket kopieren",
+    "step2Desc": "Ein Klick bündelt DESIGN.md-Regeln, Single-Source-CSS-Tokens, Anti-Patterns und Basis-HTML.",
+    "step3Title": "3. Ohne KI-Klischees generieren",
+    "step3Desc": "Oder verweisen Sie Ihren Agenten direkt auf /specs/[slug] und /llms.txt für automatisches Einlesen."
+  },
+  "gallery": {
+    "searchPlaceholder": "Stile, Branchen oder Tags suchen...",
+    "allCategories": "Alle Kategorien",
+    "allThemes": "Alle Modi",
+    "lightTheme": "Hell",
+    "darkTheme": "Dunkel",
+    "resultsCount": "{count} Standards",
+    "emptyTitle": "Keine passenden Designstandards",
+    "emptyDesc": "Leeren Sie die Suche oder wechseln Sie die Kategoriefilter.",
+    "resetFilters": "Filter zurücksetzen",
+    "openWorkbench": "Prüfen & Vorschau",
+    "copyPrompt": "KI-Prompt kopieren",
+    "copied": "Kopiert",
+    "verifiedLabel": "Getestet",
+    "paletteAria": "Farbpalette"
+  },
+  "workbench": {
+    "backToGallery": "Alle Standards",
+    "promptModeLabel": "Prompt-Format",
+    "promptModeEn": "Englische Spezifikation",
+    "promptModeLocalized": "Deutscher Aufgaben-Wrapper",
+    "copyAiPrompt": "KI-Prompt kopieren",
+    "copySpecUrl": "/specs-URL kopieren",
+    "copiedPrompt": "KI-Prompt kopiert",
+    "copiedUrl": "Spec-URL kopiert",
+    "openFullscreen": "Vollbild-Demo",
+    "bestForTitle": "Besonders geeignet für",
+    "verifiedTitle": "Verifiziert mit",
+    "authorLabel": "Kurator",
+    "byAuthor": "von {author}",
+    "inspectorAria": "Designstandard-Inspektor",
+    "iframeTitle": "Interaktive Demo für {name}",
+    "colorSchemes": {
+      "light": "Hell",
+      "dark": "Dunkel"
+    },
+    "tabs": {
+      "preview": "Live-Vorschau",
+      "spec": "DESIGN.md",
+      "tokens": "CSS-Tokens",
+      "snippet": "Snippet & KI-Nutzung"
+    },
+    "previewControls": {
+      "desktop": "Desktop",
+      "tablet": "Tablet (768px)",
+      "mobile": "Mobil (390px)",
+      "reload": "Neu laden",
+      "isolatedNote": "Isoliertes iframe, das content/styles/{slug}/tokens.css direkt lädt"
+    },
+    "specTab": {
+      "rawEndpointLabel": "Maschinen-Endpunkt",
+      "copyMarkdown": "DESIGN.md kopieren",
+      "copiedMarkdown": "Kopiert"
+    },
+    "tokensTab": {
+      "paletteTitle": "Kernpalette",
+      "tableTitle": "Ausgelesene Custom Properties (Single Source of Truth)",
+      "rawCssTitle": "tokens.css",
+      "copyCss": "tokens.css kopieren",
+      "copiedCss": "Kopiert",
+      "tokenNameCol": "Variable",
+      "tokenValueCol": "Wert",
+      "clickToCopy": "Zum Kopieren beliebigen Wert anklicken",
+      "categories": {
+        "colors": "Farben",
+        "typography": "Typografie",
+        "spacing": "Abstände & Radien",
+        "motion": "Bewegung & Effekte",
+        "other": "Sonstige"
+      }
+    },
+    "snippetTab": {
+      "baselineTitle": "Basis-HTML + CSS-Referenz",
+      "copySnippet": "snippet.html kopieren",
+      "copiedSnippet": "Kopiert",
+      "agentUsageTitle": "So übergeben Sie diesen Standard an Ihren KI-Agenten",
+      "agentUsageDesc": "Wählen Sie je nach Workflow das direkte Einlesen per URL oder das Einfügen des Prompt-Pakets.",
+      "cursorTipTitle": "Direkte Agenten-URL (/specs)",
+      "cursorTipBody": "Fügen Sie die /specs-URL in Cursor, Claude Code oder Antigravity ein und bitten Sie den Agenten, sie vor dem UI-Aufbau abzurufen.",
+      "urlTipTitle": "Prompt-Paket kopieren",
+      "urlTipBody": "Klicken Sie oben auf „KI-Prompt kopieren“ und hängen Sie einen Satz zu Ihrem eigenen Produkt oder Anwendungsfall an."
+    }
+  },
+  "contributing": {
+    "eyebrow": "OPEN-SOURCE-KURATIONSPROTOKOLL",
+    "title": "Einen Designstandard beitragen",
+    "subtitle": "Design Codex ist kuratiertes Open Source: dateisystembasiert, auf Spezifikationsebene framework-unabhängig und streng auf Typografie und Kontrast geprüft.",
+    "philosophyTitle": "Kuratierte Qualität statt Masse",
+    "philosophyBody": "Jeder Pull Request ergänzt einen eigenständigen Ordner unter content/styles/[slug]/. Markenklone, urheberrechtlich geschützte Assets und generische Vorlagen lehnen wir ab. Abstrahieren Sie die Gestaltungsgrammatik in einer originellen fiktiven Marke.",
+    "anatomyTitle": "Erforderliche Ordnerstruktur",
+    "anatomyDesc": "Jeder Stil besteht aus 4 Dateien und einer isolierten Demo-Seite in src/demos/registry.ts.",
+    "checklistTitle": "PR-Abnahme-Checkliste",
+    "checklistItems": [
+      "Origineller fiktiver Markenname und eigene Texte (keine Drittmarken oder gescrapten Assets).",
+      "Vollständige 8-teilige DESIGN.md mit klaren Anti-Patterns gegen KI-Klischees.",
+      "tokens.css als Single Source of Truth mit mindestens 8 CSS Custom Properties in :root.",
+      "Interaktive React-Demo, geprüft auf Desktop, 768px Tablet und 390px Mobilgerät.",
+      "meta.json enthält vollständige englische (`en`) Texte; weitere Sprachen sind optional.",
+      "README.md und docs/README.*.md aktualisieren sowie `npm run validate`, `npm run lint` und `npm run build` bestehen."
+    ],
+    "commandsTitle": "Lokale Prüfbefehle",
+    "aiProtocolTitle": "Maschinenlesbare Endpunkte",
+    "aiProtocolDesc": "Jeder gemergte Standard wird automatisch als reines Markdown und rohes CSS für autonome Coding-Agenten bereitgestellt.",
+    "backHome": "Zurück zu den Standards"
+  },
+  "footer": {
+    "tagline": "Open-Source-Bibliothek für KI-Designstandards. Live-Demos für Menschen, strukturierte Spezifikationen für Agenten.",
+    "license": "MIT-Lizenz · Kuratiertes Open Source",
+    "endpoints": "KI-Endpunkte",
+    "community": "Projekt",
+    "githubRepo": "GitHub-Repository",
+    "languageLabel": "Sprachen"
+  },
+  "promptTemplate": {
+    "title": "Designstandard-Spezifikationspaket: {name} ({englishName})",
+    "source": "Quelle: Design Codex ({url})",
+    "metaLine": "Slug: `{slug}` | Kategorie: `{category}` | Farbschema: `{colorScheme}` | Version: `{version}`",
+    "instructionsHeading": "Anweisungen für den KI-Coding-Agenten",
+    "instructionsIntro": "Erstellen Sie die gewünschte Webseite oder Anwendung unter strikter Einhaltung der folgenden Designsystem-Spezifikation:",
+    "rules": [
+      "**Designgrammatik einhalten**: Befolgen Sie jede Regel zu Typografie, Abständen, Layoutrhythmus, Komponentenaufbau und Anti-Patterns in `DESIGN.md`. Fallen Sie nicht auf generische Template-Ästhetik zurück.",
+      "**Exakte Tokens nutzen**: Importieren oder mappen Sie die CSS Custom Properties aus `tokens.css` direkt als Grundlage Ihres Stylings.",
+      "**Sprache und Inhalte anpassen**: Schreiben Sie **natürliche, idiomatische deutsche Texte** und ersetzen Sie alle fiktiven Beispielmarken durch das tatsächliche Produkt bzw. Unternehmen des Nutzers.",
+      "**Barrierefreiheit & Responsivität**: Stellen Sie WCAG-AA-Kontrast (`>= 4.5:1` für Fließtext), sichtbaren Tastaturfokus, `prefers-reduced-motion`, Vektor-SVG-Icons (keine strukturellen Emojis) und saubere Layouts auf Desktop, 768px Tablet und 390px Mobilgerät sicher."
+    ],
+    "sectionSpec": "1. Designspezifikation (DESIGN.md)",
+    "sectionTokens": "2. Designtokens (tokens.css)",
+    "sectionSnippet": "3. Basis-Referenz-Snippet (snippet.html)",
+    "requirementsHeading": "Meine Produkt- / Seitenanforderungen",
+    "requirementsHint1": "Ergänzen Sie unten Thema, Zielgruppe und Kernbereiche Ihrer Seite:",
+    "requirementsHint2": "Beispiel: „Erstelle auf Basis des obigen Standards eine vollständige Landingpage für [Produkt/Branche] mit Hero, Kernfunktionen, Kennzahlen und abschließendem CTA.“"
+  }
+}

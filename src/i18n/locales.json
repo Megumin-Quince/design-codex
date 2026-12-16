@@ -1,0 +1,95 @@
+{
+  "defaultLocale": "en",
+  "cookieName": "design-codex-locale",
+  "locales": [
+    {
+      "code": "en",
+      "htmlLang": "en",
+      "ogLocale": "en_US",
+      "dir": "ltr",
+      "nativeName": "English",
+      "englishName": "English",
+      "shortLabel": "EN",
+      "readmeFile": "README.md",
+      "aliases": ["en-us", "en-gb", "en-au", "en-ca"]
+    },
+    {
+      "code": "zh-CN",
+      "htmlLang": "zh-CN",
+      "ogLocale": "zh_CN",
+      "dir": "ltr",
+      "nativeName": "简体中文",
+      "englishName": "Chinese (Simplified)",
+      "shortLabel": "简中",
+      "readmeFile": "docs/README.zh-CN.md",
+      "aliases": ["zh", "zh-cn", "zh-hans", "zh-hans-cn", "zh-sg"]
+    },
+    {
+      "code": "zh-TW",
+      "htmlLang": "zh-TW",
+      "ogLocale": "zh_TW",
+      "dir": "ltr",
+      "nativeName": "繁體中文",
+      "englishName": "Chinese (Traditional)",
+      "shortLabel": "繁中",
+      "readmeFile": "docs/README.zh-TW.md",
+      "fallback": "zh-CN",
+      "aliases": ["zh-tw", "zh-hk", "zh-mo", "zh-hant", "zh-hant-tw", "zh-hant-hk"]
+    },
+    {
+      "code": "ja",
+      "htmlLang": "ja",
+      "ogLocale": "ja_JP",
+      "dir": "ltr",
+      "nativeName": "日本語",
+      "englishName": "Japanese",
+      "shortLabel": "日本語",
+      "readmeFile": "docs/README.ja.md",
+      "aliases": ["ja-jp"]
+    },
+    {
+      "code": "ko",
+      "htmlLang": "ko",
+      "ogLocale": "ko_KR",
+      "dir": "ltr",
+      "nativeName": "한국어",
+      "englishName": "Korean",
+      "shortLabel": "한국어",
+      "readmeFile": "docs/README.ko.md",
+      "aliases": ["ko-kr"]
+    },
+    {
+      "code": "es",
+      "htmlLang": "es",
+      "ogLocale": "es_ES",
+      "dir": "ltr",
+      "nativeName": "Español",
+      "englishName": "Spanish",
+      "shortLabel": "ES",
+      "readmeFile": "docs/README.es.md",
+      "aliases": ["es-es", "es-mx", "es-419", "es-us"]
+    },
+    {
+      "code": "fr",
+      "htmlLang": "fr",
+      "ogLocale": "fr_FR",
+      "dir": "ltr",
+      "nativeName": "Français",
+      "englishName": "French",
+      "shortLabel": "FR",
+      "readmeFile": "docs/README.fr.md",
+      "aliases": ["fr-fr", "fr-ca", "fr-be", "fr-ch"]
+    },
+    {
+      "code": "de",
+      "htmlLang": "de",
+      "ogLocale": "de_DE",
+      "dir": "ltr",
+      "nativeName": "Deutsch",
+      "englishName": "German",
+      "shortLabel": "DE",
+      "readmeFile": "docs/README.de.md",
+      "aliases": ["de-de", "de-at", "de-ch"]
+    }
+  ]
+}

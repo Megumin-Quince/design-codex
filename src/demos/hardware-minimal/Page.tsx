@@ -2,11 +2,11 @@
 
 import { useState } from "react";
 import { ArrowRight, Check, Headphones, ShieldCheck, Waves } from "lucide-react";
-import type { Locale } from "@/lib/types";
+import { pickLocalized, type Locale } from "@/i18n/config";
+import { FINISH_LABELS, HARDWARE_COPY } from "./copy";
 
 interface FinishOption {
   id: string;
-  label: { en: string; zh: string };
   swatch: string;
   shellPrimary: string;
   shellSecondary: string;
@@ -16,7 +16,6 @@ interface FinishOption {
 const FINISHES: FinishOption[] = [
   {
     id: "titanium",
-    label: { en: "Natural Titanium", zh: "原色钛金属" },
     swatch: "#D4D4D8",
     shellPrimary: "#E4E4E7",
     shellSecondary: "#A1A1AA",
@@ -24,7 +23,6 @@ const FINISHES: FinishOption[] = [
   },
   {
     id: "obsidian",
-    label: { en: "Obsidian Matte", zh: "曜石哑光黑" },
     swatch: "#27272A",
     shellPrimary: "#3F3F46",
     shellSecondary: "#18181B",
@@ -32,7 +30,6 @@ const FINISHES: FinishOption[] = [
   },
   {
     id: "sand",
-    label: { en: "Warm Anodized Sand", zh: "星光暖砂" },
     swatch: "#D6C7B2",
     shellPrimary: "#E7DFD3",
     shellSecondary: "#B8A68E",
@@ -40,106 +37,12 @@ const FINISHES: FinishOption[] = [
   },
 ];
 
-const COPY = {
-  en: {
-    navLinks: ["Overview", "Acoustics", "Specs"],
-    buy: "Order",
-    eyebrow: "AURA S1 STUDIO",
-    headline: "Pure acoustic precision.",
-    subtitle:
-      "Machined aerospace aluminum and custom 40mm beryllium transducers tuned for zero-coloration reference listening.",
-    orderCta: "Order from $549",
-    exploreLink: "Explore acoustics",
-    finishLabel: "Finish",
-    bentoEyebrow: "ENGINEERED TO THE MICRON",
-    bentoTitle: "Every component serves silence.",
-    cards: [
-      {
-        stat: "40 mm",
-        unit: "Beryllium Dynamic Driver",
-        title: "Reference clarity at any volume.",
-        desc: "Ultra-stiff diaphragm geometry suppresses breakup modes past 44 kHz.",
-      },
-      {
-        stat: "48 hr",
-        unit: "Lossless USB-C & Spatial",
-        title: "Built for uninterrupted sessions.",
-        desc: "Dual-cell power architecture delivers a full studio week on a single charge.",
-      },
-      {
-        stat: "-42 dB",
-        unit: "Hybrid Adaptive Isolation",
-        title: "Quiet without cabin pressure.",
-        desc: "Six-microphone array samples ambient noise 48,000 times per second to preserve natural stage depth.",
-      },
-    ],
-    specsTitle: "Technical Specifications",
-    specs: [
-      ["Transducer", "40 mm pure beryllium dynamic, neodymium N52 magnet"],
-      ["Frequency Response", "5 Hz – 44,000 Hz (wired lossless)"],
-      ["Total Harmonic Distortion", "< 0.04% @ 1 kHz / 100 dB SPL"],
-      ["Materials", "CNC-milled 6061 aluminum, memory-foam acoustic cushions"],
-      ["Connectivity", "USB-C 24-bit/192 kHz, Bluetooth 5.4 lossless codec"],
-      ["Weight", "312 g without cable"],
-    ],
-    closingTitle: "Hear the mix as it left the room.",
-    closingDesc: "Ships with balanced 4.4 mm studio cable and machined travel case.",
-    closingCta: "Reserve Aura S1",
-    footer: "Fictional reference hardware showcase for Design Codex (hardware-minimal).",
-  },
-  zh: {
-    navLinks: ["概览", "声学架构", "技术规格"],
-    buy: "选购",
-    eyebrow: "AURA S1 监听系列",
-    headline: "纯粹的声学精度。",
-    subtitle:
-      "航空级 CNC 精加工铝合金腔体，搭载定制 40mm 铍振膜动圈单元，只为呈现零音染的参考级听感。",
-    orderCta: "立即预订 ¥3,999 起",
-    exploreLink: "了解声学工程",
-    finishLabel: "机身外观",
-    bentoEyebrow: "微米级精密工程",
-    bentoTitle: "每一处结构，只为服务纯粹声音。",
-    cards: [
-      {
-        stat: "40 mm",
-        unit: "纯铍振膜动圈单元",
-        title: "全频段通透解析力。",
-        desc: "高刚性轻量化振膜结构，将分割震动抑制至 44 kHz 以上。",
-      },
-      {
-        stat: "48 hr",
-        unit: "USB-C 无损与空间音频",
-        title: "支撑全天候连续创作。",
-        desc: "双电芯低功耗架构，单次充电即可满足整周混音工作。",
-      },
-      {
-        stat: "-42 dB",
-        unit: "混合自适应声学降噪",
-        title: "深邃安静，毫无耳压感。",
-        desc: "六麦克风阵列每秒采样环境声 48,000 次，完整保留自然声场深度。",
-      },
-    ],
-    specsTitle: "技术规格",
-    specs: [
-      ["换能器单元", "40 mm 纯铍振膜动圈，N52 钕磁体驱动"],
-      ["频响范围", "5 Hz – 44,000 Hz（有线无损模式）"],
-      ["总谐波失真", "< 0.04% @ 1 kHz / 100 dB SPL"],
-      ["机身材质", "CNC 6061 航空铝材，声学记忆棉耳罩"],
-      ["连接接口", "USB-C 24-bit/192 kHz 直连，蓝牙 5.4 无损传输"],
-      ["机身重量", "312 g（不含线缆）"],
-    ],
-    closingTitle: "听见作品离开录音室时的真实原貌。",
-    closingDesc: "随附 4.4 mm 平衡监听线材与一体成型收纳盒。",
-    closingCta: "预订 Aura S1",
-    footer: "Design Codex 原创虚构硬件展示页（hardware-minimal 规范实现）。",
-  },
-};
-
 export default function HardwareMinimalDemo({ lang = "en" }: { lang?: Locale }) {
   const [selectedFinish, setSelectedFinish] = useState<string>("titanium");
-  const t = COPY[lang];
+  const t = pickLocalized(HARDWARE_COPY, lang);
   const activeFinish =
     FINISHES.find((item) => item.id === selectedFinish) ?? FINISHES[0];
+  const activeFinishLabel = pickLocalized(FINISH_LABELS[activeFinish.id], lang);
 
   return (
     <div
@@ -292,12 +195,13 @@ export default function HardwareMinimalDemo({ lang = "en" }: { lang?: Locale }) 
           <div className="flex items-center gap-3">
             {FINISHES.map((finish) => {
               const active = finish.id === activeFinish.id;
+              const finishLabel = pickLocalized(FINISH_LABELS[finish.id], lang);
               return (
                 <button
                   key={finish.id}
                   type="button"
                   onClick={() => setSelectedFinish(finish.id)}
-                  aria-label={finish.label[lang]}
+                  aria-label={finishLabel}
                   aria-pressed={active}
                   className="cursor-pointer rounded-full transition-transform duration-200 focus-visible:outline-2 focus-visible:outline-offset-2"
                   style={{
@@ -319,7 +223,7 @@ export default function HardwareMinimalDemo({ lang = "en" }: { lang?: Locale }) 
               fontWeight: 500,
             }}
           >
-            {t.finishLabel}: {activeFinish.label[lang]}
+            {t.finishLabel}: {activeFinishLabel}
           </span>
         </div>
 
@@ -338,7 +242,7 @@ export default function HardwareMinimalDemo({ lang = "en" }: { lang?: Locale }) 
             viewBox="0 0 360 240"
             className="w-full max-w-[340px] h-auto"
             role="img"
-            aria-label={`Aura S1 Studio Headphones in ${activeFinish.label[lang]}`}
+            aria-label={`Aura S1 Studio — ${activeFinishLabel}`}
           >
             <ellipse cx="180" cy="214" rx="108" ry="12" fill="rgba(0,0,0,0.08)" />
             {/* Headband */}

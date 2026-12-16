@@ -1,0 +1,174 @@
+{
+  "meta": {
+    "siteTitle": "Design Codex — 開源 AI 設計標準庫",
+    "siteTitleTemplate": "%s | Design Codex",
+    "siteDescription": "面向 AI 開發時代的開源設計標準庫：為人提供可互動的標竿網頁 Demo，為 AI 提供機器可讀的 DESIGN.md 規範與 CSS Tokens。",
+    "contributingTitle": "參與貢獻",
+    "contributingDescription": "了解如何向 Design Codex 貢獻精選 AI 設計標準、可互動 Demo 與多語系翻譯。",
+    "styleNotFoundTitle": "找不到該設計標準",
+    "notFoundTitle": "找不到頁面",
+    "notFoundDesc": "您造訪的設計標準或頁面不存在，或已被移動。",
+    "notFoundBack": "返回設計標準庫"
+  },
+  "nav": {
+    "explore": "設計標準庫",
+    "llmsTxt": "llms.txt",
+    "contribute": "參與貢獻",
+    "github": "GitHub",
+    "mainNavAria": "主導覽",
+    "switchLangAria": "切換介面語言"
+  },
+  "categories": {
+    "hardware": "硬體發表頁",
+    "enterprise": "企業門戶",
+    "developer-saas": "開發者 SaaS"
+  },
+  "hero": {
+    "badge": "面向 AI 開發的開源設計標準庫",
+    "title": "別再讓 AI 寫出千篇一律的「AI 味」網頁。",
+    "subtitle": "為人打造的可互動標竿 Demo，給 AI 讀取的結構化 DESIGN.md 規範與 CSS Tokens。一鍵複製標準包或直連 /specs 介面，讓任何 AI 穩定還原頂級審美。",
+    "primaryCta": "瀏覽設計標準",
+    "secondaryCta": "檢視 /llms.txt",
+    "aiReadyNote": "支援 Cursor、Claude Code、Antigravity、Gemini 與 GPT"
+  },
+  "workflow": {
+    "step1Title": "1. 挑選出眾的即時網頁風格",
+    "step1Desc": "在工作台直接操作真實互動 Demo，支援桌面、平板與手機斷點切換，而非靜態截圖。",
+    "step2Title": "2. 一鍵複製 AI 設計規範包",
+    "step2Desc": "自動打包 DESIGN.md 排版哲學、單一真源 CSS 變數、禁用清單與精簡基準 HTML。",
+    "step3Title": "3. 穩定生成高水準前端程式碼",
+    "step3Desc": "也可直接把 /specs/[slug] 或 /llms.txt 連結交給開發 Agent，自動讀取整套規範。"
+  },
+  "gallery": {
+    "searchPlaceholder": "搜尋風格名稱、產業場景或標籤...",
+    "allCategories": "全部分類",
+    "allThemes": "全部色調",
+    "lightTheme": "淺色",
+    "darkTheme": "深色",
+    "resultsCount": "{count} 套標準",
+    "emptyTitle": "找不到符合條件的設計標準",
+    "emptyDesc": "請嘗試清除搜尋關鍵字或切換其他分類篩選。",
+    "resetFilters": "重設篩選",
+    "openWorkbench": "預覽與規範",
+    "copyPrompt": "複製 AI 規範",
+    "copied": "已複製",
+    "verifiedLabel": "已實測",
+    "paletteAria": "核心調色盤"
+  },
+  "workbench": {
+    "backToGallery": "返回標準庫",
+    "promptModeLabel": "提示詞模式",
+    "promptModeEn": "英文原版規範",
+    "promptModeLocalized": "繁中任務包裝",
+    "copyAiPrompt": "一鍵複製 AI 規範",
+    "copySpecUrl": "複製 /specs 連結",
+    "copiedPrompt": "已複製 AI 規範",
+    "copiedUrl": "已複製規範連結",
+    "openFullscreen": "全螢幕獨立預覽",
+    "bestForTitle": "適用場景",
+    "verifiedTitle": "已驗證模型",
+    "authorLabel": "策展貢獻者",
+    "byAuthor": "由 {author} 策展",
+    "inspectorAria": "設計標準檢視器",
+    "iframeTitle": "{name} 即時互動展示",
+    "colorSchemes": {
+      "light": "淺色",
+      "dark": "深色"
+    },
+    "tabs": {
+      "preview": "即時互動預覽",
+      "spec": "DESIGN.md 規範",
+      "tokens": "CSS Tokens",
+      "snippet": "基準程式碼與用法"
+    },
+    "previewControls": {
+      "desktop": "桌面版",
+      "tablet": "平板 (768px)",
+      "mobile": "手機 (390px)",
+      "reload": "重新整理預覽",
+      "isolatedNote": "獨立 iframe 沙盒渲染，直接讀取 content/styles/{slug}/tokens.css"
+    },
+    "specTab": {
+      "rawEndpointLabel": "AI 直讀端點",
+      "copyMarkdown": "複製 DESIGN.md",
+      "copiedMarkdown": "已複製"
+    },
+    "tokensTab": {
+      "paletteTitle": "核心調色盤",
+      "tableTitle": "解析自 tokens.css 的設計變數（單一真源）",
+      "rawCssTitle": "tokens.css 原始碼",
+      "copyCss": "複製 tokens.css",
+      "copiedCss": "已複製",
+      "tokenNameCol": "變數名稱",
+      "tokenValueCol": "變數值",
+      "clickToCopy": "點擊任意值即可複製",
+      "categories": {
+        "colors": "色彩系統",
+        "typography": "字體與排版",
+        "spacing": "間距與圓角",
+        "motion": "動效與質感",
+        "other": "其他變數"
+      }
+    },
+    "snippetTab": {
+      "baselineTitle": "精簡基準 HTML + CSS 參考片段",
+      "copySnippet": "複製 snippet.html",
+      "copiedSnippet": "已複製",
+      "agentUsageTitle": "如何提供給您的 AI 開發工具？",
+      "agentUsageDesc": "支援連結直讀與提示詞貼上兩種方式，適配主流 AI IDE 與對話視窗。",
+      "cursorTipTitle": "方式一：直接讓 Agent 讀取 /specs 連結",
+      "cursorTipBody": "將 /specs 連結貼到 Cursor、Claude Code 或 Antigravity 中，指示 AI 先讀取該規範再生成介面。",
+      "urlTipTitle": "方式二：貼上完整 AI Prompt 包",
+      "urlTipBody": "點擊上方「一鍵複製 AI 規範」（繁中專案建議選擇「繁中任務包裝」），在結尾補上一句您的產品需求即可。"
+    }
+  },
+  "contributing": {
+    "eyebrow": "開源策展規範",
+    "title": "向 Design Codex 貢獻設計標準",
+    "subtitle": "本專案採用「嚴格策展式開源（Curated Open Source）」：純檔案驅動、規範層與框架解耦，由自動化驗證與人工審美雙重把關。",
+    "philosophyTitle": "重質不重量，嚴選品質",
+    "philosophyBody": "每個 PR 只需在 content/styles/[slug]/ 下提交一套自包含的設計標準資料夾。我們不收錄直接仿製既有品牌商標或版權素材的頁面，而是將其抽象為原創虛構品牌的通用設計語法。",
+    "anatomyTitle": "標準目錄結構",
+    "anatomyDesc": "每套標準由 4 個規範檔案與 src/demos/registry.ts 中註冊的可互動 Demo 組成。",
+    "checklistTitle": "PR 合併檢查清單",
+    "checklistItems": [
+      "使用原創虛構品牌與文案（不包含第三方商標、版權圖片或擷取的原始碼）。",
+      "提供完整的 8 章節 DESIGN.md，並明確列出 AI 禁用項目（Anti-Patterns）。",
+      "tokens.css 在 :root 中定義不少於 8 個標準 CSS 變數，且 Demo 直接使用該檔案。",
+      "互動 Demo 在桌面版、768px 平板與 390px 手機版皆無破版與對比度問題。",
+      "meta.json 提供完整的英文（`en`）文案；其他語系翻譯為選填項目。",
+      "同步更新 README.md 與 docs/README.*.md，並通過 `npm run validate`、`npm run lint` 與 `npm run build`。"
+    ],
+    "commandsTitle": "本機驗證指令",
+    "aiProtocolTitle": "AI 機器直讀端點",
+    "aiProtocolDesc": "合併至主分支的每套標準都會自動產生純文字 Markdown 與 CSS 變數端點，方便各類 Agent 自動檢索。",
+    "backHome": "返回設計標準庫"
+  },
+  "footer": {
+    "tagline": "AI 時代的開源設計標準庫：為人提供即時網頁預覽，為 AI 提供可執行規範。",
+    "license": "MIT 授權條款 · 策展式社群共建",
+    "endpoints": "AI 端點",
+    "community": "開源專案",
+    "githubRepo": "GitHub 儲存庫",
+    "languageLabel": "語言"
+  },
+  "promptTemplate": {
+    "title": "設計規範指令包：{name}（{englishName}）",
+    "source": "來源：Design Codex ({url})",
+    "metaLine": "風格識別：`{slug}` | 分類：`{category}` | 色彩模式：`{colorScheme}` | 版本：`{version}`",
+    "instructionsHeading": "給 AI 的執行指令",
+    "instructionsIntro": "請嚴格依照下方提供的一整套設計標準，為我的業務需求建構網頁介面：",
+    "rules": [
+      "**視覺與結構遵循**：嚴格執行 `DESIGN.md` 中的色彩對比度、字體階梯、區塊節奏、元件結構與禁用清單（Anti-Patterns），禁止退化為通用的紫藍漸層卡片堆疊。",
+      "**變數單一真源**：將 `tokens.css` 中的 CSS 自訂屬性原封不動引入樣式根作用域（或對應至您使用的 Tailwind CSS 主題變數中）。",
+      "**語言與內容替換**：請使用**自然、道地的繁體中文**撰寫頁面文案，並將所有範例品牌名與內容替換為我自己的產品與業務內容（請勿照搬示範品牌名稱）。",
+      "**響應式與無障礙**：確保桌面版、平板（768px）和手機版（390px）版面無溢出，所有互動按鈕具備清晰的聚焦態與語意化標籤，遵循 `prefers-reduced-motion`，且禁止使用 Emoji 作為結構圖示。"
+    ],
+    "sectionSpec": "1. 核心設計規範（DESIGN.md）",
+    "sectionTokens": "2. CSS 變數標準（tokens.css）",
+    "sectionSnippet": "3. 基準結構參考（snippet.html）",
+    "requirementsHeading": "我的產品 / 頁面需求",
+    "requirementsHint1": "請在此處補充您要生成的頁面主題、目標受眾與核心功能模組：",
+    "requirementsHint2": "例如：「請參考以上標準，為我的【產品名稱/產業】生成一個包含 Hero、核心能力、數據背書與底部 CTA 的完整官網首頁。」"
+  }
+}

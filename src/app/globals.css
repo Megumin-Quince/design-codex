@@ -11,6 +11,19 @@
     color-scheme: light;
   }
 
+  html:lang(zh-TW),
+  html:lang(zh-Hant) {
+    --font-sans: var(--font-inter), "PingFang TC", "Hiragino Sans CNS", "Microsoft JhengHei", "Noto Sans TC", system-ui, sans-serif;
+  }
+
+  html:lang(ja) {
+    --font-sans: var(--font-inter), "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Yu Gothic", "Meiryo", "Noto Sans JP", system-ui, sans-serif;
+  }
+
+  html:lang(ko) {
+    --font-sans: var(--font-inter), "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", system-ui, sans-serif;
+  }
+
   body {
     font-family: var(--font-sans);
     background-color: #fafafa;

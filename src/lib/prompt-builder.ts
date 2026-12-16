@@ -1,37 +1,67 @@
+import {
+  DEFAULT_LOCALE,
+  formatMessage,
+  pickLocalized,
+  type Locale,
+} from "@/i18n/config";
+import type { PromptTemplate } from "@/i18n/dictionaries";
 import type { StyleRecord } from "./types";
+
+export interface BuildAiPromptOptions {
+  locale?: Locale;
+  template?: PromptTemplate;
+  siteUrl?: string;
+}
 
 export function buildAiPrompt(
   style: StyleRecord,
-  mode: "en" | "zh-wrapper",
-  siteUrl = "https://designcodex.dev"
+  options: BuildAiPromptOptions = {}
 ): string {
+  const {
+    locale = DEFAULT_LOCALE,
+    template,
+    siteUrl = "https://designcodex.dev",
+  } = options;
   const { meta, designMd, tokensCss, snippetHtml } = style;
-  const canonicalSpecUrl = `${siteUrl}/specs/${meta.slug}`;
+  const cleanSiteUrl = siteUrl.replace(/\/+$/, "");
+  const canonicalSpecUrl = `${cleanSiteUrl}/specs/${meta.slug}`;
 
-  if (mode === "zh-wrapper") {
-    return `# 设计规范指令包：${meta.name.zh}（${meta.name.en}）
+  if (locale !== DEFAULT_LOCALE && template) {
+    const localizedName = pickLocalized(meta.name, locale);
+    const vars = {
+      name: localizedName,
+      englishName: meta.name.en,
+      slug: meta.slug,
+      category: meta.category,
+      colorScheme: meta.colorScheme,
+      version: meta.version,
+      url: canonicalSpecUrl,
+    };
 
-> 来源：Design Codex (${canonicalSpecUrl})
-> 风格标识：\`${meta.slug}\` | 色彩模式：\`${meta.colorScheme}\` | 版本：\`${meta.version}\`
+    const rulesBlock = template.rules
+      .map((rule, index) => `${index + 1}. ${formatMessage(rule, vars)}`)
+      .join("\n");
 
-## 给 AI 的执行指令
+    return `# ${formatMessage(template.title, vars)}
 
-请严格按照下方提供的一整套设计标准，为我的业务需求构建网页界面。
+> ${formatMessage(template.source, vars)}
+> ${formatMessage(template.metaLine, vars)}
 
-1. **视觉与结构遵循**：严格执行 \`DESIGN.md\` 中的色彩对比度、字体阶梯、区块节奏、组件结构与禁用清单（Anti-Patterns），禁止退化为通用的紫蓝渐变卡片堆叠。
-2. **变量单一真源**：将 \`tokens.css\` 中的 CSS 自定义属性原封不动引入样式根作用域（或映射到你使用的 Tailwind CSS 主题变量中）。
-3. **语言与内容替换**：请使用**自然、地道的中文**编写页面文案，并将所有示例品牌名与内容替换为我自己的产品/业务内容（不要照搬演示品牌名称）。
-4. **响应式与无障碍**：确保桌面端、平板（768px）和手机端（390px）布局无溢出，所有交互按钮具备清晰的聚焦态与语义化标签，且禁止使用 Emoji 作为结构图标。
+## ${template.instructionsHeading}
+
+${formatMessage(template.instructionsIntro, vars)}
+
+${rulesBlock}
 
 ---
 
-## 1. 核心设计规范（DESIGN.md）
+## ${template.sectionSpec}
 
 ${designMd}
 
 ---
 
-## 2. CSS 变量标准（tokens.css）
+## ${template.sectionTokens}
 
 \`\`\`css
 ${tokensCss}
@@ -39,7 +69,7 @@ ${tokensCss}
 
 ---
 
-## 3. 基准结构参考（snippet.html）
+## ${template.sectionSnippet}
 
 \`\`\`html
 ${snippetHtml}
@@ -47,10 +77,10 @@ ${snippetHtml}
 
 ---
 
-## 我的产品 / 页面需求
+## ${template.requirementsHeading}
 
-> 请在此处补充你要生成的页面主题、目标用户与核心功能模块：
-> 例如：“请参考以上标准，为我的【产品名称/行业】生成一个包含 Hero、核心能力、数据背书与底部 CTA 的完整官网首页。”
+> ${template.requirementsHint1}
+> ${template.requirementsHint2}
 `;
   }
 

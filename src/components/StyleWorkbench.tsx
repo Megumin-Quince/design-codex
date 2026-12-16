@@ -1,7 +1,6 @@
 "use client";
 
 import { useRef, useState, type KeyboardEvent } from "react";
-import Link from "next/link";
 import {
   ArrowLeft,
   Check,
@@ -16,14 +15,20 @@ import {
   Smartphone,
   Tablet,
 } from "lucide-react";
-import { CATEGORY_LABELS, SITE_CONFIG } from "@/lib/site-config";
+import {
+  DEFAULT_LOCALE,
+  formatMessage,
+  pickLocalized,
+} from "@/i18n/config";
+import { SITE_CONFIG } from "@/lib/site-config";
 import type { StyleRecord } from "@/lib/types";
 import { useLocale } from "./LocaleProvider";
+import { LocalizedLink } from "./LocalizedLink";
 import { MarkdownSpecViewer } from "./MarkdownSpecViewer";
 
 type WorkbenchTab = "preview" | "spec" | "tokens" | "snippet";
 type ViewportSize = "desktop" | "tablet" | "mobile";
-type PromptMode = "en" | "zh-wrapper";
+type PromptMode = "en" | "localized";
 
 const VIEWPORT_WIDTHS: Record<ViewportSize, string> = {
   desktop: "100%",
@@ -34,27 +39,31 @@ const VIEWPORT_WIDTHS: Record<ViewportSize, string> = {
 interface StyleWorkbenchProps {
   style: StyleRecord;
   promptEn: string;
-  promptZh: string;
+  promptLocalized: string;
 }
 
 export function StyleWorkbench({
   style,
   promptEn,
-  promptZh,
+  promptLocalized,
 }: StyleWorkbenchProps) {
   const { locale, t } = useLocale();
+  const hasLocalizedWrapper = locale !== DEFAULT_LOCALE;
   const [activeTab, setActiveTab] = useState<WorkbenchTab>("preview");
   const [viewport, setViewport] = useState<ViewportSize>("desktop");
   const [promptMode, setPromptMode] = useState<PromptMode>(
-    locale === "zh" ? "zh-wrapper" : "en"
+    hasLocalizedWrapper ? "localized" : "en"
   );
   const [iframeKey, setIframeKey] = useState(0);
   const [copiedKey, setCopiedKey] = useState<string | null>(null);
   const tabRefs = useRef<(HTMLButtonElement | null)[]>([]);
 
   const { meta, designMd, tokensCss, snippetHtml, tokenGroups } = style;
+  const styleName = pickLocalized(meta.name, locale);
+  const styleDescription = pickLocalized(meta.description, locale);
+  const bestForItems = pickLocalized(meta.bestFor, locale);
   const specPath = `/specs/${meta.slug}`;
-  const previewSrc = `/preview/${meta.slug}?lang=${locale}`;
+  const previewSrc = `/preview/${meta.slug}?lang=${encodeURIComponent(locale)}`;
 
   const tabs: { id: WorkbenchTab; label: string; icon: typeof Eye }[] = [
     { id: "preview", label: t.workbench.tabs.preview, icon: Eye },
@@ -90,74 +99,79 @@ export function StyleWorkbench({
     tabRefs.current[nextIndex]?.focus();
   };
 
-  const activePrompt = promptMode === "zh-wrapper" ? promptZh : promptEn;
+  const activePrompt =
+    hasLocalizedWrapper && promptMode === "localized"
+      ? promptLocalized
+      : promptEn;
   const fullSpecUrl = `${SITE_CONFIG.siteUrl}${specPath}`;
 
   return (
     <div className="mx-auto max-w-6xl px-4 pb-20 pt-8 sm:px-6">
       {/* Breadcrumb */}
-      <Link
+      <LocalizedLink
         href="/"
         className="inline-flex items-center gap-1.5 text-xs font-medium text-neutral-600 transition-colors hover:text-neutral-950"
       >
-        <ArrowLeft className="h-3.5 w-3.5" aria-hidden="true" />
+        <ArrowLeft className="h-3.5 w-3.5 rtl:rotate-180" aria-hidden="true" />
         {t.workbench.backToGallery}
-      </Link>
+      </LocalizedLink>
 
       {/* Header + Action Strip */}
       <div className="mt-5 flex flex-col gap-6 border-b border-neutral-200 pb-7 lg:flex-row lg:items-end lg:justify-between">
         <div className="max-w-2xl">
           <div className="flex flex-wrap items-center gap-2">
             <span className="rounded-md bg-neutral-100 px-2.5 py-0.5 text-xs font-medium text-neutral-800">
-              {CATEGORY_LABELS[meta.category][locale]}
+              {t.categories[meta.category]}
             </span>
             <span className="rounded-md border border-neutral-200 bg-white px-2 py-0.5 font-mono text-[11px] text-neutral-600">
               {meta.slug} · v{meta.version}
             </span>
-            <span className="rounded-md border border-neutral-200 bg-white px-2 py-0.5 font-mono text-[11px] text-neutral-600">
-              {meta.colorScheme}
+            <span className="rounded-md border border-neutral-200 bg-white px-2 py-0.5 text-[11px] font-medium text-neutral-600">
+              {t.workbench.colorSchemes[meta.colorScheme]}
             </span>
           </div>
 
           <h1 className="mt-3 text-2xl font-semibold tracking-tight text-neutral-950 sm:text-3xl">
-            {meta.name[locale]}
+            {styleName}
           </h1>
           <p className="mt-2 text-sm leading-relaxed text-neutral-600">
-            {meta.description[locale]}
+            {styleDescription}
           </p>
         </div>
 
         {/* Prompt Copy Controls */}
         <div className="flex flex-col gap-2.5 sm:items-end">
-          <div className="flex items-center gap-2">
-            <span className="text-[11px] font-medium text-neutral-500">
-              {t.workbench.promptModeLabel}:
-            </span>
-            <div className="inline-flex rounded-lg border border-neutral-200 bg-neutral-100 p-0.5 text-xs">
-              <button
-                type="button"
-                onClick={() => setPromptMode("en")}
-                className={`cursor-pointer rounded-md px-2.5 py-1 font-medium transition-colors ${
-                  promptMode === "en"
-                    ? "bg-white text-neutral-950 shadow-xs"
-                    : "text-neutral-600"
-                }`}
-              >
-                {t.workbench.promptModeEn}
-              </button>
-              <button
-                type="button"
-                onClick={() => setPromptMode("zh-wrapper")}
-                className={`cursor-pointer rounded-md px-2.5 py-1 font-medium transition-colors ${
-                  promptMode === "zh-wrapper"
-                    ? "bg-white text-neutral-950 shadow-xs"
-                    : "text-neutral-600"
-                }`}
-              >
-                {t.workbench.promptModeZh}
-              </button>
+          {hasLocalizedWrapper && (
+            <div className="flex flex-wrap items-center gap-2">
+              <span className="text-[11px] font-medium text-neutral-500">
+                {t.workbench.promptModeLabel}:
+              </span>
+              <div className="inline-flex rounded-lg border border-neutral-200 bg-neutral-100 p-0.5 text-xs">
+                <button
+                  type="button"
+                  onClick={() => setPromptMode("en")}
+                  className={`cursor-pointer rounded-md px-2.5 py-1 font-medium transition-colors ${
+                    promptMode === "en"
+                      ? "bg-white text-neutral-950 shadow-xs"
+                      : "text-neutral-600"
+                  }`}
+                >
+                  {t.workbench.promptModeEn}
+                </button>
+                <button
+                  type="button"
+                  onClick={() => setPromptMode("localized")}
+                  className={`cursor-pointer rounded-md px-2.5 py-1 font-medium transition-colors ${
+                    promptMode === "localized"
+                      ? "bg-white text-neutral-950 shadow-xs"
+                      : "text-neutral-600"
+                  }`}
+                >
+                  {t.workbench.promptModeLocalized}
+                </button>
+              </div>
             </div>
-          </div>
+          )}
 
           <div className="flex flex-wrap items-center gap-2">
             <button
@@ -216,7 +230,7 @@ export function StyleWorkbench({
             {t.workbench.bestForTitle}
           </p>
           <div className="mt-2 flex flex-wrap gap-1.5">
-            {meta.bestFor[locale].map((item) => (
+            {bestForItems.map((item) => (
               <span
                 key={item}
                 className="rounded-md bg-neutral-100 px-2.5 py-1 text-xs text-neutral-800"
@@ -239,8 +253,8 @@ export function StyleWorkbench({
                 {model}
               </span>
             ))}
-            <span className="ml-1 text-xs text-neutral-500">
-              by {meta.author.name}
+            <span className="ms-1 text-xs text-neutral-500">
+              {formatMessage(t.workbench.byAuthor, { author: meta.author.name })}
             </span>
           </div>
         </div>
@@ -250,7 +264,7 @@ export function StyleWorkbench({
       <div className="mt-8">
         <div
           role="tablist"
-          aria-label="Design standard inspector"
+          aria-label={t.workbench.inspectorAria}
           className="flex items-center gap-1 overflow-x-auto border-b border-neutral-200"
         >
           {tabs.map((tab, idx) => {
@@ -342,7 +356,9 @@ export function StyleWorkbench({
                 </div>
 
                 <span className="hidden md:inline font-mono text-[11px] text-neutral-500">
-                  {t.workbench.previewControls.isolatedNote}
+                  {formatMessage(t.workbench.previewControls.isolatedNote, {
+                    slug: meta.slug,
+                  })}
                 </span>
 
                 <button
@@ -366,7 +382,9 @@ export function StyleWorkbench({
                   <iframe
                     key={`${meta.slug}-${locale}-${iframeKey}`}
                     src={previewSrc}
-                    title={`${meta.name[locale]} interactive demo`}
+                    title={formatMessage(t.workbench.iframeTitle, {
+                      name: styleName,
+                    })}
                     className="block h-[680px] w-full border-0"
                   />
                 </div>
@@ -442,7 +460,7 @@ export function StyleWorkbench({
                       key={swatch.name}
                       type="button"
                       onClick={() => copyText(`hex-${swatch.name}`, swatch.hex)}
-                      className="cursor-pointer rounded-xl border border-neutral-200 p-3 text-left transition-colors hover:border-neutral-400"
+                      className="cursor-pointer rounded-xl border border-neutral-200 p-3 text-start transition-colors hover:border-neutral-400"
                     >
                       <div
                         className="h-12 w-full rounded-lg border border-black/10"
@@ -478,13 +496,13 @@ export function StyleWorkbench({
                         {t.workbench.tokensTab.categories[group.category]}
                       </h3>
                       <div className="overflow-hidden rounded-xl border border-neutral-200">
-                        <table className="w-full border-collapse text-left text-xs">
+                        <table className="w-full border-collapse text-start text-xs">
                           <thead className="bg-neutral-50 text-neutral-600">
                             <tr>
-                              <th className="border-b border-neutral-200 px-3.5 py-2 font-medium">
+                              <th className="border-b border-neutral-200 px-3.5 py-2 text-start font-medium">
                                 {t.workbench.tokensTab.tokenNameCol}
                               </th>
-                              <th className="border-b border-neutral-200 px-3.5 py-2 font-medium">
+                              <th className="border-b border-neutral-200 px-3.5 py-2 text-start font-medium">
                                 {t.workbench.tokensTab.tokenValueCol}
                               </th>
                             </tr>

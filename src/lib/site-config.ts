@@ -1,4 +1,4 @@
-import type { BilingualText, StyleCategory } from "./types";
+import type { StyleCategory } from "./types";
 
 export const SITE_CONFIG = {
   name: "Design Codex",
@@ -11,20 +11,11 @@ export const SITE_CONFIG = {
   ).replace(/\/+$/, ""),
 } as const;
 
-export const CATEGORY_LABELS: Record<StyleCategory, BilingualText> = {
-  hardware: {
-    en: "Hardware & Product",
-    zh: "硬件发布页",
-  },
-  enterprise: {
-    en: "Enterprise & B2B",
-    zh: "企业门户",
-  },
-  "developer-saas": {
-    en: "Developer SaaS",
-    zh: "开发者 SaaS",
-  },
-};
+export const STYLE_CATEGORIES: readonly StyleCategory[] = [
+  "hardware",
+  "enterprise",
+  "developer-saas",
+] as const;
 
 export const STYLE_SORT_ORDER = [
   "hardware-minimal",

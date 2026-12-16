@@ -1,13 +1,23 @@
 "use client";
 
+import { useEffect } from "react";
 import { useSearchParams } from "next/navigation";
 import { DEMO_REGISTRY } from "@/demos/registry";
-import type { Locale } from "@/lib/types";
+import {
+  DEFAULT_LOCALE,
+  getLocaleConfig,
+  normalizeLocale,
+} from "@/i18n/config";
 
 export function PreviewRenderer({ slug }: { slug: string }) {
   const searchParams = useSearchParams();
-  const rawLang = searchParams.get("lang");
-  const lang: Locale = rawLang === "zh" ? "zh" : "en";
+  const lang = normalizeLocale(searchParams.get("lang")) ?? DEFAULT_LOCALE;
+  const config = getLocaleConfig(lang);
+
+  useEffect(() => {
+    document.documentElement.lang = config.htmlLang;
+    document.documentElement.dir = config.dir;
+  }, [config.dir, config.htmlLang]);
 
   const DemoComponent = DEMO_REGISTRY[slug];
   if (!DemoComponent) {

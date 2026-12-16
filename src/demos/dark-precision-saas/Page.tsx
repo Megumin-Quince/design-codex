@@ -2,9 +2,8 @@
 
 import { useState } from "react";
 import { Activity, ArrowRight, Check, Copy, Terminal, Zap } from "lucide-react";
-import type { Locale } from "@/lib/types";
-
-type TraceFilter = "all" | "p99" | "errors";
+import { pickLocalized, type Locale } from "@/i18n/config";
+import { DARK_SAAS_COPY, type TraceFilter } from "./copy";
 
 interface TraceRow {
   id: string;
@@ -22,87 +21,6 @@ const TRACE_ROWS: TraceRow[] = [
   { id: "tr_91a93", service: "cache.kv.hydrate", region: "nrt1", durationMs: 0.28, status: "ok" },
 ];
 
-const COPY = {
-  en: {
-    nav: ["Telemetry", "Query Engine", "Docs", "Pricing"],
-    ctaNav: "Get started",
-    badge: "RELEASE 2.4 · ZERO-SAMPLING TRACE ENGINE",
-    headline: "Built for systems that cannot stall.",
-    subtitle:
-      "Capture every distributed span at sub-millisecond overhead. Isolate P99 tail latency and inspect live stack frames from a keyboard-first obsidian workbench.",
-    primaryCta: "Start tracing free",
-    installCmd: "npx @kinetix/cli init",
-    workbenchTitle: "kinetix-prod · eu-central-1",
-    filters: {
-      all: "All Spans",
-      p99: "P99 Latency",
-      errors: "Edge Errors",
-    } as Record<TraceFilter, string>,
-    bento: [
-      {
-        tag: "COLUMNAR ENGINE",
-        title: "Sub-millisecond trace queries across billions of spans.",
-        desc: "Zero pre-aggregation guesswork. Filter arbitrary high-cardinality attributes in real time.",
-        wide: true,
-      },
-      {
-        tag: "KEYBOARD FIRST",
-        title: "Navigate incidents with ⌘K.",
-        desc: "Jump from tail-latency spikes directly to the offending commit and payload diff without touching a mouse.",
-        wide: false,
-      },
-      {
-        tag: "OPEN TELEMETRY",
-        title: "Drop-in OTel ingestion.",
-        desc: "Point any existing gRPC or HTTP OTLP exporter to Kinetix in one environment variable.",
-        wide: false,
-      },
-    ],
-    closingTitle: "See every millisecond before your users feel it.",
-    closingCta: "Deploy Kinetix",
-    footer: "Fictional developer SaaS showcase for Design Codex (dark-precision-saas).",
-  },
-  zh: {
-    nav: ["实时遥测", "查询引擎", "开发文档", "定价"],
-    ctaNav: "立即开始",
-    badge: "RELEASE 2.4 · 全量无采样链路引擎",
-    headline: "为绝不能卡顿的系统而生。",
-    subtitle:
-      "以亚毫秒级极低开销捕获每一次分布式调用。在键盘优先的黑曜石工作台中，秒级定位 P99 长尾延迟与边缘异常堆栈。",
-    primaryCta: "免费开启追踪",
-    installCmd: "npx @kinetix/cli init",
-    workbenchTitle: "kinetix-prod · cn-east-1",
-    filters: {
-      all: "全部 Span",
-      p99: "P99 慢请求",
-      errors: "边缘异常",
-    } as Record<TraceFilter, string>,
-    bento: [
-      {
-        tag: "列式检索内核",
-        title: "百亿级链路 Span，亚毫秒级任意维度实时过滤。",
-        desc: "无需提前预设聚合指标，高基数 Trace 标签即查即得。",
-        wide: true,
-      },
-      {
-        tag: "键盘流工作台",
-        title: "按下 ⌘K 直达故障现场。",
-        desc: "从尾延迟毛刺一键跳转至对应的代码提交记录与上下文载荷。",
-        wide: false,
-      },
-      {
-        tag: "原生 OPENTELEMETRY",
-        title: "一行环境变量无侵入接入。",
-        desc: "兼容任意标准 OTLP gRPC/HTTP 上报端，零代码改造即可切换。",
-        wide: false,
-      },
-    ],
-    closingTitle: "在用户感知之前，看清每一毫秒的波动。",
-    closingCta: "部署 Kinetix",
-    footer: "Design Codex 原创虚构开发者 SaaS 展示（dark-precision-saas 规范实现）。",
-  },
-};
-
 export default function DarkPrecisionSaasDemo({
   lang = "en",
 }: {
@@ -110,7 +28,7 @@ export default function DarkPrecisionSaasDemo({
 }) {
   const [filter, setFilter] = useState<TraceFilter>("all");
   const [copiedCmd, setCopiedCmd] = useState(false);
-  const t = COPY[lang];
+  const t = pickLocalized(DARK_SAAS_COPY, lang);
 
   const visibleRows = TRACE_ROWS.filter((row) => {
     if (filter === "p99") return row.durationMs >= 10;

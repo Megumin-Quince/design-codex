@@ -4,6 +4,11 @@ import path from "node:path";
 const ROOT = process.cwd();
 const STYLES_DIR = path.join(ROOT, "content", "styles");
 const REGISTRY_PATH = path.join(ROOT, "src", "demos", "registry.ts");
+const LOCALES_PATH = path.join(ROOT, "src", "i18n", "locales.json");
+
+const LOCALE_REGISTRY = JSON.parse(fs.readFileSync(LOCALES_PATH, "utf8"));
+const DEFAULT_LOCALE = LOCALE_REGISTRY.defaultLocale;
+const VALID_LOCALES = new Set(LOCALE_REGISTRY.locales.map((item) => item.code));
 
 const REQUIRED_DESIGN_SECTIONS = [
   "Visual Philosophy",
@@ -73,8 +78,20 @@ for (const slug of styleFolders) {
         errors.push(`[${slug}] meta.json missing "version"`);
       }
       for (const field of ["name", "tagline", "description"]) {
-        if (!meta[field]?.en || !meta[field]?.zh) {
-          errors.push(`[${slug}] meta.json "${field}" must include both "en" and "zh"`);
+        const value = meta[field];
+        if (!value || typeof value !== "object" || Array.isArray(value)) {
+          errors.push(`[${slug}] meta.json "${field}" must be a localized string map`);
+          continue;
+        }
+        if (typeof value[DEFAULT_LOCALE] !== "string" || !value[DEFAULT_LOCALE].trim()) {
+          errors.push(`[${slug}] meta.json "${field}.${DEFAULT_LOCALE}" is required and must be non-empty`);
+        }
+        for (const [loc, text] of Object.entries(value)) {
+          if (!VALID_LOCALES.has(loc)) {
+            errors.push(`[${slug}] meta.json "${field}" contains unregistered locale "${loc}"`);
+          } else if (typeof text !== "string" || !text.trim()) {
+            errors.push(`[${slug}] meta.json "${field}.${loc}" must be a non-empty string`);
+          }
         }
       }
       if (!["hardware", "enterprise", "developer-saas"].includes(meta.category)) {
@@ -89,8 +106,23 @@ for (const slug of styleFolders) {
       if (!Array.isArray(meta.tags) || meta.tags.length === 0) {
         errors.push(`[${slug}] meta.json "tags" must be a non-empty array`);
       }
-      if (!Array.isArray(meta.bestFor?.en) || !Array.isArray(meta.bestFor?.zh)) {
-        errors.push(`[${slug}] meta.json "bestFor" must include "en" and "zh" arrays`);
+      if (!meta.bestFor || typeof meta.bestFor !== "object" || Array.isArray(meta.bestFor)) {
+        errors.push(`[${slug}] meta.json "bestFor" must be a localized string-array map`);
+      } else {
+        if (!Array.isArray(meta.bestFor[DEFAULT_LOCALE]) || meta.bestFor[DEFAULT_LOCALE].length === 0) {
+          errors.push(`[${slug}] meta.json "bestFor.${DEFAULT_LOCALE}" must be a non-empty array`);
+        }
+        for (const [loc, list] of Object.entries(meta.bestFor)) {
+          if (!VALID_LOCALES.has(loc)) {
+            errors.push(`[${slug}] meta.json "bestFor" contains unregistered locale "${loc}"`);
+          } else if (
+            !Array.isArray(list) ||
+            list.length === 0 ||
+            list.some((item) => typeof item !== "string" || !item.trim())
+          ) {
+            errors.push(`[${slug}] meta.json "bestFor.${loc}" must be a non-empty array of strings`);
+          }
+        }
       }
       if (!meta.author?.name) {
         errors.push(`[${slug}] meta.json missing "author.name"`);
