@@ -17,6 +17,11 @@
 </p>
 <!-- i18n-nav:end -->
 
+<p align="center">
+  <strong>在线访问：</strong><a href="https://design-codex-rho.vercel.app/zh-CN">https://design-codex-rho.vercel.app/zh-CN</a> ·
+  <a href="https://design-codex-rho.vercel.app/llms.txt">llms.txt</a>
+</p>
+
 ---
 
 ## 为什么需要 Design Codex？

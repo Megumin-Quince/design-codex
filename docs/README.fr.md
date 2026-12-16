@@ -17,6 +17,11 @@
 </p>
 <!-- i18n-nav:end -->
 
+<p align="center">
+  <strong>Démo en ligne :</strong> <a href="https://design-codex-rho.vercel.app/fr">https://design-codex-rho.vercel.app/fr</a> ·
+  <a href="https://design-codex-rho.vercel.app/llms.txt">llms.txt</a>
+</p>
+
 ---
 
 ## Pourquoi Design Codex ?
