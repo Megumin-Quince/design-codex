@@ -209,16 +209,6 @@ export function StyleWorkbench({
                 </>
               )}
             </button>
-
-            <a
-              href={previewSrc}
-              target="_blank"
-              rel="noreferrer"
-              className="inline-flex items-center gap-1.5 rounded-lg border border-neutral-200 bg-white px-3 py-2 text-xs font-medium text-neutral-800 transition-colors hover:bg-neutral-50"
-            >
-              <span>{t.workbench.openFullscreen}</span>
-              <ExternalLink className="h-3.5 w-3.5 text-neutral-500" aria-hidden="true" />
-            </a>
           </div>
         </div>
       </div>
@@ -355,20 +345,32 @@ export function StyleWorkbench({
                   </button>
                 </div>
 
-                <span className="hidden md:inline font-mono text-[11px] text-neutral-500">
+                <span className="hidden lg:inline font-mono text-[11px] text-neutral-500">
                   {formatMessage(t.workbench.previewControls.isolatedNote, {
                     slug: meta.slug,
                   })}
                 </span>
 
-                <button
-                  type="button"
-                  onClick={() => setIframeKey((k) => k + 1)}
-                  className="cursor-pointer inline-flex items-center gap-1.5 rounded-md border border-neutral-200 bg-white px-2.5 py-1 text-xs font-medium text-neutral-700 hover:bg-neutral-50"
-                >
-                  <RefreshCw className="h-3 w-3" aria-hidden="true" />
-                  <span>{t.workbench.previewControls.reload}</span>
-                </button>
+                <div className="flex items-center gap-2">
+                  <button
+                    type="button"
+                    onClick={() => setIframeKey((k) => k + 1)}
+                    className="cursor-pointer inline-flex items-center gap-1.5 rounded-md border border-neutral-200 bg-white px-2.5 py-1 text-xs font-medium text-neutral-700 hover:bg-neutral-50"
+                  >
+                    <RefreshCw className="h-3 w-3" aria-hidden="true" />
+                    <span>{t.workbench.previewControls.reload}</span>
+                  </button>
+
+                  <a
+                    href={previewSrc}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="inline-flex items-center gap-1.5 rounded-md bg-neutral-950 px-2.5 py-1 text-xs font-medium text-white transition-colors hover:bg-neutral-800"
+                  >
+                    <span>{t.workbench.openFullscreen}</span>
+                    <ExternalLink className="h-3 w-3" aria-hidden="true" />
+                  </a>
+                </div>
               </div>
 
               <div className="flex justify-center p-2 sm:p-5">
@@ -385,7 +387,7 @@ export function StyleWorkbench({
                     title={formatMessage(t.workbench.iframeTitle, {
                       name: styleName,
                     })}
-                    className="block h-[680px] w-full border-0"
+                    className="block h-[760px] w-full border-0"
                   />
                 </div>
               </div>

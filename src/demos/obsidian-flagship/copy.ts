@@ -1,19 +1,28 @@
 import type { LocalizedRecord } from "@/i18n/config";
 
 export type EditionId = "rose-gold" | "titanium" | "platinum";
+export type LightingMode = "daylight" | "nocturnal";
+export type ExplodedLayerId = "sapphire" | "bridges" | "barrels" | "tourbillon";
+export type ChimeModeId = "full" | "quarters" | "minutes";
+export type EraYearId = "1894" | "1958" | "1999" | "2026";
 export type SalonId = "geneva" | "tokyo" | "shanghai";
 
 export interface ObsidianFlagshipCopy {
   brandName: string;
-  navLinks: [string, string, string];
+  navAriaLabel: string;
+  navLinks: [string, string, string, string];
   salonCta: string;
   eyebrow: string;
   headline: string;
   subtitle: string;
+  lightingLabel: string;
+  daylightLabel: string;
+  nocturnalLabel: string;
   editionLabel: string;
   refLabel: string;
   reserveLabel: string;
   freqLabel: string;
+  dialAriaSuffix: string;
   editions: Record<
     EditionId,
     {
@@ -25,17 +34,87 @@ export interface ObsidianFlagshipCopy {
       note: string;
     }
   >;
+  explodedEyebrow: string;
+  explodedTitle: string;
+  explodedSubtitle: string;
+  axialLabel: string;
+  scrollLinkedBadge: string;
+  resetScrollBtn: string;
+  layerOrderLabel: string;
+  layers: Record<
+    ExplodedLayerId,
+    {
+      num: string;
+      name: string;
+      material: string;
+      spec: string;
+      desc: string;
+    }
+  >;
   craftEyebrow: string;
   craftTitle: string;
+  toleranceLabel: string;
+  benchHoursLabel: string;
   chapters: [
-    { num: string; title: string; desc: string },
-    { num: string; title: string; desc: string },
-    { num: string; title: string; desc: string },
+    { num: string; title: string; desc: string; hours: string; tolerance: string; gauge: number },
+    { num: string; title: string; desc: string; hours: string; tolerance: string; gauge: number },
+    { num: string; title: string; desc: string; hours: string; tolerance: string; gauge: number },
   ];
+  chimeEyebrow: string;
+  chimeTitle: string;
+  chimeSubtitle: string;
+  soundChimeBtn: string;
+  chimingBtn: string;
+  chimeSvgLabel: string;
+  chimeModes: Record<ChimeModeId, { label: string; sequence: string; cadence: string }>;
+  gongMetrics: {
+    lowGongLabel: string;
+    lowGongValue: string;
+    highGongLabel: string;
+    highGongValue: string;
+    sustainLabel: string;
+    sustainValue: string;
+    purityLabel: string;
+    purityValue: string;
+  };
+  ledgerEyebrow: string;
+  ledgerTitle: string;
+  ledgerRows: { label: string; key: "ref" | "case" | "reserve" | "freq" | "calibre" | "diameter" | "components" | "jewels" | "spring" | "seal" }[];
+  staticSpecs: {
+    calibre: string;
+    diameter: string;
+    components: string;
+    jewels: string;
+    spring: string;
+    seal: string;
+  };
+  hallmarkTitle: string;
+  hallmarkSubtitle: string;
+  hallmarkBody: string;
+  hallmarkSerialLabel: string;
+  hallmarkSerialValue: string;
+  hallmarkPositionsLabel: string;
+  hallmarkPositionsValue: string;
+  heritageEyebrow: string;
+  heritageTitle: string;
+  heritagePlaceLabel: string;
+  eras: Record<
+    EraYearId,
+    {
+      year: EraYearId;
+      title: string;
+      place: string;
+      summary: string;
+      artifact: string;
+    }
+  >;
   salonEyebrow: string;
   salonTitle: string;
+  protocolLabel: string;
+  protocols: [string, string, string];
   requestBtn: string;
   confirmedBtn: string;
+  invitationRefLabel: string;
   salons: Record<
     SalonId,
     {
@@ -44,22 +123,34 @@ export interface ObsidianFlagshipCopy {
       hours: string;
     }
   >;
+  footerCreed: string;
+  footerColumns: [
+    { heading: string; links: [string, string, string, string] },
+    { heading: string; links: [string, string, string, string] },
+    { heading: string; links: [string, string, string, string] },
+  ];
   footer: string;
+  copyrightLine: string;
 }
 
 export const OBSIDIAN_FLAGSHIP_COPY: LocalizedRecord<ObsidianFlagshipCopy> = {
   en: {
     brandName: "ATELIER VANCE · GENÈVE",
-    navLinks: ["Calibre 09", "Savoir-Faire", "Private Salon"],
+    navAriaLabel: "Maison navigation",
+    navLinks: ["Calibre 09", "Architecture", "Acoustics", "Private Salon"],
     salonCta: "Private Salon",
     eyebrow: "CALIBRE 09 · EDITION OF 36 PIECES",
     headline: "Architecture measured in fifths of a second.",
     subtitle:
       "Hand-beveled bridges in brushed champagne gold suspended beneath domed obsidian sapphire.",
+    lightingLabel: "ILLUMINATION",
+    daylightLabel: "Daylight Salon",
+    nocturnalLabel: "Nocturnal Super-LumiNova",
     editionLabel: "SELECT EDITION",
     refLabel: "REFERENCE",
     reserveLabel: "POWER RESERVE",
     freqLabel: "OSCILLATION",
+    dialAriaSuffix: "Mechanical tourbillon dial",
     editions: {
       "rose-gold": {
         name: "Champagne Gold & Onyx",
@@ -86,29 +177,182 @@ export const OBSIDIAN_FLAGSHIP_COPY: LocalizedRecord<ObsidianFlagshipCopy> = {
         note: "Twin-barrel extended reserve housed in high-density 950 platinum.",
       },
     },
+    explodedEyebrow: "FOUR-TIER ARCHITECTURE",
+    explodedTitle: "Explore the exploded Calibre 09 stack.",
+    explodedSubtitle:
+      "Scroll through the movement column or select an individual tier to inspect axial tolerances and finishing.",
+    axialLabel: "AXIAL SEPARATION",
+    scrollLinkedBadge: "SCROLL-LINKED",
+    resetScrollBtn: "Return to Scroll Sync",
+    layerOrderLabel: "Movement tier selector",
+    layers: {
+      sapphire: {
+        num: "01",
+        name: "Domed Sapphire",
+        material: "2.4 mm Double-Domed Corundum",
+        spec: "9-Layer Anti-Reflective",
+        desc: "CNC-ground from a single synthetic sapphire boule and vapor-coated internally to vanish under overhead salon spotlights.",
+      },
+      bridges: {
+        num: "02",
+        name: "Hand-Beveled Bridges",
+        material: "Maillechort (German Silver)",
+        spec: "14 Interior Angles · 42 Hours",
+        desc: "Openworked bridges frosted by wire brush and chamfered at 45 degrees with diamond paste and wild gentian wood.",
+      },
+      barrels: {
+        num: "03",
+        name: "Twin Mainspring Barrels",
+        material: "Series-Coupled Nivaflex",
+        spec: "84–96 Hours Constant Torque",
+        desc: "Dual coaxial barrels deliver flat amplitude curves across three full days before triggering the reserve indicator.",
+      },
+      tourbillon: {
+        num: "04",
+        name: "Tourbillon Cage",
+        material: "0.38 g Grade 5 Titanium",
+        spec: "5-Hz Free-Sprung Balance",
+        desc: "A one-minute flying carriage poising a variable-inertia gold balance wheel across six observatory orientations.",
+      },
+    },
     craftEyebrow: "SAVOIR-FAIRE",
     craftTitle: "Three hundred hours of silent handcraft.",
+    toleranceLabel: "TOLERANCE",
+    benchHoursLabel: "BENCH TIME",
     chapters: [
       {
         num: "01",
         title: "Hand-Beveled Bridges",
         desc: "Every interior angle is filed and burnished with gentian wood over 42 bench hours.",
+        hours: "42 H",
+        tolerance: "± 0.002 mm",
+        gauge: 94,
       },
       {
         num: "02",
         title: "Free-Sprung Balance",
         desc: "Variable-inertia gold timing weights calibrated across six astronomical positions.",
+        hours: "118 H",
+        tolerance: "± 0.4 s / day",
+        gauge: 98,
       },
       {
         num: "03",
         title: "Acoustic Chime Case",
         desc: "Hollowed acoustic lugs amplify the minute repeater without synthetic gaskets.",
+        hours: "140 H",
+        tolerance: "4.2 kHz Peak",
+        gauge: 91,
       },
     ],
+    chimeEyebrow: "MINUTE REPEATER ACOUSTICS",
+    chimeTitle: "Cathedral gongs forged inside hollowed lugs.",
+    chimeSubtitle:
+      "Trigger the acoustic striker simulation to observe harmonic waves propagating through the resonant middle case.",
+    soundChimeBtn: "Sound Minute Chime",
+    chimingBtn: "Resonating Cathedral Gongs...",
+    chimeSvgLabel: "Minute repeater acoustic wave and cathedral gong cross-section",
+    chimeModes: {
+      full: {
+        label: "10:49 Full Chime",
+        sequence: "10 Low · 3 Double · 4 High",
+        cadence: "2.2 Hz Striker Cadence",
+      },
+      quarters: {
+        label: "Quarter Strikes",
+        sequence: "3 Double Cathedral Strikes",
+        cadence: "1.8 Hz Harmonic Interval",
+      },
+      minutes: {
+        label: "Minute High Gong",
+        sequence: "9 C#5 Crystal Strikes",
+        cadence: "3.1 Hz Crisp Decay",
+      },
+    },
+    gongMetrics: {
+      lowGongLabel: "LOW HOUR GONG",
+      lowGongValue: "F#4 · 370 Hz",
+      highGongLabel: "HIGH MINUTE GONG",
+      highGongValue: "C#5 · 554 Hz",
+      sustainLabel: "ACOUSTIC DECAY",
+      sustainValue: "4.8 Seconds",
+      purityLabel: "TONAL PURITY",
+      purityValue: "98.4 %",
+    },
+    ledgerEyebrow: "TECHNICAL SPECIFICATION LEDGER",
+    ledgerTitle: "Ten measured parameters of Calibre 09.",
+    ledgerRows: [
+      { label: "EDITION REFERENCE", key: "ref" },
+      { label: "CASE ARCHITECTURE", key: "case" },
+      { label: "CALIBRE DESIGNATION", key: "calibre" },
+      { label: "MOVEMENT DIMENSIONS", key: "diameter" },
+      { label: "COMPONENT COUNT", key: "components" },
+      { label: "JEWEL BEARINGS", key: "jewels" },
+      { label: "OSCILLATION FREQUENCY", key: "freq" },
+      { label: "POWER RESERVE", key: "reserve" },
+      { label: "BALANCE SPRING", key: "spring" },
+      { label: "CERTIFICATION", key: "seal" },
+    ],
+    staticSpecs: {
+      calibre: "In-House Manual Calibre 09",
+      diameter: "33.4 mm × 5.8 mm",
+      components: "342 Hand-Finished Parts",
+      jewels: "41 Synthetic Rubies (Gold Chatons)",
+      spring: "Breguet Overcoil · Free-Sprung",
+      seal: "Poinçon de Genève (Geneva Seal)",
+    },
+    hallmarkTitle: "Poinçon de Genève Provenance",
+    hallmarkSubtitle: "CANTON OF GENEVA · INDEPENDENT HOROLOGICAL SEAL",
+    hallmarkBody:
+      "Every Calibre 09 movement passes twelve mandatory aesthetic and chronometric audits by the Geneva Office prior to casing, guaranteeing full-bridge beveling and seven-day rate stability.",
+    hallmarkSerialLabel: "NUMBERED SERIES",
+    hallmarkSerialValue: "N° 01/36 – 36/36",
+    hallmarkPositionsLabel: "TESTED POSITIONS",
+    hallmarkPositionsValue: "6 Astronomical Orientations",
+    heritageEyebrow: "MAISON CHRONICLE",
+    heritageTitle: "Four chapters of Geneva horology (1894 – 2026).",
+    heritagePlaceLabel: "WORKSHOP",
+    eras: {
+      "1894": {
+        year: "1894",
+        title: "Founding of the Escapement Bench",
+        place: "Le Sentier, Vallée de Joux",
+        summary:
+          "Henri Vance opens an independent escapement workshop supplying detent chronometer balances to maritime navigators.",
+        artifact: "Pocket Chronometer No. 04 · Blued Steel Helical Spring",
+      },
+      "1958": {
+        year: "1958",
+        title: "Observatory Trial Record",
+        place: "Geneva Astronomical Observatory",
+        summary:
+          "Calibre 44 wins first prize in the wristwatch category with a mean daily variance below 0.35 seconds across thermal extremes.",
+        artifact: "Observatory Calibre 44 · Bimetallic Compensation Balance",
+      },
+      "1999": {
+        year: "1999",
+        title: "Hollowed Lug Acoustic Patent",
+        place: "Rue du Rhône, Geneva",
+        summary:
+          "Atelier Vance patents its gasket-free hollowed lug resonance bridge, doubling minute repeater decibel clarity at 4 kHz.",
+        artifact: "Patent CH-69142 · Acoustic Middle Case",
+      },
+      "2026": {
+        year: "2026",
+        title: "Calibre 09 Noir Monograph",
+        place: "Plan-les-Ouates Manufacture",
+        summary:
+          "Thirty-six numbered movements unite blackened silver dials, champagne gold bridges, and a 5-Hz flying tourbillon.",
+        artifact: "Calibre 09 · Twin-Barrel Flying Tourbillon",
+      },
+    },
     salonEyebrow: "BY APPOINTMENT",
     salonTitle: "Experience Calibre 09 in a private salon.",
+    protocolLabel: "CONSULTATION PROTOCOL",
+    protocols: ["Calibre 09 Inspection", "Acoustic Chime Audit", "Bespoke Commission"],
     requestBtn: "Request Private Viewing",
     confirmedBtn: "Invitation Request Sent",
+    invitationRefLabel: "INVITATION DOSSIER",
     salons: {
       geneva: {
         city: "Geneva",
@@ -126,20 +370,41 @@ export const OBSIDIAN_FLAGSHIP_COPY: LocalizedRecord<ObsidianFlagshipCopy> = {
         hours: "Tue – Sun · By Appointment",
       },
     },
+    footerCreed:
+      "Independent Geneva haute horlogerie dedicated to architectural manual calibres and acoustic resonance.",
+    footerColumns: [
+      {
+        heading: "Timepieces",
+        links: ["Calibre 09 Stage", "Exploded Architecture", "Minute Repeater", "Technical Ledger"],
+      },
+      {
+        heading: "Maison",
+        links: ["Savoir-Faire", "Geneva Seal", "Heritage 1894–2026", "Collector Care"],
+      },
+      {
+        heading: "Private Salons",
+        links: ["Geneva · Rue du Rhône", "Tokyo · Minami-Aoyama", "Shanghai · Huaihai Rd", "Concierge Booking"],
+      },
+    ],
     footer: "Fictional noir luxury flagship website for Design Codex (obsidian-flagship).",
+    copyrightLine: "ATELIER VANCE · GENÈVE · CALIBRE 09",
   },
   "zh-CN": {
     brandName: "ATELIER VANCE · 日内瓦",
-    navLinks: ["09 号机芯", "制表工艺", "私人沙龙"],
+    navAriaLabel: "世家导航",
+    navLinks: ["09 号机芯", "立体架构", "三问声学", "私人沙龙"],
     salonCta: "私人沙龙",
     eyebrow: "CALIBRE 09 · 全球限量 36 枚",
     headline: "以五分之一秒雕刻的精密建筑。",
-    subtitle:
-      "穹顶黑曜石蓝宝石表镜下，悬浮着手工倒角的拉丝香槟金夹板与精密机械韵律。",
+    subtitle: "穹顶黑曜石蓝宝石表镜下，悬浮着手工倒角的拉丝香槟金夹板与精密机械韵律。",
+    lightingLabel: "光照视效",
+    daylightLabel: "沙龙日照",
+    nocturnalLabel: "夜间夜光",
     editionLabel: "选择典藏材质",
     refLabel: "典藏型号",
     reserveLabel: "动力储存",
     freqLabel: "摆轮振频",
+    dialAriaSuffix: "机械陀飞轮表盘",
     editions: {
       "rose-gold": {
         name: "香槟金与黑玛瑙",
@@ -166,29 +431,176 @@ export const OBSIDIAN_FLAGSHIP_COPY: LocalizedRecord<ObsidianFlagshipCopy> = {
         note: "高密度 950 铂金壳身搭配双发条盒长效动储。",
       },
     },
+    explodedEyebrow: "四层机械拆解",
+    explodedTitle: "探索 Calibre 09 立体悬浮架构。",
+    explodedSubtitle: "随页面滚动或点击单独层级，逐层审视机芯轴向公差与手工修饰细节。",
+    axialLabel: "轴向分离度",
+    scrollLinkedBadge: "随滚联动",
+    resetScrollBtn: "恢复随滚联动",
+    layerOrderLabel: "机芯层级选择",
+    layers: {
+      sapphire: {
+        num: "01",
+        name: "穹顶蓝宝石表镜",
+        material: "2.4 mm 双弧面刚玉晶体",
+        spec: "9 层防眩光镀膜",
+        desc: "由整块合成蓝宝石晶柱 CNC 研磨而成，内壁九层气相沉积镀膜令光影通透无碍。",
+      },
+      bridges: {
+        num: "02",
+        name: "手工倒角夹板",
+        material: "德银（德国白铜）",
+        spec: "14 处锐角内角 · 42 小时",
+        desc: "镂空夹板经钢丝刷霜化处理，再由制表师以钻石膏和野生龙胆木棒推磨出 45° 镜面倒角。",
+      },
+      barrels: {
+        num: "03",
+        name: "双发条盒系统",
+        material: "串联 Nivaflex 主发条",
+        spec: "84–96 小时恒定扭矩",
+        desc: "同轴双发条盒可在连续三天内保持平直稳定的摆幅曲线。",
+      },
+      tourbillon: {
+        num: "04",
+        name: "飞行陀飞轮框架",
+        material: "0.38 g 5 级钛金属框架",
+        spec: "5 Hz 无卡度自由游丝摆轮",
+        desc: "每分钟旋转一周的超轻飞行框架，承载在六个天文台方位下精密调校的金质砝码摆轮。",
+      },
+    },
     craftEyebrow: "高级制表典范",
     craftTitle: "三百小时静默手工雕琢。",
+    toleranceLabel: "工艺公差",
+    benchHoursLabel: "工匠耗时",
     chapters: [
       {
         num: "01",
         title: "手工锐角倒角",
         desc: "每一处内角均由制表师耗费 42 小时用龙胆木棒手工推磨抛光。",
+        hours: "42 H",
+        tolerance: "± 0.002 mm",
+        gauge: 94,
       },
       {
         num: "02",
         title: "无卡度游丝摆轮",
         desc: "可调惯量金质砝码在六个天文台方位下完成精密等时校准。",
+        hours: "118 H",
+        tolerance: "± 0.4 s / 天",
+        gauge: 98,
       },
       {
         num: "03",
         title: "共鸣音簧表壳",
         desc: "镂空表耳充当天然声学共鸣腔，还原通透的三问报时音色。",
+        hours: "140 H",
+        tolerance: "4.2 kHz 峰值",
+        gauge: 91,
       },
     ],
+    chimeEyebrow: "三问报时声学系统",
+    chimeTitle: "镂空表耳内的教堂音簧共鸣。",
+    chimeSubtitle: "点击触发三问音锤模拟，观察声学谐振波纹如何穿过共鸣中壳向外扩散。",
+    soundChimeBtn: "鸣响三问报时",
+    chimingBtn: "教堂音簧共鸣中...",
+    chimeSvgLabel: "三问表耳共鸣腔与教堂音簧声波示意图",
+    chimeModes: {
+      full: {
+        label: "10:49 完整报时",
+        sequence: "10 声低音 · 3 组双音 · 4 声高音",
+        cadence: "2.2 Hz 音锤节奏",
+      },
+      quarters: {
+        label: "报刻双音",
+        sequence: "3 组教堂双音共振",
+        cadence: "1.8 Hz 和声间隔",
+      },
+      minutes: {
+        label: "报分高音",
+        sequence: "9 声 C#5 清脆高音",
+        cadence: "3.1 Hz 余韵衰减",
+      },
+    },
+    gongMetrics: {
+      lowGongLabel: "低音报时簧",
+      lowGongValue: "F#4 · 370 Hz",
+      highGongLabel: "高音报分簧",
+      highGongValue: "C#5 · 554 Hz",
+      sustainLabel: "余音延展",
+      sustainValue: "4.8 秒",
+      purityLabel: "谐波纯净度",
+      purityValue: "98.4 %",
+    },
+    ledgerEyebrow: "高级制表技术清单",
+    ledgerTitle: "Calibre 09 十项核心机械参数。",
+    ledgerRows: [
+      { label: "典藏型号", key: "ref" },
+      { label: "表壳材质", key: "case" },
+      { label: "机芯型号", key: "calibre" },
+      { label: "机芯尺寸", key: "diameter" },
+      { label: "零件总数", key: "components" },
+      { label: "宝石轴承", key: "jewels" },
+      { label: "摆轮振频", key: "freq" },
+      { label: "动力储存", key: "reserve" },
+      { label: "游丝结构", key: "spring" },
+      { label: "官方认证", key: "seal" },
+    ],
+    staticSpecs: {
+      calibre: "自制手动上链 Calibre 09",
+      diameter: "33.4 mm × 5.8 mm",
+      components: "342 枚手工精修零件",
+      jewels: "41 颗红宝石轴承（黄金套筒）",
+      spring: "宝玑双层游丝 · 无卡度摆轮",
+      seal: "日内瓦印记 (Poinçon de Genève)",
+    },
+    hallmarkTitle: "日内瓦印记溯源认证",
+    hallmarkSubtitle: "日内瓦州 · 独立高级制表印记",
+    hallmarkBody:
+      "每一枚 Calibre 09 机芯均在装壳前通过日内瓦印记委员会十二项严苛美学与走时审核，确保全夹板镜面倒角与七日等时稳定性。",
+    hallmarkSerialLabel: "独立编号发行",
+    hallmarkSerialValue: "N° 01/36 – 36/36",
+    hallmarkPositionsLabel: "校准方位",
+    hallmarkPositionsValue: "6 个天文台标准方位",
+    heritageEyebrow: "世家编年史",
+    heritageTitle: "日内瓦独立制表四重里程碑（1894 – 2026）。",
+    heritagePlaceLabel: "工坊所在地",
+    eras: {
+      "1894": {
+        year: "1894",
+        title: "擒纵调校工坊创立",
+        place: "汝山谷 勒桑捷",
+        summary: "Henri Vance 创立独立擒纵工坊，为远洋航海精密计时器提供天文台级摆轮机构。",
+        artifact: "04 号航海怀表 · 烤蓝钢圆柱游丝",
+      },
+      "1958": {
+        year: "1958",
+        title: "天文台计时竞赛夺魁",
+        place: "日内瓦天文台",
+        summary: "Calibre 44 机芯在极端温差测试下创下日均误差低于 0.35 秒的腕表组纪录。",
+        artifact: "44 号天文台机芯 · 双金属温差补偿摆轮",
+      },
+      "1999": {
+        year: "1999",
+        title: "镂空表耳声学专利",
+        place: "日内瓦 罗纳大街",
+        summary: "世家取得无胶圈镂空表耳传声桥专利，将 4 kHz 三问报时音色明亮度提升一倍。",
+        artifact: "瑞士专利 CH-69142 · 共鸣中壳",
+      },
+      "2026": {
+        year: "2026",
+        title: "Calibre 09 黑金专刊版",
+        place: "普朗莱乌特制表工坊",
+        summary: "全球限量 36 枚编号机芯集熏黑银盘、香槟金夹板与 5 Hz 飞行陀飞轮于一身。",
+        artifact: "Calibre 09 · 双发条盒飞行陀飞轮",
+      },
+    },
     salonEyebrow: "仅限预约",
     salonTitle: "莅临私人沙龙，近距离品鉴 09 号机芯。",
+    protocolLabel: "预约品鉴主题",
+    protocols: ["09 号机芯深度赏析", "三问声学实地聆听", "私人定制材质咨询"],
     requestBtn: "预约私人品鉴",
     confirmedBtn: "已登记私人品鉴预约",
+    invitationRefLabel: "沙龙预约函编号",
     salons: {
       geneva: {
         city: "日内瓦",
@@ -206,20 +618,40 @@ export const OBSIDIAN_FLAGSHIP_COPY: LocalizedRecord<ObsidianFlagshipCopy> = {
         hours: "周二至周日 · 仅限预约",
       },
     },
+    footerCreed: "日内瓦独立高级制表世家，专注于建筑感手动机芯与三问声学共鸣技艺。",
+    footerColumns: [
+      {
+        heading: "时计作品",
+        links: ["Calibre 09 主表盘", "四层立体拆解", "三问声学展示", "十项技术参数"],
+      },
+      {
+        heading: "制表世家",
+        links: ["300 小时手工技艺", "日内瓦印记", "百年历程 1894–2026", "藏家养护"],
+      },
+      {
+        heading: "全球沙龙",
+        links: ["日内瓦 · 罗纳大街", "东京 · 南青山", "上海 · 淮海中路", "预约礼宾服务"],
+      },
+    ],
     footer: "Design Codex 原创虚构黑金奢华品牌官网（obsidian-flagship 规范实现）。",
+    copyrightLine: "ATELIER VANCE · 日内瓦 · CALIBRE 09",
   },
   "zh-TW": {
     brandName: "ATELIER VANCE · 日內瓦",
-    navLinks: ["09 號機芯", "製錶工藝", "私人沙龍"],
+    navAriaLabel: "世家導覽",
+    navLinks: ["09 號機芯", "立體架構", "三問聲學", "私人沙龍"],
     salonCta: "私人沙龍",
     eyebrow: "CALIBRE 09 · 全球限量 36 枚",
     headline: "以五分之一秒雕刻的精密建築。",
-    subtitle:
-      "穹頂黑曜石藍寶石錶鏡下，懸浮著手工倒角的拉絲香檳金夾板與精密機械韻律。",
+    subtitle: "穹頂黑曜石藍寶石錶鏡下，懸浮著手工倒角的拉絲香檳金夾板與精密機械韻律。",
+    lightingLabel: "光照視效",
+    daylightLabel: "沙龍日照",
+    nocturnalLabel: "夜間夜光",
     editionLabel: "選擇典藏材質",
     refLabel: "典藏型號",
     reserveLabel: "動力儲存",
     freqLabel: "擺輪振頻",
+    dialAriaSuffix: "機械陀飛輪錶盤",
     editions: {
       "rose-gold": {
         name: "香檳金與黑瑪瑙",
@@ -246,29 +678,176 @@ export const OBSIDIAN_FLAGSHIP_COPY: LocalizedRecord<ObsidianFlagshipCopy> = {
         note: "高密度 950 鉑金殼身搭配雙發條盒長效動儲。",
       },
     },
+    explodedEyebrow: "四層機械拆解",
+    explodedTitle: "探索 Calibre 09 立體懸浮架構。",
+    explodedSubtitle: "隨頁面捲動或點擊單獨層級，逐層審視機芯軸向公差與手工修飾細節。",
+    axialLabel: "軸向分離度",
+    scrollLinkedBadge: "隨捲聯動",
+    resetScrollBtn: "恢復隨捲聯動",
+    layerOrderLabel: "機芯層級選擇",
+    layers: {
+      sapphire: {
+        num: "01",
+        name: "穹頂藍寶石錶鏡",
+        material: "2.4 mm 雙弧面剛玉晶體",
+        spec: "9 層防眩光鍍膜",
+        desc: "由整塊合成藍寶石晶柱 CNC 研磨而成，內壁九層氣相沉積鍍膜令光影通透無礙。",
+      },
+      bridges: {
+        num: "02",
+        name: "手工倒角夾板",
+        material: "德銀（德國白銅）",
+        spec: "14 處銳角內角 · 42 小時",
+        desc: "鏤空夾板經鋼絲刷霜化處理，再由製錶師以鑽石膏和野生龍膽木棒推磨出 45° 鏡面倒角。",
+      },
+      barrels: {
+        num: "03",
+        name: "雙發條盒系統",
+        material: "串聯 Nivaflex 主發條",
+        spec: "84–96 小時恆定扭矩",
+        desc: "同軸雙發條盒可在連續三天內保持平直穩定的擺幅曲線。",
+      },
+      tourbillon: {
+        num: "04",
+        name: "飛行陀飛輪框架",
+        material: "0.38 g 5 級鈦金屬框架",
+        spec: "5 Hz 無卡度自由游絲擺輪",
+        desc: "每分鐘旋轉一週的超輕飛行框架，承載於六個天文台方位下精密調校的金質砝碼擺輪。",
+      },
+    },
     craftEyebrow: "高級製錶典範",
     craftTitle: "三百小時靜默手工雕琢。",
+    toleranceLabel: "工藝公差",
+    benchHoursLabel: "工匠耗時",
     chapters: [
       {
         num: "01",
         title: "手工銳角倒角",
         desc: "每一處內角均由製錶師耗費 42 小時以龍膽木棒手工推磨拋光。",
+        hours: "42 H",
+        tolerance: "± 0.002 mm",
+        gauge: 94,
       },
       {
         num: "02",
         title: "無卡度游絲擺輪",
         desc: "可調慣量金質砝碼於六個天文台方位完成精密等時校準。",
+        hours: "118 H",
+        tolerance: "± 0.4 s / 天",
+        gauge: 98,
       },
       {
         num: "03",
         title: "共鳴音簧錶殼",
         desc: "鏤空錶耳化為天然聲學共鳴腔，還原通透的三問報時音色。",
+        hours: "140 H",
+        tolerance: "4.2 kHz 峰值",
+        gauge: 91,
       },
     ],
+    chimeEyebrow: "三問報時聲學系統",
+    chimeTitle: "鏤空錶耳內的教堂音簧共鳴。",
+    chimeSubtitle: "點擊觸發三問音錘模擬，觀察聲學諧振波紋如何穿過共鳴中殼向外擴散。",
+    soundChimeBtn: "鳴響三問報時",
+    chimingBtn: "教堂音簧共鳴中...",
+    chimeSvgLabel: "三問錶耳共鳴腔與教堂音簧聲波示意圖",
+    chimeModes: {
+      full: {
+        label: "10:49 完整報時",
+        sequence: "10 聲低音 · 3 組雙音 · 4 聲高音",
+        cadence: "2.2 Hz 音錘節奏",
+      },
+      quarters: {
+        label: "報刻雙音",
+        sequence: "3 組教堂雙音共振",
+        cadence: "1.8 Hz 和聲間隔",
+      },
+      minutes: {
+        label: "報分高音",
+        sequence: "9 聲 C#5 清脆高音",
+        cadence: "3.1 Hz 餘韻衰減",
+      },
+    },
+    gongMetrics: {
+      lowGongLabel: "低音報時簧",
+      lowGongValue: "F#4 · 370 Hz",
+      highGongLabel: "高音報分簧",
+      highGongValue: "C#5 · 554 Hz",
+      sustainLabel: "餘音延展",
+      sustainValue: "4.8 秒",
+      purityLabel: "諧波純淨度",
+      purityValue: "98.4 %",
+    },
+    ledgerEyebrow: "高級製錶技術清單",
+    ledgerTitle: "Calibre 09 十項核心機械參數。",
+    ledgerRows: [
+      { label: "典藏型號", key: "ref" },
+      { label: "錶殼材質", key: "case" },
+      { label: "機芯型號", key: "calibre" },
+      { label: "機芯尺寸", key: "diameter" },
+      { label: "零件總數", key: "components" },
+      { label: "寶石軸承", key: "jewels" },
+      { label: "擺輪振頻", key: "freq" },
+      { label: "動力儲存", key: "reserve" },
+      { label: "游絲結構", key: "spring" },
+      { label: "官方認證", key: "seal" },
+    ],
+    staticSpecs: {
+      calibre: "自製手動上鍊 Calibre 09",
+      diameter: "33.4 mm × 5.8 mm",
+      components: "342 枚手工精修零件",
+      jewels: "41 顆紅寶石軸承（黃金套筒）",
+      spring: "寶璣雙層游絲 · 無卡度擺輪",
+      seal: "日內瓦印記 (Poinçon de Genève)",
+    },
+    hallmarkTitle: "日內瓦印記溯源認證",
+    hallmarkSubtitle: "日內瓦州 · 獨立高級製錶印記",
+    hallmarkBody:
+      "每一枚 Calibre 09 機芯均在裝殼前通過日內瓦印記委員會十二項嚴苛美學與走時審核，確保全夾板鏡面倒角與七日等時穩定性。",
+    hallmarkSerialLabel: "獨立編號發行",
+    hallmarkSerialValue: "N° 01/36 – 36/36",
+    hallmarkPositionsLabel: "校準方位",
+    hallmarkPositionsValue: "6 個天文台標準方位",
+    heritageEyebrow: "世家編年史",
+    heritageTitle: "日內瓦獨立製錶四重里程碑（1894 – 2026）。",
+    heritagePlaceLabel: "工坊所在地",
+    eras: {
+      "1894": {
+        year: "1894",
+        title: "擒縱調校工坊創立",
+        place: "汝山谷 勒桑捷",
+        summary: "Henri Vance 創立獨立擒縱工坊，為遠洋航海精密計時器提供天文台級擺輪機構。",
+        artifact: "04 號航海懷錶 · 烤藍鋼圓柱游絲",
+      },
+      "1958": {
+        year: "1958",
+        title: "天文台計時競賽奪魁",
+        place: "日內瓦天文台",
+        summary: "Calibre 44 機芯於極端溫差測試下創下日均誤差低於 0.35 秒的腕錶組紀錄。",
+        artifact: "44 號天文台機芯 · 雙金屬溫差補償擺輪",
+      },
+      "1999": {
+        year: "1999",
+        title: "鏤空錶耳聲學專利",
+        place: "日內瓦 羅納大街",
+        summary: "世家取得無膠圈鏤空錶耳傳聲橋專利，將 4 kHz 三問報時音色明亮度提升一倍。",
+        artifact: "瑞士專利 CH-69142 · 共鳴中殼",
+      },
+      "2026": {
+        year: "2026",
+        title: "Calibre 09 黑金專刊版",
+        place: "普朗萊烏特製錶工坊",
+        summary: "全球限量 36 枚編號機芯集燻黑銀盤、香檳金夾板與 5 Hz 飛行陀飛輪於一身。",
+        artifact: "Calibre 09 · 雙發條盒飛行陀飛輪",
+      },
+    },
     salonEyebrow: "僅限預約",
     salonTitle: "蒞臨私人沙龍，近距離鑑賞 09 號機芯。",
+    protocolLabel: "預約鑑賞主題",
+    protocols: ["09 號機芯深度賞析", "三問聲學實地聆聽", "私人訂製材質諮詢"],
     requestBtn: "預約私人鑑賞",
     confirmedBtn: "已登記私人鑑賞預約",
+    invitationRefLabel: "沙龍預約函編號",
     salons: {
       geneva: {
         city: "日內瓦",
@@ -286,20 +865,40 @@ export const OBSIDIAN_FLAGSHIP_COPY: LocalizedRecord<ObsidianFlagshipCopy> = {
         hours: "週二至週日 · 僅限預約",
       },
     },
+    footerCreed: "日內瓦獨立高級製錶世家，專注於建築感手動機芯與三問聲學共鳴技藝。",
+    footerColumns: [
+      {
+        heading: "時計作品",
+        links: ["Calibre 09 主錶盤", "四層立體拆解", "三問聲學展示", "十項技術參數"],
+      },
+      {
+        heading: "製錶世家",
+        links: ["300 小時手工技藝", "日內瓦印記", "百年歷程 1894–2026", "藏家養護"],
+      },
+      {
+        heading: "全球沙龍",
+        links: ["日內瓦 · 羅納大街", "東京 · 南青山", "上海 · 淮海中路", "預約禮賓服務"],
+      },
+    ],
     footer: "Design Codex 原創虛構黑金奢華品牌官網（obsidian-flagship 規範實作）。",
+    copyrightLine: "ATELIER VANCE · 日內瓦 · CALIBRE 09",
   },
   ja: {
     brandName: "ATELIER VANCE · ジュネーブ",
-    navLinks: ["キャリバー 09", "サヴォアフェール", "プライベートサロン"],
+    navAriaLabel: "メゾン・ナビゲーション",
+    navLinks: ["キャリバー 09", "立体構造", "音響機構", "プライベートサロン"],
     salonCta: "プライベートサロン",
     eyebrow: "CALIBRE 09 · 世界限定 36 本",
     headline: "1/5 秒単位で彫刻された機械建築。",
-    subtitle:
-      "漆黒のサファイア風防の下で、手彫りのシャンパンゴールド・ブリッジが静かに時を刻みます。",
+    subtitle: "漆黒のサファイア風防の下で、手彫りのシャンパンゴールド・ブリッジが静かに時を刻みます。",
+    lightingLabel: "照明モード",
+    daylightLabel: "デイライト・サロン",
+    nocturnalLabel: "夜光 Super-LumiNova",
     editionLabel: "エディション選択",
     refLabel: "リファレンス",
     reserveLabel: "パワーリザーブ",
     freqLabel: "振動数",
+    dialAriaSuffix: "機械式トゥールビヨン文字盤",
     editions: {
       "rose-gold": {
         name: "シャンパンゴールド＆オニキス",
@@ -326,29 +925,176 @@ export const OBSIDIAN_FLAGSHIP_COPY: LocalizedRecord<ObsidianFlagshipCopy> = {
         note: "高密度 950 プラチナに収められたツインバレル長時間駆動。",
       },
     },
+    explodedEyebrow: "4 層分解構造",
+    explodedTitle: "Calibre 09 の立体ムーブメント構成。",
+    explodedSubtitle: "スクロールまたは階層ボタンで、各層の軸方向公差と手仕上げを確認できます。",
+    axialLabel: "軸方向展開率",
+    scrollLinkedBadge: "スクロール連動",
+    resetScrollBtn: "スクロール連動へ戻る",
+    layerOrderLabel: "ムーブメント階層選択",
+    layers: {
+      sapphire: {
+        num: "01",
+        name: "ドーム型サファイア",
+        material: "2.4 mm ダブルドーム・コランダム",
+        spec: "9 層無反射コーティング",
+        desc: "単結晶サファイアから削り出し、9 層の内部蒸着コーティングによって照明の反射を抑えます。",
+      },
+      bridges: {
+        num: "02",
+        name: "手彫り面取りブリッジ",
+        material: "洋銀（ジャーマンシルバー）",
+        spec: "14 箇所の鋭角入り隅 · 42 時間",
+        desc: "スケルトンブリッジをワイヤーフロスト加工した後、リンドウ木とダイヤモンドペーストで 45° 面取り。",
+      },
+      barrels: {
+        num: "03",
+        name: "ツイン香箱バレル",
+        material: "直列連結ニヴァフレックス",
+        spec: "84–96 時間定トルク駆動",
+        desc: "2 基の同軸香箱が 3 日間以上にわたり平坦で安定したトルクを伝達します。",
+      },
+      tourbillon: {
+        num: "04",
+        name: "トゥールビヨン・ケージ",
+        material: "0.38 g グレード 5 チタン",
+        spec: "5 Hz フリースプラング・テンプ",
+        desc: "1 分 1 回転のフライングケージ内で、6 姿勢調整済みのゴールド製ウェイトテンプが振動します。",
+      },
+    },
     craftEyebrow: "サヴォアフェール",
     craftTitle: "300 時間に及ぶ静謐な手仕事。",
+    toleranceLabel: "加工公差",
+    benchHoursLabel: "作業時間",
     chapters: [
       {
         num: "01",
         title: "手作業の面取り加工",
         desc: "すべての入り隅をリンドウの木材で 42 時間かけて磨き上げます。",
+        hours: "42 H",
+        tolerance: "± 0.002 mm",
+        gauge: 94,
       },
       {
         num: "02",
         title: "フリースプラング・テンプ",
         desc: "可変慣性ウェイトを 6 姿勢で厳密に天文台規格調整。",
+        hours: "118 H",
+        tolerance: "± 0.4 s / 日",
+        gauge: 98,
       },
       {
         num: "03",
         title: "共鳴音響ケース",
         desc: "中空ラグ構造により、澄んだミニッツリピーターの響きを実現。",
+        hours: "140 H",
+        tolerance: "4.2 kHz ピーク",
+        gauge: 91,
       },
     ],
+    chimeEyebrow: "ミニッツリピーター音響",
+    chimeTitle: "中空ラグに響くカセドラル・ゴング。",
+    chimeSubtitle: "チャイムを作動させて、共鳴ミドルケースを伝わる倍音波形をご確認いただけます。",
+    soundChimeBtn: "ミニッツチャイムを鳴らす",
+    chimingBtn: "カセドラル・ゴング共鳴中...",
+    chimeSvgLabel: "中空ラグ共鳴室とミニッツリピーター音波断面図",
+    chimeModes: {
+      full: {
+        label: "10:49 フルチャイム",
+        sequence: "低音 10 回 · 複音 3 回 · 高音 4 回",
+        cadence: "2.2 Hz 打鐘リズム",
+      },
+      quarters: {
+        label: "クォーター打鐘",
+        sequence: "カセドラル複音 3 回",
+        cadence: "1.8 Hz 和音間隔",
+      },
+      minutes: {
+        label: "ミニッツ高音",
+        sequence: "C#5 高音 9 回",
+        cadence: "3.1 Hz 澄んだ減衰",
+      },
+    },
+    gongMetrics: {
+      lowGongLabel: "低音アワーゴング",
+      lowGongValue: "F#4 · 370 Hz",
+      highGongLabel: "高音ミニッツゴング",
+      highGongValue: "C#5 · 554 Hz",
+      sustainLabel: "残響時間",
+      sustainValue: "4.8 秒",
+      purityLabel: "倍音純度",
+      purityValue: "98.4 %",
+    },
+    ledgerEyebrow: "技術仕様台帳",
+    ledgerTitle: "Calibre 09 を規定する 10 の指標。",
+    ledgerRows: [
+      { label: "リファレンス", key: "ref" },
+      { label: "ケース素材", key: "case" },
+      { label: "ムーブメント", key: "calibre" },
+      { label: "ムーブメント径・厚", key: "diameter" },
+      { label: "総部品点数", key: "components" },
+      { label: "石数", key: "jewels" },
+      { label: "振動数", key: "freq" },
+      { label: "パワーリザーブ", key: "reserve" },
+      { label: "ヒゲゼンマイ", key: "spring" },
+      { label: "公的認証", key: "seal" },
+    ],
+    staticSpecs: {
+      calibre: "自社手巻き Calibre 09",
+      diameter: "33.4 mm × 5.8 mm",
+      components: "342 点（手仕上げ）",
+      jewels: "41 ルビー（ゴールドシャトン留め）",
+      spring: "ブレゲ巻き上げ · フリースプラング",
+      seal: "ジュネーブ・シール (Poinçon de Genève)",
+    },
+    hallmarkTitle: "ジュネーブ・シール証明",
+    hallmarkSubtitle: "ジュネーブ州 · 独立時計検査基準",
+    hallmarkBody:
+      "すべての Calibre 09 はケーシング前にジュネーブ検査局による 12 項目の審美・精度試験を通過し、7 日間の等時性と全ブリッジの手仕上げを証明します。",
+    hallmarkSerialLabel: "シリアル限定数",
+    hallmarkSerialValue: "N° 01/36 – 36/36",
+    hallmarkPositionsLabel: "検定姿勢",
+    hallmarkPositionsValue: "天文台 6 姿勢",
+    heritageEyebrow: "メゾンの歩み",
+    heritageTitle: "ジュネーブ時計製造の 4 つの節目（1894 – 2026）。",
+    heritagePlaceLabel: "工房",
+    eras: {
+      "1894": {
+        year: "1894",
+        title: "脱進機工房の創業",
+        place: "ジュウ渓谷 ル・サンティエ",
+        summary: "アンリ・ヴァンスが独立脱進機工房を設立し、航海用マリンクロノメーターの調速機構を供給。",
+        artifact: "懐中クロノメーター 04 号 · 青焼きヘリカルヒゲ",
+      },
+      "1958": {
+        year: "1958",
+        title: "天文台コンクール第一位",
+        place: "ジュネーブ天文台",
+        summary: "キャリバー 44 が過酷な温度変化試験で平均日差 0.35 秒未満を記録し腕時計部門首位を獲得。",
+        artifact: "天文台キャリバー 44 · バイメタル補正テンプ",
+      },
+      "1999": {
+        year: "1999",
+        title: "中空ラグ音響特許取得",
+        place: "ジュネーブ・ローヌ通り",
+        summary: "ガスケットレスの中空ラグ共鳴ブリッジで特許を取得し、4 kHz 帯域の明瞭度を倍増。",
+        artifact: "特許 CH-69142 · 共鳴ミドルケース",
+      },
+      "2026": {
+        year: "2026",
+        title: "Calibre 09 ノワール発表",
+        place: "プラン＝レ＝ズゥワット工房",
+        summary: "黒化シルバーダイヤル、シャンパンゴールドブリッジ、5 Hz フライングトゥールビヨンを 36 本限定で製作。",
+        artifact: "Calibre 09 · ツインバレルトゥールビヨン",
+      },
+    },
     salonEyebrow: "完全予約制",
     salonTitle: "プライベートサロンで Calibre 09 をご体感ください。",
+    protocolLabel: "鑑賞プログラム",
+    protocols: ["Calibre 09 機構解説", "リピーター音響試聴", "ビスポーク素材相談"],
     requestBtn: "プライベート鑑賞を予約",
     confirmedBtn: "ご予約リクエストを受付済み",
+    invitationRefLabel: "招待番号",
     salons: {
       geneva: {
         city: "ジュネーブ",
@@ -366,20 +1112,40 @@ export const OBSIDIAN_FLAGSHIP_COPY: LocalizedRecord<ObsidianFlagshipCopy> = {
         hours: "火曜–日曜 · 完全予約制",
       },
     },
+    footerCreed: "建築的手巻きキャリバーと音響共鳴技術に捧げるジュネーブの独立高級時計メゾン。",
+    footerColumns: [
+      {
+        heading: "タイムピース",
+        links: ["Calibre 09 ステージ", "4 層分解構造", "ミニッツリピーター", "技術仕様台帳"],
+      },
+      {
+        heading: "メゾン",
+        links: ["サヴォアフェール", "ジュネーブ・シール", "歴史 1894–2026", "アフターケア"],
+      },
+      {
+        heading: "サロン",
+        links: ["ジュネーブ・ローヌ通り", "東京・南青山", "上海・淮海中路", "来店予約"],
+      },
+    ],
     footer: "Design Codex 向け架空ラグジュアリー公式（obsidian-flagship）。",
+    copyrightLine: "ATELIER VANCE · GENÈVE · CALIBRE 09",
   },
   ko: {
     brandName: "ATELIER VANCE · 제네바",
-    navLinks: ["칼리버 09", "사부아 페르", "프라이빗 살롱"],
+    navAriaLabel: "메종 내비게이션",
+    navLinks: ["칼리버 09", "입체 구조", "어쿠스틱 차임", "프라이빗 살롱"],
     salonCta: "프라이빗 살롱",
     eyebrow: "CALIBRE 09 · 전 세계 36피스 한정",
     headline: "5분의 1초 단위로 조각된 기계식 건축.",
-    subtitle:
-      "돔형 사파이어 글라스 아래, 수작업 베벨링이 적용된 샴페인 골드 브리지가 정교하게 맞물립니다.",
+    subtitle: "돔형 사파이어 글라스 아래, 수작업 베벨링이 적용된 샴페인 골드 브리지가 정교하게 맞물립니다.",
+    lightingLabel: "조명 모드",
+    daylightLabel: "살롱 주간광",
+    nocturnalLabel: "야광 Super-LumiNova",
     editionLabel: "에디션 선택",
     refLabel: "레퍼런스",
     reserveLabel: "파워 리저브",
     freqLabel: "진동수",
+    dialAriaSuffix: "기계식 투르비용 다이얼",
     editions: {
       "rose-gold": {
         name: "샴페인 골드 & 오닉스",
@@ -406,29 +1172,176 @@ export const OBSIDIAN_FLAGSHIP_COPY: LocalizedRecord<ObsidianFlagshipCopy> = {
         note: "트윈 배럴 96시간 파워 리저브를 품은 고밀도 플래티넘 케이스.",
       },
     },
+    explodedEyebrow: "4단 분해 아키텍처",
+    explodedTitle: "Calibre 09 입체 무브먼트 레이어 탐색.",
+    explodedSubtitle: "스크롤하거나 각 레이어를 선택하여 축 방향 간격과 수작업 마감 공차를 확인하세요.",
+    axialLabel: "축 방향 분리율",
+    scrollLinkedBadge: "스크롤 연동",
+    resetScrollBtn: "스크롤 연동 복귀",
+    layerOrderLabel: "무브먼트 레이어 선택",
+    layers: {
+      sapphire: {
+        num: "01",
+        name: "돔형 사파이어 글라스",
+        material: "2.4 mm 더블 돔 커런덤",
+        spec: "9중 무반사 코팅",
+        desc: "단일 합성 사파이어 결정에서 절삭 가공하고 9중 내부 증착 코팅으로 살롱 조명 반사를 지웁니다.",
+      },
+      bridges: {
+        num: "02",
+        name: "수작업 베벨링 브리지",
+        material: "저먼 실버(양은)",
+        spec: "14개 내부 예각 · 42시간",
+        desc: "스켈레톤 브리지를 와이어 브러시로 프로스트 처리한 뒤 다이아몬드 페이스트와 용담나무로 45° 모서리를 연마합니다.",
+      },
+      barrels: {
+        num: "03",
+        name: "트윈 메인스프링 배럴",
+        material: "직렬 연결 니바플렉스",
+        spec: "84–96시간 정토크 구동",
+        desc: "이중 동축 배럴이 3일 내내 균일한 진폭 곡선을 유지하며 안정적으로 동력을 공급합니다.",
+      },
+      tourbillon: {
+        num: "04",
+        name: "투르비용 케이지",
+        material: "0.38 g 그레이드 5 티타늄",
+        spec: "5 Hz 프리스프렁 밸런스",
+        desc: "1분에 한 바퀴 회전하는 플라잉 케이지 안에서 6개 자세로 조율된 골드 웨이트 밸런스가 진동합니다.",
+      },
+    },
     craftEyebrow: "SAVOIR-FAIRE",
     craftTitle: "300시간의 고요한 장인정신.",
+    toleranceLabel: "정밀 공차",
+    benchHoursLabel: "작업 시간",
     chapters: [
       {
         num: "01",
         title: "수작업 베벨링 브리지",
         desc: "모든 내부 각도를 용담나무 스틱으로 42시간에 걸쳐 정성스레 연마합니다.",
+        hours: "42 H",
+        tolerance: "± 0.002 mm",
+        gauge: 94,
       },
       {
         num: "02",
         title: "프리스프렁 밸런스",
         desc: "가변 관성 골드 웨이트를 6개 천문대 자세에서 정밀 조율했습니다.",
+        hours: "118 H",
+        tolerance: "± 0.4 s / 일",
+        gauge: 98,
       },
       {
         num: "03",
         title: "어쿠스틱 공명 케이스",
         desc: "중공 러그 구조가 미닛 리피터의 맑은 타종 음향을 증폭합니다.",
+        hours: "140 H",
+        tolerance: "4.2 kHz 피크",
+        gauge: 91,
       },
     ],
+    chimeEyebrow: "미닛 리피터 음향 공학",
+    chimeTitle: "중공 러그 내부에 울리는 대성당 공(Gong).",
+    chimeSubtitle: "타종 시뮬레이션을 실행해 공명 미들 케이스를 타고 퍼지는 동심원 음파를 확인하세요.",
+    soundChimeBtn: "미닛 차임 타종",
+    chimingBtn: "대성당 공 공명 중...",
+    chimeSvgLabel: "중공 러그 공명실과 대성당 공 음파 단면도",
+    chimeModes: {
+      full: {
+        label: "10:49 전체 타종",
+        sequence: "저음 10회 · 복음 3회 · 고음 4회",
+        cadence: "2.2 Hz 해머 리듬",
+      },
+      quarters: {
+        label: "쿼터 복음",
+        sequence: "대성당 복음 3회 공명",
+        cadence: "1.8 Hz 화음 간격",
+      },
+      minutes: {
+        label: "분침 고음 공",
+        sequence: "C#5 맑은 고음 9회",
+        cadence: "3.1 Hz 청명한 감쇠",
+      },
+    },
+    gongMetrics: {
+      lowGongLabel: "저음 아워 공",
+      lowGongValue: "F#4 · 370 Hz",
+      highGongLabel: "고음 미닛 공",
+      highGongValue: "C#5 · 554 Hz",
+      sustainLabel: "잔향 지속",
+      sustainValue: "4.8 초",
+      purityLabel: "배음 순도",
+      purityValue: "98.4 %",
+    },
+    ledgerEyebrow: "기술 사양 원장",
+    ledgerTitle: "Calibre 09의 10가지 핵심 제원.",
+    ledgerRows: [
+      { label: "레퍼런스", key: "ref" },
+      { label: "케이스 소재", key: "case" },
+      { label: "칼리버 명칭", key: "calibre" },
+      { label: "무브먼트 규격", key: "diameter" },
+      { label: "부품 수", key: "components" },
+      { label: "주얼 베어링", key: "jewels" },
+      { label: "진동수", key: "freq" },
+      { label: "파워 리저브", key: "reserve" },
+      { label: "밸런스 스프링", key: "spring" },
+      { label: "공식 인증", key: "seal" },
+    ],
+    staticSpecs: {
+      calibre: "인하우스 수동 Calibre 09",
+      diameter: "33.4 mm × 5.8 mm",
+      components: "342개 수작업 마감 부품",
+      jewels: "41 루비 (골드 샤통 세팅)",
+      spring: "브레게 오버코일 · 프리스프렁",
+      seal: "제네바 실 (Poinçon de Genève)",
+    },
+    hallmarkTitle: "제네바 실 품질 보증",
+    hallmarkSubtitle: "제네바 주 · 독립 오뜨 오롤로지 인증",
+    hallmarkBody:
+      "모든 Calibre 09 무브먼트는 케이싱 전 제네바 인증국의 12단계 심미·등시성 심사를 거쳐 7일간 오차 안정성과 브리지 수공 마감을 보증합니다.",
+    hallmarkSerialLabel: "한정 시리얼",
+    hallmarkSerialValue: "N° 01/36 – 36/36",
+    hallmarkPositionsLabel: "검증 자세",
+    hallmarkPositionsValue: "천문대 6자세",
+    heritageEyebrow: "메종 연대기",
+    heritageTitle: "제네바 시계 공학의 네 장면 (1894 – 2026).",
+    heritagePlaceLabel: "공방 위치",
+    eras: {
+      "1894": {
+        year: "1894",
+        title: "이스케이프먼트 공방 설립",
+        place: "발레 드 주 르 상티에",
+        summary: "앙리 반스가 독립 이스케이프먼트 공방을 열어 항해용 마린 크로노미터 밸런스를 제작했습니다.",
+        artifact: "포켓 크로노미터 04호 · 블루 스틸 헬리컬 스프링",
+      },
+      "1958": {
+        year: "1958",
+        title: "천문대 정밀도 콩쿠르 1위",
+        place: "제네바 천문대",
+        summary: "Calibre 44가 극한 온도 시험에서 일오차 0.35초 미만의 손목시계 부문 신기록을 세웠습니다.",
+        artifact: "천문대 칼리버 44 · 바이메탈 보상 밸런스",
+      },
+      "1999": {
+        year: "1999",
+        title: "중공 러그 음향 특허",
+        place: "제네바 뤼 뒤 론",
+        summary: "개스킷 없는 중공 러그 공명 브리지 특허를 획득해 4 kHz 리피터 음향 명료도를 두 배로 높였습니다.",
+        artifact: "스위스 특허 CH-69142 · 공명 미들 케이스",
+      },
+      "2026": {
+        year: "2026",
+        title: "Calibre 09 누아르 모노그래프",
+        place: "플랑레우아트 매뉴팩처",
+        summary: "블랙 실버 다이얼, 샴페인 골드 브리지, 5 Hz 플라잉 투르비용을 결합한 36점 한정작을 발표했습니다.",
+        artifact: "Calibre 09 · 트윈 배럴 플라잉 투르비용",
+      },
+    },
     salonEyebrow: "사전 예약제",
     salonTitle: "프라이빗 살롱에서 Calibre 09를 직접 경험하세요.",
+    protocolLabel: "상담 세션 선택",
+    protocols: ["Calibre 09 구조 감상", "리피터 음향 시연", "맞춤형 소재 상담"],
     requestBtn: "프라이빗 뷰잉 신청",
     confirmedBtn: "예약 요청이 완료되었습니다",
+    invitationRefLabel: "초대 접수 번호",
     salons: {
       geneva: {
         city: "제네바",
@@ -446,20 +1359,40 @@ export const OBSIDIAN_FLAGSHIP_COPY: LocalizedRecord<ObsidianFlagshipCopy> = {
         hours: "화 – 일 · 예약제 운영",
       },
     },
+    footerCreed: "건축적인 수동 칼리버와 어쿠스틱 공명 기술에 헌정하는 제네바 독립 오뜨 오롤로지 메종.",
+    footerColumns: [
+      {
+        heading: "타임피스",
+        links: ["Calibre 09 스테이지", "4단 분해 구조", "미닛 리피터", "10대 제원 원장"],
+      },
+      {
+        heading: "메종",
+        links: ["사부아 페르", "제네바 실 인증", "헤리티지 1894–2026", "컬렉터 케어"],
+      },
+      {
+        heading: "프라이빗 살롱",
+        links: ["제네바 · 뤼 뒤 론", "도쿄 · 미나미아오야마", "상하이 · 화이하이루", "살롱 예약"],
+      },
+    ],
     footer: "Design Codex용 가상 럭셔리 플래그십 공식 사이트 (obsidian-flagship).",
+    copyrightLine: "ATELIER VANCE · GENÈVE · CALIBRE 09",
   },
   es: {
     brandName: "ATELIER VANCE · GINEBRA",
-    navLinks: ["Calibre 09", "Savoir-Faire", "Salón Privado"],
+    navAriaLabel: "Navegación de la Maison",
+    navLinks: ["Calibre 09", "Arquitectura", "Acústica", "Salón Privado"],
     salonCta: "Salón Privado",
     eyebrow: "CALIBRE 09 · EDICIÓN DE 36 PIEZAS",
     headline: "Arquitectura medida en quintos de segundo.",
-    subtitle:
-      "Puentes biselados a mano en oro champán cepillado suspendidos bajo cristal de zafiro negro.",
+    subtitle: "Puentes biselados a mano en oro champán cepillado suspendidos bajo cristal de zafiro negro.",
+    lightingLabel: "ILUMINACIÓN",
+    daylightLabel: "Salón Diurno",
+    nocturnalLabel: "Super-LumiNova Nocturna",
     editionLabel: "SELECCIONAR EDICIÓN",
     refLabel: "REFERENCIA",
     reserveLabel: "RESERVA DE MARCHA",
     freqLabel: "OSCILACIÓN",
+    dialAriaSuffix: "Esfera mecánica tourbillon",
     editions: {
       "rose-gold": {
         name: "Oro Champán y Ónice",
@@ -486,29 +1419,176 @@ export const OBSIDIAN_FLAGSHIP_COPY: LocalizedRecord<ObsidianFlagshipCopy> = {
         note: "Doble barrilete de autonomía extendida en platino macizo 950.",
       },
     },
+    explodedEyebrow: "ARQUITECTURA EN CUATRO NIVELES",
+    explodedTitle: "Inspecciona la estructura explosionada del Calibre 09.",
+    explodedSubtitle: "Desplázate o elige un nivel para observar tolerancias axiales y acabados artesanales.",
+    axialLabel: "SEPARACIÓN AXIAL",
+    scrollLinkedBadge: "VINCULADO AL SCROLL",
+    resetScrollBtn: "Volver a sincronizar scroll",
+    layerOrderLabel: "Selector de capa mecánica",
+    layers: {
+      sapphire: {
+        num: "01",
+        name: "Zafiro Abombado",
+        material: "Corindón doble cúpula 2,4 mm",
+        spec: "9 Capas antirreflejos",
+        desc: "Tallado CNC a partir de corindón sintético puro con tratamiento antirreflejo multicapa invisible.",
+      },
+      bridges: {
+        num: "02",
+        name: "Puentes Biselados a Mano",
+        material: "Maillechort (Plata alemana)",
+        spec: "14 Ángulos entrantes · 42 Horas",
+        desc: "Puentes calados y biselados a 45° con madera de genciana y pasta de diamante.",
+      },
+      barrels: {
+        num: "03",
+        name: "Doble Barrilete en Serie",
+        material: "Aleación Nivaflex acoplada",
+        spec: "84–96 Horas par constante",
+        desc: "Dos tambores coaxiales estabilizan la amplitud durante más de tres días completos.",
+      },
+      tourbillon: {
+        num: "04",
+        name: "Jaula Tourbillon",
+        material: "Titanio Grado 5 de 0,38 g",
+        spec: "Volante libre a 5 Hz",
+        desc: "Jaula volante de un minuto calibrada en seis posiciones astronómicas.",
+      },
+    },
     craftEyebrow: "SAVOIR-FAIRE",
     craftTitle: "Trescientas horas de maestría silenciosa.",
+    toleranceLabel: "TOLERANCIA",
+    benchHoursLabel: "HORAS EN BANCO",
     chapters: [
       {
         num: "01",
         title: "Puentes biselados a mano",
         desc: "Cada ángulo interior se pule manualmente con madera de genciana durante 42 horas.",
+        hours: "42 H",
+        tolerance: "± 0,002 mm",
+        gauge: 94,
       },
       {
         num: "02",
         title: "Volante de inercia libre",
         desc: "Masas de ajuste en oro calibradas en seis posiciones astronómicas.",
+        hours: "118 H",
+        tolerance: "± 0,4 s / día",
+        gauge: 98,
       },
       {
         num: "03",
         title: "Caja acústica resonante",
         desc: "Asas huecas que amplifican la sonería sin juntas sintéticas.",
+        hours: "140 H",
+        tolerance: "4,2 kHz Pico",
+        gauge: 91,
       },
     ],
+    chimeEyebrow: "ACÚSTICA DE SONERÍA",
+    chimeTitle: "Timbres catedral forjados dentro de asas huecas.",
+    chimeSubtitle: "Activa el martillo acústico para visualizar las ondas armónicas en la caja intermedia.",
+    soundChimeBtn: "Activar Sonería",
+    chimingBtn: "Timbres catedral resonando...",
+    chimeSvgLabel: "Sección acústica de asas huecas y ondas del repetidor de minutos",
+    chimeModes: {
+      full: {
+        label: "Sonería 10:49",
+        sequence: "10 Graves · 3 Dobles · 4 Agudos",
+        cadence: "Cadencia 2,2 Hz",
+      },
+      quarters: {
+        label: "Cuartos Dobles",
+        sequence: "3 Golpes Catedral Dobles",
+        cadence: "Intervalo 1,8 Hz",
+      },
+      minutes: {
+        label: "Minutos Agudos",
+        sequence: "9 Golpes C#5 Cristalinos",
+        cadence: "Decaimiento 3,1 Hz",
+      },
+    },
+    gongMetrics: {
+      lowGongLabel: "TIMBRE GRAVE HORAS",
+      lowGongValue: "F#4 · 370 Hz",
+      highGongLabel: "TIMBRE AGUDO MINUTOS",
+      highGongValue: "C#5 · 554 Hz",
+      sustainLabel: "SUSTAIN ACÚSTICO",
+      sustainValue: "4,8 Segundos",
+      purityLabel: "PUREZA ARMÓNICA",
+      purityValue: "98,4 %",
+    },
+    ledgerEyebrow: "REGISTRO TÉCNICO HOROLÓGICO",
+    ledgerTitle: "Diez parámetros certificados del Calibre 09.",
+    ledgerRows: [
+      { label: "REFERENCIA", key: "ref" },
+      { label: "CAJA", key: "case" },
+      { label: "CALIBRE", key: "calibre" },
+      { label: "DIMENSIONES", key: "diameter" },
+      { label: "COMPONENTES", key: "components" },
+      { label: "RUBÍES", key: "jewels" },
+      { label: "OSCILACIÓN", key: "freq" },
+      { label: "RESERVA DE MARCHA", key: "reserve" },
+      { label: "ESPIRAL", key: "spring" },
+      { label: "CERTIFICACIÓN", key: "seal" },
+    ],
+    staticSpecs: {
+      calibre: "Manufactura Manual Calibre 09",
+      diameter: "33,4 mm × 5,8 mm",
+      components: "342 Piezas acabadas a mano",
+      jewels: "41 Rubíes en chatones de oro",
+      spring: "Curva Breguet · Inercia libre",
+      seal: "Poinçon de Genève (Sello de Ginebra)",
+    },
+    hallmarkTitle: "Procedencia Poinçon de Genève",
+    hallmarkSubtitle: "CANTÓN DE GINEBRA · SELLO HOROLÓGICO INDEPENDIENTE",
+    hallmarkBody:
+      "Cada Calibre 09 supera doce inspecciones estéticas y cronométricas ante la oficina de Ginebra antes del encajado.",
+    hallmarkSerialLabel: "SERIE NUMERADA",
+    hallmarkSerialValue: "N° 01/36 – 36/36",
+    hallmarkPositionsLabel: "POSICIONES",
+    hallmarkPositionsValue: "6 Orientaciones astronómicas",
+    heritageEyebrow: "CRÓNICA DE LA MAISON",
+    heritageTitle: "Cuatro hitos de relojería ginebrina (1894 – 2026).",
+    heritagePlaceLabel: "TALLER",
+    eras: {
+      "1894": {
+        year: "1894",
+        title: "Fundación del taller de escape",
+        place: "Le Sentier, Vallée de Joux",
+        summary: "Henri Vance inaugura un taller independiente suministrando volantes para cronómetros marinos.",
+        artifact: "Cronómetro de bolsillo N° 04 · Espiral helicoidal azul",
+      },
+      "1958": {
+        year: "1958",
+        title: "Récord en el Observatorio",
+        place: "Observatorio de Ginebra",
+        summary: "El Calibre 44 logra una desviación media inferior a 0,35 segundos diarios bajo cambios térmicos.",
+        artifact: "Calibre 44 · Volante bimetálico compensado",
+      },
+      "1999": {
+        year: "1999",
+        title: "Patente de asas huecas acústicas",
+        place: "Rue du Rhône, Ginebra",
+        summary: "Patente sin juntas sintéticas que duplica la claridad de sonería en la banda de 4 kHz.",
+        artifact: "Patente CH-69142 · Carrura resonante",
+      },
+      "2026": {
+        year: "2026",
+        title: "Monografía Calibre 09 Noir",
+        place: "Manufactura Plan-les-Ouates",
+        summary: "Treinta y seis calibres numerados con tourbillon volante a 5 Hz y puentes en oro champán.",
+        artifact: "Calibre 09 · Doble barrilete y tourbillon",
+      },
+    },
     salonEyebrow: "CON CITA PREVIA",
     salonTitle: "Descubre el Calibre 09 en un salón privado.",
+    protocolLabel: "PROTOCOLO DE VISITA",
+    protocols: ["Inspección Calibre 09", "Audición de Sonería", "Encargo a medida"],
     requestBtn: "Solicitar cita privada",
     confirmedBtn: "Solicitud de invitación enviada",
+    invitationRefLabel: "EXPEDIENTE",
     salons: {
       geneva: {
         city: "Ginebra",
@@ -526,20 +1606,40 @@ export const OBSIDIAN_FLAGSHIP_COPY: LocalizedRecord<ObsidianFlagshipCopy> = {
         hours: "Mar – Dom · Cita previa",
       },
     },
+    footerCreed: "Alta relojería ginebrina independiente dedicada a calibres arquitectónicos y resonancia acústica.",
+    footerColumns: [
+      {
+        heading: "Guardatiempos",
+        links: ["Escenario Calibre 09", "Arquitectura 4 capas", "Repetidor de minutos", "Ficha técnica"],
+      },
+      {
+        heading: "Maison",
+        links: ["Savoir-Faire", "Sello de Ginebra", "Historia 1894–2026", "Mantenimiento"],
+      },
+      {
+        heading: "Salones",
+        links: ["Ginebra · Rue du Rhône", "Tokio · Minami-Aoyama", "Shanghái · Huaihai Rd", "Cita privada"],
+      },
+    ],
     footer: "Sitio oficial de lujo noir ficticio para Design Codex (obsidian-flagship).",
+    copyrightLine: "ATELIER VANCE · GINEBRA · CALIBRE 09",
   },
   fr: {
     brandName: "ATELIER VANCE · GENÈVE",
-    navLinks: ["Calibre 09", "Savoir-Faire", "Salon Privé"],
+    navAriaLabel: "Navigation de la Maison",
+    navLinks: ["Calibre 09", "Architecture", "Acoustique", "Salon Privé"],
     salonCta: "Salon Privé",
     eyebrow: "CALIBRE 09 · ÉDITION LIMITÉE À 36 PIÈCES",
     headline: "L'architecture mesurée au cinquième de seconde.",
-    subtitle:
-      "Ponts anglés à la main en or champagne brossé suspendus sous un verre saphir fumé noir.",
+    subtitle: "Ponts anglés à la main en or champagne brossé suspendus sous un verre saphir fumé noir.",
+    lightingLabel: "ÉCLAIRAGE",
+    daylightLabel: "Salon Diurne",
+    nocturnalLabel: "Super-LumiNova Nocturne",
     editionLabel: "CHOISIR L'ÉDITION",
     refLabel: "RÉFÉRENCE",
     reserveLabel: "RÉSERVE DE MARCHE",
     freqLabel: "FRÉQUENCE",
+    dialAriaSuffix: "Cadran mécanique tourbillon",
     editions: {
       "rose-gold": {
         name: "Or Champagne & Onyx",
@@ -566,29 +1666,176 @@ export const OBSIDIAN_FLAGSHIP_COPY: LocalizedRecord<ObsidianFlagshipCopy> = {
         note: "Double barillet longue durée abrité dans un boîtier en platine 950.",
       },
     },
+    explodedEyebrow: "ARCHITECTURE À QUATRE NIVEAUX",
+    explodedTitle: "Explorez la vue éclatée du Calibre 09.",
+    explodedSubtitle: "Faites défiler ou sélectionnez un étage pour examiner tolérances axiales et anglage.",
+    axialLabel: "SÉPARATION AXIALE",
+    scrollLinkedBadge: "LIÉ AU DÉFILEMENT",
+    resetScrollBtn: "Revenir au défilement",
+    layerOrderLabel: "Sélecteur d'étage mécanique",
+    layers: {
+      sapphire: {
+        num: "01",
+        name: "Saphir Bombé",
+        material: "Corindon double dôme 2,4 mm",
+        spec: "Traitement antireflet 9 couches",
+        desc: "Usiné dans un bloc de saphir pur puis traité sur neuf couches internes contre les reflets.",
+      },
+      bridges: {
+        num: "02",
+        name: "Ponts Anglés à la Main",
+        material: "Maillechort brut",
+        spec: "14 Angles rentrants · 42 Heures",
+        desc: "Ponts ajourés grenés à la brosse puis anglés à 45° au bois de gentiane et pâte diamantée.",
+      },
+      barrels: {
+        num: "03",
+        name: "Double Barillet en Série",
+        material: "Ressorts Nivaflex couplés",
+        spec: "84–96 Heures couple constant",
+        desc: "Deux barillets coaxiaux maintiennent une amplitude régulière durant plus de trois jours.",
+      },
+      tourbillon: {
+        num: "04",
+        name: "Cage de Tourbillon",
+        material: "Titane Grade 5 de 0,38 g",
+        spec: "Balancier libre 5 Hz",
+        desc: "Une cage volante une minute réglée sur six positions astronomiques.",
+      },
+    },
     craftEyebrow: "SAVOIR-FAIRE",
     craftTitle: "Trois cents heures d'horlogerie silencieuse.",
+    toleranceLabel: "TOLÉRANCE",
+    benchHoursLabel: "TEMPS D'ÉTABLI",
     chapters: [
       {
         num: "01",
         title: "Ponts anglés à la main",
         desc: "Chaque angle rentrant est poli au bois de gentiane durant 42 heures d'établi.",
+        hours: "42 H",
+        tolerance: "± 0,002 mm",
+        gauge: 94,
       },
       {
         num: "02",
         title: "Balancier à inertie variable",
         desc: "Masselottes en or réglées avec précision sur six positions.",
+        hours: "118 H",
+        tolerance: "± 0,4 s / jour",
+        gauge: 98,
       },
       {
         num: "03",
         title: "Boîtier acoustique",
         desc: "Cornes évidées amplifiant naturellement la répétition minutes.",
+        hours: "140 H",
+        tolerance: "4,2 kHz Pic",
+        gauge: 91,
       },
     ],
+    chimeEyebrow: "ACOUSTIQUE DE RÉPÉTITION",
+    chimeTitle: "Timbres cathédrale forgés dans les cornes évidées.",
+    chimeSubtitle: "Déclenchez la sonnerie pour observer la propagation des ondes harmoniques dans la carrure.",
+    soundChimeBtn: "Sonner la Répétition",
+    chimingBtn: "Résonance des timbres cathédrale...",
+    chimeSvgLabel: "Coupe acoustique des cornes évidées et ondes de sonnerie",
+    chimeModes: {
+      full: {
+        label: "Sonnerie 10h49",
+        sequence: "10 Graves · 3 Doubles · 4 Aigus",
+        cadence: "Cadence 2,2 Hz",
+      },
+      quarters: {
+        label: "Quarts Doubles",
+        sequence: "3 Coups Cathédrale Doubles",
+        cadence: "Intervalle 1,8 Hz",
+      },
+      minutes: {
+        label: "Timbre Aigu Minutes",
+        sequence: "9 Coups Do#5 Cristallins",
+        cadence: "Décroissance 3,1 Hz",
+      },
+    },
+    gongMetrics: {
+      lowGongLabel: "TIMBRE GRAVE HEURES",
+      lowGongValue: "Fa#4 · 370 Hz",
+      highGongLabel: "TIMBRE AIGU MINUTES",
+      highGongValue: "Do#5 · 554 Hz",
+      sustainLabel: "EXTINCTION",
+      sustainValue: "4,8 Secondes",
+      purityLabel: "PURETÉ TONALE",
+      purityValue: "98,4 %",
+    },
+    ledgerEyebrow: "REGISTRE TECHNIQUE",
+    ledgerTitle: "Dix paramètres mesurés du Calibre 09.",
+    ledgerRows: [
+      { label: "RÉFÉRENCE", key: "ref" },
+      { label: "BOÎTIER", key: "case" },
+      { label: "CALIBRE", key: "calibre" },
+      { label: "DIMENSIONS", key: "diameter" },
+      { label: "COMPOSANTS", key: "components" },
+      { label: "RUBIS", key: "jewels" },
+      { label: "FRÉQUENCE", key: "freq" },
+      { label: "RÉSERVE DE MARCHE", key: "reserve" },
+      { label: "SPIRAL", key: "spring" },
+      { label: "CERTIFICATION", key: "seal" },
+    ],
+    staticSpecs: {
+      calibre: "Manufacture Manuel Calibre 09",
+      diameter: "33,4 mm × 5,8 mm",
+      components: "342 Pièces terminées main",
+      jewels: "41 Rubis en chatons d'or",
+      spring: "Courbe Breguet · Balancier libre",
+      seal: "Poinçon de Genève",
+    },
+    hallmarkTitle: "Provenance Poinçon de Genève",
+    hallmarkSubtitle: "CANTON DE GENÈVE · CERTIFICATION INDÉPENDANTE",
+    hallmarkBody:
+      "Chaque mouvement Calibre 09 franchit douze contrôles esthétiques et chronométriques auprès du Bureau de Genève avant emboîtage.",
+    hallmarkSerialLabel: "SÉRIE NUMÉROTÉE",
+    hallmarkSerialValue: "N° 01/36 – 36/36",
+    hallmarkPositionsLabel: "POSITIONS TESTÉES",
+    hallmarkPositionsValue: "6 Positions astronomiques",
+    heritageEyebrow: "CHRONIQUE DE LA MAISON",
+    heritageTitle: "Quatre chapitres d'horlogerie genevoise (1894 – 2026).",
+    heritagePlaceLabel: "ATELIER",
+    eras: {
+      "1894": {
+        year: "1894",
+        title: "Fondation de l'établi d'échappement",
+        place: "Le Sentier, Vallée de Joux",
+        summary: "Henri Vance fonde un atelier indépendant dédié aux balanciers de chronomètres marins.",
+        artifact: "Chronomètre de poche N° 04 · Spiral cylindrique bleui",
+      },
+      "1958": {
+        year: "1958",
+        title: "Record à l'Observatoire",
+        place: "Observatoire de Genève",
+        summary: "Le Calibre 44 obtient un écart journalier inférieur à 0,35 seconde sous contraintes thermiques.",
+        artifact: "Calibre 44 · Balancier bimétallique compensé",
+      },
+      "1999": {
+        year: "1999",
+        title: "Brevet des cornes acoustiques",
+        place: "Rue du Rhône, Genève",
+        summary: "Brevet d'un pont acoustique sans joint doublant la clarté de sonnerie à 4 kHz.",
+        artifact: "Brevet CH-69142 · Carrure résonante",
+      },
+      "2026": {
+        year: "2026",
+        title: "Monographie Calibre 09 Noir",
+        place: "Manufacture Plan-les-Ouates",
+        summary: "Trente-six calibres numérotés alliant tourbillon volant 5 Hz et ponts or champagne.",
+        artifact: "Calibre 09 · Double barillet et tourbillon",
+      },
+    },
     salonEyebrow: "SUR RENDEZ-VOUS",
     salonTitle: "Découvrez le Calibre 09 en salon privé.",
+    protocolLabel: "PROTOCOLE D'ACCUEIL",
+    protocols: ["Présentation Calibre 09", "Écoute Répétition", "Commande sur mesure"],
     requestBtn: "Demander une présentation",
     confirmedBtn: "Demande d'invitation enregistrée",
+    invitationRefLabel: "DOSSIER INVITATION",
     salons: {
       geneva: {
         city: "Genève",
@@ -606,20 +1853,40 @@ export const OBSIDIAN_FLAGSHIP_COPY: LocalizedRecord<ObsidianFlagshipCopy> = {
         hours: "Mar – Dim · Sur rendez-vous",
       },
     },
+    footerCreed: "Haute horlogerie genevoise indépendante consacrée aux calibres architecturaux et acoustiques.",
+    footerColumns: [
+      {
+        heading: "Garde-temps",
+        links: ["Scène Calibre 09", "Vue éclatée", "Répétition minutes", "Fiche technique"],
+      },
+      {
+        heading: "Maison",
+        links: ["Savoir-Faire", "Poinçon de Genève", "Histoire 1894–2026", "Entretien"],
+      },
+      {
+        heading: "Salons Privés",
+        links: ["Genève · Rue du Rhône", "Tokyo · Minami-Aoyama", "Shanghai · Huaihai Rd", "Rendez-vous"],
+      },
+    ],
     footer: "Site officiel de haute horlogerie fictif pour Design Codex (obsidian-flagship).",
+    copyrightLine: "ATELIER VANCE · GENÈVE · CALIBRE 09",
   },
   de: {
     brandName: "ATELIER VANCE · GENF",
-    navLinks: ["Kaliber 09", "Savoir-Faire", "Privatsalon"],
+    navAriaLabel: "Maison-Navigation",
+    navLinks: ["Kaliber 09", "Architektur", "Akustik", "Privatsalon"],
     salonCta: "Privatsalon",
     eyebrow: "KALIBER 09 · LIMITIERT AUF 36 EXEMPLARE",
     headline: "Architektur gemessen in Fünftelsekunden.",
-    subtitle:
-      "Handanglierte Brücken aus gebürstetem Champagnergold unter gewölbtem schwarzem Saphirglas.",
+    subtitle: "Handanglierte Brücken aus gebürstetem Champagnergold unter gewölbtem schwarzem Saphirglas.",
+    lightingLabel: "BELEUCHTUNG",
+    daylightLabel: "Tageslicht-Salon",
+    nocturnalLabel: "Nacht-Super-LumiNova",
     editionLabel: "EDITION WÄHLEN",
     refLabel: "REFERENZ",
     reserveLabel: "GANGRESERVE",
     freqLabel: "FREQUENZ",
+    dialAriaSuffix: "Mechanisches Tourbillon-Zifferblatt",
     editions: {
       "rose-gold": {
         name: "Champagnergold & Onyx",
@@ -646,29 +1913,176 @@ export const OBSIDIAN_FLAGSHIP_COPY: LocalizedRecord<ObsidianFlagshipCopy> = {
         note: "Zwillingsfederhaus mit 96 Stunden Gangautonomie in massivem Platin.",
       },
     },
+    explodedEyebrow: "VIER-EBENEN-ARCHITEKTUR",
+    explodedTitle: "Explosionsansicht des Kalibers 09.",
+    explodedSubtitle: "Scrollen Sie oder wählen Sie eine Ebene, um axiale Toleranzen und Anglierung zu prüfen.",
+    axialLabel: "AXIALE TRENNUNG",
+    scrollLinkedBadge: "SCROLL-SYNCHRON",
+    resetScrollBtn: "Zur Scroll-Steuerung",
+    layerOrderLabel: "Werkebenen-Auswahl",
+    layers: {
+      sapphire: {
+        num: "01",
+        name: "Gewölbtes Saphirglas",
+        material: "2,4 mm Doppelkuppel-Korund",
+        spec: "9-fach entspiegelt",
+        desc: "Aus einem reinen Saphir-Boule gefräst und neunfach innen entspiegelt.",
+      },
+      bridges: {
+        num: "02",
+        name: "Handanglierte Brücken",
+        material: "Neusilber (Maillechort)",
+        spec: "14 Innenwinkel · 42 Stunden",
+        desc: "Drahtgebürstete Brücken, mit Enzianholz und Diamantpaste auf 45° von Hand poliert.",
+      },
+      barrels: {
+        num: "03",
+        name: "Zwillingsfederhaus",
+        material: "Nivaflex-Serienkopplung",
+        spec: "84–96 Stunden konstantes Moment",
+        desc: "Zwei koaxiale Federhäuser liefern über drei Tage eine stabile Amplitude.",
+      },
+      tourbillon: {
+        num: "04",
+        name: "Tourbillon-Käfig",
+        material: "0,38 g Titan Grade 5",
+        spec: "5-Hz Freischwingende Unruh",
+        desc: "Ein einminütiger fliegender Käfig, reguliert in sechs astronomischen Lagen.",
+      },
+    },
     craftEyebrow: "SAVOIR-FAIRE",
     craftTitle: "Dreihundert Stunden stille Uhrmacherkunst.",
+    toleranceLabel: "TOLERANZ",
+    benchHoursLabel: "WERKBANKZEIT",
     chapters: [
       {
         num: "01",
         title: "Handanglierte Brücken",
         desc: "Jede Innenkante wird 42 Stunden lang mit Enzianholz poliert.",
+        hours: "42 H",
+        tolerance: "± 0,002 mm",
+        gauge: 94,
       },
       {
         num: "02",
         title: "Freischwingende Unruh",
         desc: "Reguliert über goldene Trägheitsschrauben in sechs Lagen.",
+        hours: "118 H",
+        tolerance: "± 0,4 s / Tag",
+        gauge: 98,
       },
       {
         num: "03",
         title: "Akustisches Klanggehäuse",
         desc: "Ausgehöhlte Bandanstöße verstärken den Minutenrepetitions-Klang.",
+        hours: "140 H",
+        tolerance: "4,2 kHz Spitze",
+        gauge: 91,
       },
     ],
+    chimeEyebrow: "REPETITIONS-AKUSTIK",
+    chimeTitle: "Kathedraltonfedern in hohlen Bandanstößen.",
+    chimeSubtitle: "Lösen Sie den Schlagwerk-Impuls aus, um die Resonanzwellen im Mittelteil zu beobachten.",
+    soundChimeBtn: "Minutenschlag Auslösen",
+    chimingBtn: "Kathedraltonfedern schwingen...",
+    chimeSvgLabel: "Akustikschnitt der hohlen Bandanstöße und Klangwellen",
+    chimeModes: {
+      full: {
+        label: "10:49 Vollschlag",
+        sequence: "10 Tief · 3 Doppelschläge · 4 Hoch",
+        cadence: "2,2 Hz Schlagfolge",
+      },
+      quarters: {
+        label: "Viertelschläge",
+        sequence: "3 Kathedral-Doppelschläge",
+        cadence: "1,8 Hz Intervall",
+      },
+      minutes: {
+        label: "Minutenschlag",
+        sequence: "9 Cis5-Kristallschläge",
+        cadence: "3,1 Hz Ausklang",
+      },
+    },
+    gongMetrics: {
+      lowGongLabel: "TIEFE STUNDENFEDER",
+      lowGongValue: "Fis4 · 370 Hz",
+      highGongLabel: "HOHE MINUTENFEDER",
+      highGongValue: "Cis5 · 554 Hz",
+      sustainLabel: "NACHKLANG",
+      sustainValue: "4,8 Sekunden",
+      purityLabel: "OBERWELLENREINHEIT",
+      purityValue: "98,4 %",
+    },
+    ledgerEyebrow: "TECHNISCHES DATENREGISTER",
+    ledgerTitle: "Zehn zertifizierte Kennwerte des Kalibers 09.",
+    ledgerRows: [
+      { label: "REFERENZ", key: "ref" },
+      { label: "GEHÄUSE", key: "case" },
+      { label: "KALIBER", key: "calibre" },
+      { label: "WERKMASSE", key: "diameter" },
+      { label: "EINZELTEILE", key: "components" },
+      { label: "LAGERSTEINE", key: "jewels" },
+      { label: "FREQUENZ", key: "freq" },
+      { label: "GANGRESERVE", key: "reserve" },
+      { label: "SPIRALFEDER", key: "spring" },
+      { label: "ZERTIFIZIERUNG", key: "seal" },
+    ],
+    staticSpecs: {
+      calibre: "Manufaktur-Handaufzug Kaliber 09",
+      diameter: "33,4 mm × 5,8 mm",
+      components: "342 Handfinissierte Teile",
+      jewels: "41 Rubine in Goldchatons",
+      spring: "Breguet-Endkurve · Freischwingend",
+      seal: "Poinçon de Genève (Genfer Siegel)",
+    },
+    hallmarkTitle: "Genfer Siegel Provenienz",
+    hallmarkSubtitle: "KANTON GENF · UNABHÄNGIGES GÜTESIEGEL",
+    hallmarkBody:
+      "Jedes Werk Kaliber 09 durchläuft zwölf ästhetische und chronometrische Prüfungen beim Genfer Kontrollamt vor dem Einschalen.",
+    hallmarkSerialLabel: "LIMITIERTE SERIE",
+    hallmarkSerialValue: "N° 01/36 – 36/36",
+    hallmarkPositionsLabel: "GEPRÜFTE LAGEN",
+    hallmarkPositionsValue: "6 Astronomische Lagen",
+    heritageEyebrow: "MAISON-CHRONIK",
+    heritageTitle: "Vier Meilensteine Genfer Uhrmacherkunst (1894 – 2026).",
+    heritagePlaceLabel: "ATELIER",
+    eras: {
+      "1894": {
+        year: "1894",
+        title: "Gründung der Hemmungswerkstatt",
+        place: "Le Sentier, Vallée de Joux",
+        summary: "Henri Vance gründet eine unabhängige Werkstatt für Seechronometer-Unruhen.",
+        artifact: "Taschenchronometer Nr. 04 · Gebläute Zylinderspirale",
+      },
+      "1958": {
+        year: "1958",
+        title: "Observatoriums-Bestwert",
+        place: "Observatorium Genf",
+        summary: "Kaliber 44 erreicht eine tägliche Abweichung unter 0,35 Sekunden bei Extremtemperaturen.",
+        artifact: "Kaliber 44 · Bimetall-Kompensationsunruh",
+      },
+      "1999": {
+        year: "1999",
+        title: "Patent für akustische Anstöße",
+        place: "Rue du Rhône, Genf",
+        summary: "Dichtungsfreie Resonanzbrücke verdoppelt die Klarheit bei 4 kHz.",
+        artifact: "Patent CH-69142 · Klang-Mittelteil",
+      },
+      "2026": {
+        year: "2026",
+        title: "Kaliber 09 Noir Edition",
+        place: "Manufaktur Plan-les-Ouates",
+        summary: "Sechsunddreißig nummerierte Werke mit 5-Hz-Tourbillon und Champagnergold-Brücken.",
+        artifact: "Kaliber 09 · Zwillingsfederhaus-Tourbillon",
+      },
+    },
     salonEyebrow: "NACH VEREINBARUNG",
     salonTitle: "Erleben Sie Kaliber 09 im Privatsalon.",
+    protocolLabel: "BERATUNGSPROGRAMM",
+    protocols: ["Kaliber-09-Inspektion", "Klangprobe Repetition", "Maßanfertigung"],
     requestBtn: "Privattermin anfragen",
     confirmedBtn: "Einladungsanfrage vorgemerkt",
+    invitationRefLabel: "EINLADUNGS-REF.",
     salons: {
       geneva: {
         city: "Genf",
@@ -686,6 +2100,22 @@ export const OBSIDIAN_FLAGSHIP_COPY: LocalizedRecord<ObsidianFlagshipCopy> = {
         hours: "Di – So · Nach Vereinbarung",
       },
     },
+    footerCreed: "Unabhängige Genfer Haute Horlogerie für architektonische Handaufzugskaliber und Akustik.",
+    footerColumns: [
+      {
+        heading: "Zeitmesser",
+        links: ["Kaliber 09 Bühne", "4-Ebenen-Ansicht", "Minutenrepetition", "Technikregister"],
+      },
+      {
+        heading: "Maison",
+        links: ["Savoir-Faire", "Genfer Siegel", "Chronik 1894–2026", "Sammlerpflege"],
+      },
+      {
+        heading: "Privatsalons",
+        links: ["Genf · Rue du Rhône", "Tokio · Minami-Aoyama", "Shanghai · Huaihai Rd", "Terminanfrage"],
+      },
+    ],
     footer: "Fiktive Noir-Luxus-Website für Design Codex (obsidian-flagship).",
+    copyrightLine: "ATELIER VANCE · GENF · KALIBER 09",
   },
 };
