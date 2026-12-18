@@ -1,0 +1,103 @@
+{
+  "slug": "obsidian-flagship",
+  "version": "1.0.0",
+  "name": {
+    "en": "Noir Luxury Flagship",
+    "zh-CN": "黑金奢华品牌旗舰官网",
+    "zh-TW": "黑金奢華品牌旗艦官網",
+    "ja": "ノワール・ラグジュアリー公式",
+    "ko": "누아르 럭셔리 플래그십",
+    "es": "Sitio insignia noir de lujo",
+    "fr": "Site phare luxe noir et or",
+    "de": "Noir-Luxus-Flaggschiff"
+  },
+  "tagline": {
+    "en": "Velvet onyx surfaces, champagne-gold 1px hairlines, Playfair serif prestige, and interactive mechanical calibre staging for luxury official websites.",
+    "zh-CN": "丝绒黑曜石底色、香槟金 1px 精密框线、典雅衬线大字与机械表盘交互展台，专为高定奢华品牌官网打造。",
+    "zh-TW": "絲絨黑曜石底色、香檳金 1px 精密框線、典雅襯線大字與機械錶盤互動展台，專為高定奢華品牌官網打造。",
+    "ja": "ベルベットオニキスの背景、シャンパンゴールドの1pxライン、気品あるセリフ体、機械式キャリバー演出を備えたラグジュアリー公式標準。",
+    "ko": "벨벳 오닉스 표면, 샴페인 골드 1px 헤어라인, 세리프 디스플레이와 인터랙티브 기계식 칼리버 쇼케이스를 갖춘 럭셔리 브랜드 공식 사이트.",
+    "es": "Superficies de ónice aterciopelado, filetes dorados de 1px, prestigio serif y exhibición interactiva de calibres mecánicos para marcas de lujo.",
+    "fr": "Surfaces onyx velouté, filets or champagne 1px, prestige typographique serif et mise en scène horlogère interactive pour maisons de luxe.",
+    "de": "Samtige Onyx-Flächen, feine Champagnergold-Linien, Serif-Eleganz und interaktive Kaliber-Inszenierung für Luxus-Markenwebsites."
+  },
+  "description": {
+    "en": "A dark haute-horology and flagship maison official-website specification pairing deep onyx voids, radial champagne spotlights, sharp 2px architectural framing, and tactile mechanical craftsmanship chapters.",
+    "zh-CN": "面向高级制表、奢华座驾与独立设计师品牌的暗夜黑金官网规范：以径向香槟金聚光灯、2px 锐利建筑边框与工艺章节营造沉浸式尊贵体验。",
+    "zh-TW": "面向高級製錶、奢華座駕與獨立設計師品牌的暗夜黑金官網規範：以徑向香檳金聚光燈、2px 銳利建築邊框與工藝章節營造沉浸式尊貴體驗。",
+    "ja": "高級時計メゾン、ラグジュアリー自動車、ハイブランド公式サイト向けのダーク・ノワール仕様。深いオニキス空間にシャンパンゴールドのスポットライトと精緻なクラフツマンシップ演出を組み合わせます。",
+    "ko": "하이엔드 워치메이킹, 럭셔리 모빌리티, 메종 공식 웹사이트를 위한 다크 누아르 명세입니다. 깊은 오닉스 배경에 샴페인 골드 스포트라이트와 절제된 2px 프레임으로 장인정신을 드러냅니다.",
+    "es": "Especificación oficial noir de alta relojería y casas de lujo que combina negro ónice profundo, halo dorado radial y marcos arquitectónicos de 2px.",
+    "fr": "Spécification officielle haute horlogerie et maison de luxe mêlant noir onyx profond, halo or champagne et cadrage architectural net à 2px.",
+    "de": "Dunkle Haute-Horlogerie- und Luxus-Spezifikation mit tiefem Onyx, radialem Champagnergold-Spotlight und scharfen 2px-Architekturrahmen."
+  },
+  "category": "brand-editorial",
+  "colorScheme": "dark",
+  "palette": [
+    { "name": "Velvet Onyx", "hex": "#0A0A0B" },
+    { "name": "Smoked Graphite", "hex": "#141416" },
+    { "name": "Ivory Silk", "hex": "#F5F2EB" },
+    { "name": "Champagne Gold", "hex": "#C9A96E" }
+  ],
+  "typography": {
+    "display": "Playfair Display / Songti SC",
+    "body": "Inter",
+    "mono": "JetBrains Mono"
+  },
+  "tags": ["luxury", "noir", "brand-site", "gold", "serif", "dark"],
+  "bestFor": {
+    "en": [
+      "Haute Horology & Timepieces",
+      "Luxury Mobility & Audio Flagships",
+      "Private Salon & Jewelry Maisons",
+      "Architectural Bespoke Official Sites"
+    ],
+    "zh-CN": [
+      "高级制表与精密机械品牌官网",
+      "豪华汽车、游艇与 Hi-Fi 旗舰门户",
+      "私人沙龙、高定珠宝与香氛品牌",
+      "高端定制品牌沉浸式官方站点"
+    ],
+    "zh-TW": [
+      "高級製錶與精密機械品牌官網",
+      "豪華汽車、遊艇與 Hi-Fi 旗艦門戶",
+      "私人沙龍、高定珠寶與香氛品牌",
+      "高端訂製品牌沉浸式官方站點"
+    ],
+    "ja": [
+      "高級時計メゾン公式ウェブサイト",
+      "ラグジュアリーカー・ハイエンドオーディオ",
+      "プライベートサロン・ジュエリーブランド",
+      "ビスポーク・ハイブランド公式サイト"
+    ],
+    "ko": [
+      "하이엔드 워치메이킹 공식 사이트",
+      "럭셔리 모빌리티·하이파이 플래그십",
+      "프라이빗 살롱 및 하이 주얼리 메종",
+      "맞춤형 럭셔리 브랜드 공식 홈페이지"
+    ],
+    "es": [
+      "Alta relojería y manufacturas",
+      "Sitios insignia de motor y audio de lujo",
+      "Salones privados y joyería",
+      "Marcas oficiales de alta gama"
+    ],
+    "fr": [
+      "Maisons de haute horlogerie",
+      "Sites phares automobile et audio de luxe",
+      "Salons privés et haute joaillerie",
+      "Sites officiels de maisons d'exception"
+    ],
+    "de": [
+      "Haute Horlogerie & Uhrenmanufakturen",
+      "Luxus-Mobilität & High-End-Audio",
+      "Private Salons & Schmuck-Maisons",
+      "Exklusive Marken-Flaggschiff-Websites"
+    ]
+  },
+  "verifiedWith": ["Claude", "Gemini", "GPT"],
+  "author": {
+    "name": "Design Codex Core",
+    "github": "Megumin-Quince"
+  }
+}

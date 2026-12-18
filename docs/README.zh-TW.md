@@ -39,7 +39,13 @@ Design Codex 透過雙表面架構解決此問題：
 
 | Slug | 名稱 | 分類 | 色彩模式 |
 | :--- | :--- | :--- | :--- |
+| `liquid-glass` | 流體液態玻璃風 | `product-app` | `light` |
+| `prism-kinetic` | 炫彩流體炫技展演風 | `creative-showcase` | `dark` |
 | `hardware-minimal` | 旗艦硬體極簡敘事風 | `hardware` | `light` |
+| `editorial-atelier` | 典雅雜誌感品牌官網 | `brand-editorial` | `light` |
+| `ai-canvas-product` | 現代效率與 AI 產品頁 | `product-app` | `light` |
+| `obsidian-flagship` | 黑金奢華品牌旗艦官網 | `brand-editorial` | `dark` |
+| `neo-brutalist` | 新野獸派高對比潮流風 | `creative-showcase` | `light` |
 | `corporate-trust` | 現代科技企業信任官網 | `enterprise` | `light` |
 | `dark-precision-saas` | 精密暗黑開發者 SaaS 風 | `developer-saas` | `dark` |
 

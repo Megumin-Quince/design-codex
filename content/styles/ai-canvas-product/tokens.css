@@ -1,0 +1,50 @@
+:root {
+  /* Warm Paper & Chalk Surfaces */
+  --color-bg: #fcfcfa;
+  --color-surface: #f3f1ec;
+  --color-surface-elevated: #ffffff;
+  --color-surface-tint: #fdf0ed;
+
+  /* Charcoal Ink & Pencil Borders */
+  --color-text: #151513;
+  --color-text-muted: #615e57;
+  --color-text-subtle: #8c887f;
+  --color-border: #e5e2da;
+  --color-border-strong: #cfc9bc;
+
+  /* Brand & Craft Vermilion Accents */
+  --color-accent: #df4b2f;
+  --color-accent-dark: #b8371e;
+  --color-primary: #151513;
+  --color-on-primary: #fcfcfa;
+  --color-ok: #16794f;
+
+  /* Typography Scale */
+  --font-display: var(--font-inter), "Inter", -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif;
+  --font-body: var(--font-inter), "Inter", -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif;
+  --font-mono: var(--font-jetbrains-mono), "JetBrains Mono", ui-monospace, monospace;
+
+  --text-hero: clamp(2.35rem, 5vw, 4rem);
+  --text-section: clamp(1.75rem, 3.2vw, 2.5rem);
+  --text-card-title: 1.125rem;
+  --text-body-lg: 1.125rem;
+  --text-body: 0.9375rem;
+
+  --tracking-display: -0.03em;
+  --leading-display: 1.08;
+  --leading-body: 1.58;
+
+  /* Paper Radii & Spacing */
+  --radius-window: 16px;
+  --radius-card: 12px;
+  --radius-button: 8px;
+  --radius-pill: 9999px;
+
+  --container-max: 1120px;
+  --space-section: clamp(3.75rem, 7vw, 6rem);
+
+  /* Paper Elevation & Motion */
+  --shadow-paper: 0 1px 2px rgba(21, 21, 19, 0.05), 0 18px 42px -20px rgba(21, 21, 19, 0.14);
+  --ease-tactile: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --duration-fast: 180ms;
+}

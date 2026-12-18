@@ -8,7 +8,13 @@ export type {
 } from "@/i18n/config";
 import type { LocalizedList, LocalizedText } from "@/i18n/config";
 
-export type StyleCategory = "hardware" | "enterprise" | "developer-saas";
+export type StyleCategory =
+  | "hardware"
+  | "product-app"
+  | "brand-editorial"
+  | "creative-showcase"
+  | "enterprise"
+  | "developer-saas";
 
 export type ColorSchemeMode = "light" | "dark";
 

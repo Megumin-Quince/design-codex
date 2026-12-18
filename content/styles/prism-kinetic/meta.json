@@ -1,0 +1,103 @@
+{
+  "slug": "prism-kinetic",
+  "version": "1.0.0",
+  "name": {
+    "en": "Chromatic Kinetic Showcase",
+    "zh-CN": "炫彩流体炫技展演风",
+    "zh-TW": "炫彩流體炫技展演風",
+    "ja": "クロマティック・キネティック演出",
+    "ko": "크로매틱 키네틱 쇼케이스",
+    "es": "Showcase cinético cromático",
+    "fr": "Vitrine cinétique chromatique",
+    "de": "Chromatischer Kinetik-Showcase"
+  },
+  "tagline": {
+    "en": "Awwwards-caliber holographic foil borders, pointer-reactive 3D perspective stage, kinetic marquee typography, and live shader telemetry.",
+    "zh-CN": "Awwwards 级全息渐变描边、跟随光标倾斜的 3D 视差舞台、无限滚动动效大字与实时渲染遥测面板。",
+    "zh-TW": "Awwwards 級全息漸變描邊、跟隨游標傾斜的 3D 視差舞台、無限捲動動態大字與即時算圖遙測面板。",
+    "ja": "Awwwards 級のホログラフィックボーダー、ポインター連動 3D ステージ、キネティックマーキー、リアルタイムシェーダーテレメトリを融合。",
+    "ko": "Awwwards 수준의 홀로그램 보더, 포인터 반응형 3D 원근 스테이지, 키네틱 마키 타이포그래피와 실시간 셰이더 텔레메트리.",
+    "es": "Bordes holográficos de nivel Awwwards, escenario 3D reactivo al puntero, marquesina tipográfica cinética y telemetría de shaders en vivo.",
+    "fr": "Bordures holographiques niveau Awwwards, scène 3D réactive au curseur, bandeau typographique cinétique et télémétrie shader en direct.",
+    "de": "Holografische Folienrahmen auf Awwwards-Niveau, mausreaktive 3D-Bühne, kinetische Laufbänder und Live-Shader-Telemetrie."
+  },
+  "description": {
+    "en": "A high-energy dark kinetic showcase engineered for interactive creative studios, WebGPU demos, and flagship campaign sites—delivering holographic prism foils and 3D tilt without generic purple SaaS gradients.",
+    "zh-CN": "专为创意工作室、WebGPU 互动演示与视觉活动官网打造的高张力暗黑炫技标准：以青绿荧光与激光珊瑚全息箔替代千篇一律的紫蓝渐变。",
+    "zh-TW": "專為創意工作室、WebGPU 互動展示與視覺活動官網打造的高張力暗黑炫技標準：以青綠螢光與雷射珊瑚全息箔替代千篇一律的紫藍漸層。",
+    "ja": "クリエイティブスタジオ、WebGPU デモ、キャンペーンサイト向けに設計された高密度ダークキネティック標準。ありきたりな紫グラデーションを排し、シアン・ライム・コーラルの光学プリズム演出を実現します。",
+    "ko": "크리에이티브 스튜디오, WebGPU 데모, 캠페인 웹사이트를 위한 고강도 다크 키네틱 쇼케이스 표준입니다. 뻔한 보라색 그라데이션 대신 시안·볼트 라임·코랄 홀로그램 포일을 사용합니다.",
+    "es": "Estándar cinético oscuro de alto impacto para estudios creativos, demos WebGPU y campañas visuales, con prismas cian, lima voltio y coral láser sin clichés morados.",
+    "fr": "Standard cinétique sombre haute énergie pour studios créatifs, démos WebGPU et sites événementiels, mêlant prismes cyan, vert volt et corail sans clichés violets.",
+    "de": "Energiereicher Dark-Kinetic-Standard für Kreativstudios, WebGPU-Demos und Kampagnenseiten mit Cyan-, Volt-Lime- und Laser-Koralle-Prismen statt generischer Lila-Verläufe."
+  },
+  "category": "creative-showcase",
+  "colorScheme": "dark",
+  "palette": [
+    { "name": "Void Carbon", "hex": "#06070A" },
+    { "name": "Prism Cyan", "hex": "#00F0FF" },
+    { "name": "Volt Lime", "hex": "#CCFF00" },
+    { "name": "Laser Coral", "hex": "#FF3366" }
+  ],
+  "typography": {
+    "display": "Space Grotesk / Inter",
+    "body": "Inter",
+    "mono": "JetBrains Mono"
+  },
+  "tags": ["kinetic", "3d-tilt", "holographic", "webgl", "showcase", "dark"],
+  "bestFor": {
+    "en": [
+      "Creative Engineering Studios",
+      "WebGL / WebGPU Interactive Showcases",
+      "Music, Gaming & Launch Campaigns",
+      "Experimental Portfolio Flagships"
+    ],
+    "zh-CN": [
+      "创意技术实验室与数字工作室",
+      "WebGL / WebGPU 实时渲染互动展演",
+      "游戏、音乐节与视觉营销活动页",
+      "高识别度实验性作品集官网"
+    ],
+    "zh-TW": [
+      "創意技術實驗室與數位工作室",
+      "WebGL / WebGPU 即時算圖互動展演",
+      "遊戲、音樂節與視覺行銷活動頁",
+      "高識別度實驗性作品集官網"
+    ],
+    "ja": [
+      "クリエイティブエンジニアリングスタジオ",
+      "WebGL / WebGPU インタラクティブ展示",
+      "ゲーム・音楽・限定キャンペーンサイト",
+      "実験的フラグシップポートフォリオ"
+    ],
+    "ko": [
+      "크리에이티브 엔지니어링 스튜디오",
+      "WebGL / WebGPU 인터랙티브 쇼케이스",
+      "게임·뮤직·캠페인 런칭 사이트",
+      "실험적인 플래그십 포트폴리오"
+    ],
+    "es": [
+      "Estudios de ingeniería creativa",
+      "Showcases interactivos WebGL / WebGPU",
+      "Campañas de música y videojuegos",
+      "Portafolios experimentales de alto impacto"
+    ],
+    "fr": [
+      "Studios d'ingénierie créative",
+      "Vitrines interactives WebGL / WebGPU",
+      "Campagnes musique, jeu vidéo et lancements",
+      "Portfolios expérimentaux spectaculaires"
+    ],
+    "de": [
+      "Kreativ-Engineering-Studios",
+      "Interaktive WebGL- / WebGPU-Showcases",
+      "Musik-, Gaming- & Launch-Kampagnen",
+      "Experimentelle Flaggschiff-Portfolios"
+    ]
+  },
+  "verifiedWith": ["Claude", "Gemini", "GPT"],
+  "author": {
+    "name": "Design Codex Core",
+    "github": "Megumin-Quince"
+  }
+}

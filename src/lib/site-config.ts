@@ -12,13 +12,22 @@ export const SITE_CONFIG = {
 } as const;
 
 export const STYLE_CATEGORIES: readonly StyleCategory[] = [
+  "product-app",
+  "creative-showcase",
+  "brand-editorial",
   "hardware",
   "enterprise",
   "developer-saas",
 ] as const;
 
 export const STYLE_SORT_ORDER = [
+  "liquid-glass",
+  "prism-kinetic",
   "hardware-minimal",
+  "editorial-atelier",
+  "ai-canvas-product",
+  "obsidian-flagship",
+  "neo-brutalist",
   "corporate-trust",
   "dark-precision-saas",
 ] as const;

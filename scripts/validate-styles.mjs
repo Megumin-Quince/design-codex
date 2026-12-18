@@ -94,7 +94,16 @@ for (const slug of styleFolders) {
           }
         }
       }
-      if (!["hardware", "enterprise", "developer-saas"].includes(meta.category)) {
+      if (
+        ![
+          "hardware",
+          "product-app",
+          "brand-editorial",
+          "creative-showcase",
+          "enterprise",
+          "developer-saas",
+        ].includes(meta.category)
+      ) {
         errors.push(`[${slug}] meta.json invalid "category": ${meta.category}`);
       }
       if (!["light", "dark"].includes(meta.colorScheme)) {

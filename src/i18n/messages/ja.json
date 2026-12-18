@@ -20,6 +20,9 @@
   },
   "categories": {
     "hardware": "ハードウェア・製品",
+    "product-app": "プロダクト・アプリ",
+    "brand-editorial": "ブランド公式サイト",
+    "creative-showcase": "キネティック・ショーケース",
     "enterprise": "エンタープライズ・B2B",
     "developer-saas": "開発者向け SaaS"
   },

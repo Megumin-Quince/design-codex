@@ -1,5 +1,10 @@
 import type { ReactNode } from "react";
-import { inter, jetbrainsMono } from "../fonts";
+import {
+  inter,
+  jetbrainsMono,
+  playfairDisplay,
+  spaceGrotesk,
+} from "../fonts";
 import "../globals.css";
 
 export default function PreviewRootLayout({
@@ -10,7 +15,7 @@ export default function PreviewRootLayout({
   return (
     <html
       lang="en"
-      className={`${inter.variable} ${jetbrainsMono.variable} h-full`}
+      className={`${inter.variable} ${jetbrainsMono.variable} ${playfairDisplay.variable} ${spaceGrotesk.variable} h-full`}
     >
       <body className="min-h-full">{children}</body>
     </html>

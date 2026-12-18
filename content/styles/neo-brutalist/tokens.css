@@ -1,0 +1,46 @@
+:root {
+  /* Archival Poster & Pop Color Blocks */
+  --color-bg: #fffdf7;
+  --color-surface: #ffffff;
+  --color-surface-cream: #f8f3e3;
+  --color-yellow: #ffd43b;
+  --color-mint: #2ee59d;
+  --color-coral: #ff6b6b;
+
+  /* Stark Ink & 2px Borders */
+  --color-text: #111111;
+  --color-text-muted: #404040;
+  --color-border: #111111;
+  --color-accent: #ffd43b;
+  --color-on-accent: #111111;
+
+  /* Typography Scale */
+  --font-display: var(--font-space-grotesk), "Space Grotesk", "Inter", "PingFang SC", sans-serif;
+  --font-body: var(--font-inter), "Inter", -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif;
+  --font-mono: var(--font-jetbrains-mono), "JetBrains Mono", ui-monospace, monospace;
+
+  --text-hero: clamp(2.5rem, 6vw, 4.65rem);
+  --text-section: clamp(1.85rem, 3.6vw, 2.85rem);
+  --text-card-title: 1.3rem;
+  --text-body-lg: 1.125rem;
+  --text-body: 0.96875rem;
+
+  --tracking-poster: -0.035em;
+  --leading-display: 1.0;
+  --leading-body: 1.5;
+
+  /* Frame Geometry & Hard Shadows */
+  --radius-card: 10px;
+  --radius-button: 8px;
+  --radius-pill: 9999px;
+  --border-width: 2px;
+
+  --container-max: 1160px;
+  --space-section: clamp(3.75rem, 7vw, 6rem);
+
+  --shadow-hard: 4px 4px 0 #111111;
+  --shadow-hard-lg: 6px 6px 0 #111111;
+  --shadow-hard-sm: 2px 2px 0 #111111;
+  --ease-snap: cubic-bezier(0.2, 0, 0, 1);
+  --duration-snap: 120ms;
+}

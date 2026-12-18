@@ -20,6 +20,9 @@
   },
   "categories": {
     "hardware": "硬件发布页",
+    "product-app": "产品与应用页",
+    "brand-editorial": "品牌官网",
+    "creative-showcase": "炫技与互动视觉",
     "enterprise": "企业门户",
     "developer-saas": "开发者 SaaS"
   },

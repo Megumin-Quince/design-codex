@@ -39,7 +39,13 @@ Design Codex는 이중 표면(dual-surface) 아키텍처로 이를 해결합니�
 
 | Slug | 이름 | 카테고리 | 모드 |
 | :--- | :--- | :--- | :--- |
+| `liquid-glass` | 스페이셜 리퀴드 글래스 | `product-app` | `light` |
+| `prism-kinetic` | 크로매틱 키네틱 쇼케이스 | `creative-showcase` | `dark` |
 | `hardware-minimal` | 플래그십 하드웨어 내러티브 | `hardware` | `light` |
+| `editorial-atelier` | 에디토리얼 브랜드 플래그십 | `brand-editorial` | `light` |
+| `ai-canvas-product` | 모던 AI & 프로덕트 페이지 | `product-app` | `light` |
+| `obsidian-flagship` | 누아르 럭셔리 플래그십 | `brand-editorial` | `dark` |
+| `neo-brutalist` | 스위스 네오 브루탈리즘 팝 | `creative-showcase` | `light` |
 | `corporate-trust` | 모던 엔터프라이즈 트러스트 | `enterprise` | `light` |
 | `dark-precision-saas` | 프리시전 다크 개발자 SaaS | `developer-saas` | `dark` |
 

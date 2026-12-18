@@ -1,0 +1,103 @@
+{
+  "slug": "liquid-glass",
+  "version": "1.0.0",
+  "name": {
+    "en": "Spatial Liquid Glass",
+    "zh-CN": "流体液态玻璃风",
+    "zh-TW": "流體液態玻璃風",
+    "ja": "空間リキッドグラス",
+    "ko": "스페이셜 리퀴드 글래스",
+    "es": "Cristal líquido espacial",
+    "fr": "Verre liquide spatial",
+    "de": "Räumliches Liquid Glass"
+  },
+  "tagline": {
+    "en": "Apple-inspired translucent optical glass shells, specular inner rim highlights, concentric squircle radii, and luminous ambient refraction.",
+    "zh-CN": "苹果风格高通透液态玻璃材质、双层镜面高光描边、同心超椭圆圆角与环境光折射层次。",
+    "zh-TW": "蘋果風格高通透液態玻璃材質、雙層鏡面高光描邊、同心超橢圓圓角與環境光折射層次。",
+    "ja": "高い透過率を持つ光学ガラス層、鏡面ハイライトの縁取り、同心スクワークル角丸、環境光の屈折表現を備えた空間UI標準。",
+    "ko": "애플 스타일의 반투명 광학 유리 레이어, 이중 스페큘러 림 하이라이트, 동심원 스퀘어클 곡률과 환경광 굴절 시스템.",
+    "es": "Capas de cristal óptico translúcido, brillos especulares interiores, radios concéntricos tipo squircle y refracción ambiental luminosa.",
+    "fr": "Surfaces en verre optique translucide, reflets spéculaires internes, rayons concentriques et réfraction ambiante lumineuse.",
+    "de": "Transluzente optische Glasflächen, innere Spiegelkanten-Highlights, konzentrische Radien und leuchtende Umgebungslicht-Brechung."
+  },
+  "description": {
+    "en": "A light-mode spatial computing standard inspired by iOS 26, macOS Tahoe, and visionOS. Pairs floating frosted-glass capsule navigation and concentric squircle containers with crisp inner specular edges and accessible deep-slate typography.",
+    "zh-CN": "受 iOS 26、macOS Tahoe 与 visionOS 启发的亮色空间计算规范。将悬浮胶囊玻璃导航、同心圆角容器、锐利内高光边缘与高对比度深石板排版融为一体。",
+    "zh-TW": "受 iOS 26、macOS Tahoe 與 visionOS 啟發的亮色空間計算規範。將懸浮膠囊玻璃導覽、同心圓角容器、銳利內高光邊緣與高對比度深石板排版融為一體。",
+    "ja": "iOS 26・macOS Tahoe・visionOS に着想を得たライト基調の空間コンピューティング標準。浮遊するガラスカプセルナビゲーション、同心円角コンテナ、精密な内周ハイライトと高コントラストの文字組を両立します。",
+    "ko": "iOS 26, macOS Tahoe, visionOS에서 영감을 받은 라이트 모드 공간 컴퓨팅 표준입니다. 플로팅 캡슐 유리 내비게이션과 동심원 컨테이너, 정교한 내부 반사광 엣지, 높은 가독성의 타이포그래피를 결합합니다.",
+    "es": "Estándar espacial en modo claro inspirado en iOS 26, macOS Tahoe y visionOS. Combina navegación flotante en cápsula, contenedores concéntricos de vidrio esmerilado y bordes especulares nítidos con tipografía legible.",
+    "fr": "Standard d'informatique spatiale clair inspiré d'iOS 26, macOS Tahoe et visionOS. Associe barre flottante en capsule, verre dépoli concentrique, reflets spéculaires nets et typographie contrastée.",
+    "de": "Heller Spatial-Computing-Standard inspiriert von iOS 26, macOS Tahoe und visionOS. Verbindet schwebende Kapsel-Navigation, konzentrische Milchglas-Container, präzise Lichtkanten und kontraststarke Typografie."
+  },
+  "category": "product-app",
+  "colorScheme": "light",
+  "palette": [
+    { "name": "Daylight Sky", "hex": "#EAF2FF" },
+    { "name": "Optical Glass", "hex": "#FFFFFF" },
+    { "name": "Deep Slate Ink", "hex": "#0B1324" },
+    { "name": "Refraction Blue", "hex": "#0066FF" }
+  ],
+  "typography": {
+    "display": "SF Pro Display / Inter",
+    "body": "SF Pro Text / Inter",
+    "mono": "JetBrains Mono"
+  },
+  "tags": ["liquid-glass", "spatial", "apple-os", "translucent", "light"],
+  "bestFor": {
+    "en": [
+      "Spatial & Desktop OS Apps",
+      "Consumer AI Hardware Companions",
+      "Audio & Creative Control Centers",
+      "Modern macOS / iOS Product Launches"
+    ],
+    "zh-CN": [
+      "空间计算与桌面系统应用官网",
+      "消费级 AI 硬件伴侣软件页面",
+      "声学、创意与控制中心产品页",
+      "现代 macOS / iOS 生态应用发布页"
+    ],
+    "zh-TW": [
+      "空間計算與桌面系統應用官網",
+      "消費級 AI 硬體伴侶軟體頁面",
+      "聲學、創意與控制中心產品頁",
+      "現代 macOS / iOS 生態應用發表頁"
+    ],
+    "ja": [
+      "空間コンピューティング・デスクトップアプリ",
+      "AI ハードウェア連携コンパニオン製品ページ",
+      "オーディオ・クリエイティブ制御センター",
+      "モダンな macOS / iOS 製品紹介サイト"
+    ],
+    "ko": [
+      "공간 컴퓨팅 및 데스크톱 OS 앱",
+      "소비자용 AI 하드웨어 컴패니언 페이지",
+      "오디오·크리에이티브 컨트롤 센터",
+      "모던 macOS / iOS 제품 런칭 페이지"
+    ],
+    "es": [
+      "Apps de sistema espacial y escritorio",
+      "Software compañero para hardware IA",
+      "Centros de control de audio y creación",
+      "Lanzamientos de productos macOS / iOS"
+    ],
+    "fr": [
+      "Applications spatiales et desktop",
+      "Compagnons logiciels pour matériel IA",
+      "Centres de contrôle audio et créatifs",
+      "Lancements d'applications macOS / iOS"
+    ],
+    "de": [
+      "Spatial- und Desktop-OS-Apps",
+      "Begleitsoftware für KI-Hardware",
+      "Audio- und Kreativ-Kontrollzentren",
+      "Moderne macOS- / iOS-Produktseiten"
+    ]
+  },
+  "verifiedWith": ["Claude", "Gemini", "GPT"],
+  "author": {
+    "name": "Design Codex Core",
+    "github": "Megumin-Quince"
+  }
+}

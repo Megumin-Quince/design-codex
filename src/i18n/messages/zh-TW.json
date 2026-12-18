@@ -20,6 +20,9 @@
   },
   "categories": {
     "hardware": "硬體發表頁",
+    "product-app": "產品與應用頁",
+    "brand-editorial": "品牌官網",
+    "creative-showcase": "炫技與互動視覺",
     "enterprise": "企業門戶",
     "developer-saas": "開發者 SaaS"
   },

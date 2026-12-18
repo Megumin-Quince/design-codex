@@ -20,6 +20,9 @@
   },
   "categories": {
     "hardware": "Matériel et produit",
+    "product-app": "Produit et app",
+    "brand-editorial": "Marque et site officiel",
+    "creative-showcase": "Cinétique et vitrine",
     "enterprise": "Entreprise et B2B",
     "developer-saas": "SaaS développeurs"
   },

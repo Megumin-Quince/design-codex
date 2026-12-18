@@ -1,0 +1,45 @@
+:root {
+  /* Warm Museum Paper Surfaces */
+  --color-bg: #f7f3ec;
+  --color-surface: #ece6da;
+  --color-surface-elevated: #fbf8f3;
+  --color-surface-mat: #e2dacb;
+
+  /* Espresso Typography & Architectural Hairlines */
+  --color-text: #191715;
+  --color-text-muted: #635b53;
+  --color-text-subtle: #8b8176;
+  --color-border: rgba(25, 23, 21, 0.14);
+  --color-border-strong: rgba(25, 23, 21, 0.28);
+
+  /* Editorial Accent */
+  --color-accent: #9a4a2b;
+  --color-accent-hover: #7c381e;
+  --color-on-accent: #f7f3ec;
+
+  /* Typography Scale */
+  --font-display: var(--font-playfair), "Playfair Display", "Songti SC", "Noto Serif SC", Georgia, serif;
+  --font-body: var(--font-inter), "Inter", "PingFang SC", -apple-system, sans-serif;
+  --font-mono: var(--font-jetbrains-mono), "JetBrains Mono", ui-monospace, monospace;
+
+  --text-hero: clamp(2.5rem, 5.4vw, 4.5rem);
+  --text-section: clamp(1.85rem, 3.4vw, 2.75rem);
+  --text-card-title: 1.375rem;
+  --text-body-lg: 1.125rem;
+  --text-body: 0.96875rem;
+
+  --tracking-serif: -0.025em;
+  --tracking-caps: 0.18em;
+  --leading-display: 1.06;
+  --leading-body: 1.68;
+
+  /* Sharp Architectural Geometry */
+  --radius-sharp: 2px;
+  --radius-plate: 2px;
+  --container-max: 1180px;
+  --space-section: clamp(4.5rem, 8vw, 7rem);
+
+  /* Motion */
+  --ease-editorial: cubic-bezier(0.25, 1, 0.5, 1);
+  --duration-normal: 320ms;
+}

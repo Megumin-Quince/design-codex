@@ -12,7 +12,12 @@ import {
 import { getDictionary } from "@/i18n/dictionaries";
 import { SITE_CONFIG } from "@/lib/site-config";
 import { getAllStyleSlugs } from "@/lib/styles";
-import { inter, jetbrainsMono } from "../fonts";
+import {
+  inter,
+  jetbrainsMono,
+  playfairDisplay,
+  spaceGrotesk,
+} from "../fonts";
 import "../globals.css";
 
 export async function generateStaticParams() {
@@ -69,7 +74,7 @@ export default async function LocaleRootLayout({
     <html
       lang={config.htmlLang}
       dir={config.dir}
-      className={`${inter.variable} ${jetbrainsMono.variable} h-full`}
+      className={`${inter.variable} ${jetbrainsMono.variable} ${playfairDisplay.variable} ${spaceGrotesk.variable} h-full`}
     >
       <body className="min-h-full flex flex-col">
         <LocaleProvider locale={locale} messages={messages}>

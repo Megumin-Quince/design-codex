@@ -1,0 +1,56 @@
+:root {
+  /* Daylight Ambient & Translucent Glass Surfaces */
+  --color-bg: #eaf2ff;
+  --color-surface: rgba(255, 255, 255, 0.58);
+  --color-surface-elevated: rgba(255, 255, 255, 0.78);
+  --color-surface-recessed: rgba(11, 19, 36, 0.055);
+  --color-glass-tint: rgba(255, 255, 255, 0.44);
+
+  /* Ink & Optical Specular Borders */
+  --color-text: #0b1324;
+  --color-text-muted: #475569;
+  --color-text-subtle: #64748b;
+  --color-border: rgba(255, 255, 255, 0.78);
+  --color-border-subtle: rgba(11, 19, 36, 0.09);
+
+  /* Refraction Accents */
+  --color-accent: #0066ff;
+  --color-accent-hover: #0052cc;
+  --color-accent-soft: rgba(0, 102, 255, 0.12);
+  --color-on-accent: #ffffff;
+  --color-orb-a: #7dd3fc;
+  --color-orb-b: #a5b4fc;
+  --color-orb-c: #99f6e4;
+
+  /* Typography Scale */
+  --font-display: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Inter", "PingFang SC", sans-serif;
+  --font-body: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Inter", "PingFang SC", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --text-hero: clamp(2.5rem, 5.6vw, 4.5rem);
+  --text-section: clamp(1.75rem, 3.4vw, 2.75rem);
+  --text-card-title: 1.25rem;
+  --text-body-lg: 1.15rem;
+  --text-body: 0.96875rem;
+
+  --tracking-display: -0.032em;
+  --leading-display: 1.04;
+  --leading-body: 1.55;
+
+  /* Concentric Squircle Radii & Spacing */
+  --radius-shell: 32px;
+  --radius-card: 24px;
+  --radius-inner: 16px;
+  --radius-pill: 9999px;
+
+  --container-max: 1140px;
+  --space-section: clamp(4rem, 7vw, 6.5rem);
+  --space-bento-gap: 1rem;
+
+  /* Optical Blur, Rim Highlights & Motion */
+  --glass-blur: blur(28px) saturate(185%);
+  --shadow-glass: 0 20px 50px -24px rgba(15, 23, 42, 0.22), inset 0 1.5px 0 rgba(255, 255, 255, 0.92), inset 0 -1px 0 rgba(255, 255, 255, 0.36);
+  --shadow-pill: 0 8px 20px -10px rgba(0, 102, 255, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.45);
+  --ease-liquid: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-normal: 280ms;
+}

@@ -1,0 +1,103 @@
+{
+  "slug": "ai-canvas-product",
+  "version": "1.0.0",
+  "name": {
+    "en": "Tactile AI & Product Page",
+    "zh-CN": "现代效率与 AI 产品页",
+    "zh-TW": "現代效率與 AI 產品頁",
+    "ja": "モダン AI・プロダクトページ",
+    "ko": "모던 AI & 프로덕트 페이지",
+    "es": "Página de producto y espacio IA",
+    "fr": "Page produit et espace IA",
+    "de": "Moderne KI- & Produktseite"
+  },
+  "tagline": {
+    "en": "Warm paper-chalk surfaces, interactive live product canvas inside the hero, vermilion action accents, and transparent monthly/annual pricing tiers.",
+    "zh-CN": "温润粉白纸感基底、首屏内嵌可交互产品工作区画布、朱砂红点缀与透明的月付/年付定价矩阵。",
+    "zh-TW": "溫潤粉白紙感基底、首屏內嵌可互動產品工作區畫布、硃砂紅點綴與透明的月付/年付定價矩陣。",
+    "ja": "温かみのあるチョークペーパー質感、ヒーロー内に組み込まれた操作可能な製品キャンバス、朱色のアクセント、明快な料金プラン構成。",
+    "ko": "따뜻한 웜 초크 종이 표면, 히어로 내 인터랙티브 실시간 워크스페이스 샌드박스, 버밀리온 포인트와 투명한 월간/연간 요금제.",
+    "es": "Superficies cálidas tipo papel tiza, lienzo interactivo del producto en el hero, acentos bermellón y precios mensuales/anuales claros.",
+    "fr": "Surfaces papier chaudes, bac à sable produit interactif dès l'en-tête, accents vermillon et grille tarifaire mensuelle/annuelle claire.",
+    "de": "Warme Papierkreide-Flächen, interaktive Produkt-Sandbox direkt im Hero, Zinnoberrot-Akzente und transparente Preisstufen."
+  },
+  "description": {
+    "en": "A modern productivity and AI software product page inspired by Notion, Craft, and Raycast. Replaces abstract marketing claims with an interactive live document workbench and structured workflow pricing.",
+    "zh-CN": "受 Notion、Craft 与 Raycast 启发的现代软件与 AI 产品落地页规范：用首屏真实可点击的文档与任务工作区替代空洞标语，搭配清晰定价方案。",
+    "zh-TW": "受 Notion、Craft 與 Raycast 啟發的現代軟體與 AI 產品落地頁規範：用首屏真實可點擊的文件與任務工作區替代空洞標語，搭配清晰定價方案。",
+    "ja": "Notion、Craft、Raycast に着想を得たモダン生産性・AI ソフトウェア製品ページ標準。抽象的なコピーの代わりに操作可能なライブワークスペースと価格プランを直接提示します。",
+    "ko": "Notion, Craft, Raycast에서 영감을 받은 모던 생산성 및 AI 소프트웨어 제품 페이지 표준입니다. 추상적인 마케팅 문구 대신 히어로 내부의 라이브 워크스페이스와 명확한 요금제를 제공합니다.",
+    "es": "Estándar moderno de página de producto para software de productividad e IA, sustituyendo promesas genéricas por un espacio de trabajo interactivo en el hero y planes transparentes.",
+    "fr": "Standard de page produit pour logiciels de productivité et d'IA, remplaçant les promesses floues par un espace de travail interactif et des tarifs transparents.",
+    "de": "Moderner Produktseiten-Standard für Produktivitäts- und KI-Software, der abstrakte Versprechen durch eine interaktive Live-Workspace-Sandbox und klare Preise ersetzt."
+  },
+  "category": "product-app",
+  "colorScheme": "light",
+  "palette": [
+    { "name": "Warm Chalk", "hex": "#FCFCFA" },
+    { "name": "Paper Stone", "hex": "#F3F1EC" },
+    { "name": "Charcoal Ink", "hex": "#151513" },
+    { "name": "Craft Vermilion", "hex": "#DF4B2F" }
+  ],
+  "typography": {
+    "display": "Inter",
+    "body": "Inter",
+    "mono": "JetBrains Mono"
+  },
+  "tags": ["product-page", "ai-workspace", "paper", "pricing", "light"],
+  "bestFor": {
+    "en": [
+      "AI Knowledge & Note Workspaces",
+      "Collaborative SaaS Product Pages",
+      "Desktop Productivity Tools",
+      "Design-Focused Software Launches"
+    ],
+    "zh-CN": [
+      "AI 知识库与笔记协同产品",
+      "现代协同软件产品官网与落地页",
+      "桌面效率工具与工作流应用",
+      "注重手感的软件新品发布页"
+    ],
+    "zh-TW": [
+      "AI 知識庫與筆記協同產品",
+      "現代協同軟體產品官網與落地頁",
+      "桌面效率工具與工作流應用",
+      "注重手感的軟體新品發表頁"
+    ],
+    "ja": [
+      "AI ナレッジ・ノートワークスペース",
+      "コラボレーション SaaS 製品ページ",
+      "デスクトップ生産性ツール",
+      "デザイン重視のソフトウェアローンチ"
+    ],
+    "ko": [
+      "AI 지식 및 노트 워크스페이스",
+      "협업 SaaS 제품 랜딩 페이지",
+      "데스크톱 생산성 유틸리티",
+      "디자인 중심 소프트웨어 출시 페이지"
+    ],
+    "es": [
+      "Espacios de trabajo de conocimiento e IA",
+      "Páginas de producto SaaS colaborativas",
+      "Herramientas de productividad de escritorio",
+      "Lanzamientos de software orientados al diseño"
+    ],
+    "fr": [
+      "Espaces de connaissances et notes IA",
+      "Pages produit SaaS collaboratives",
+      "Outils de productivité desktop",
+      "Lancements logiciels centrés sur le design"
+    ],
+    "de": [
+      "KI-Wissens- & Notiz-Workspaces",
+      "Kollaborative SaaS-Produktseiten",
+      "Desktop-Produktivitätstools",
+      "Designorientierte Software-Launches"
+    ]
+  },
+  "verifiedWith": ["Claude", "Gemini", "GPT"],
+  "author": {
+    "name": "Design Codex Core",
+    "github": "Megumin-Quince"
+  }
+}

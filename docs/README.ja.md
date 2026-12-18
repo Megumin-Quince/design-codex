@@ -39,7 +39,13 @@ Design Codex はデュアルサーフェス構造でこの課題を解決しま�
 
 | Slug | 名称 | カテゴリ | モード |
 | :--- | :--- | :--- | :--- |
+| `liquid-glass` | 空間リキッドグラス | `product-app` | `light` |
+| `prism-kinetic` | クロマティック・キネティック演出 | `creative-showcase` | `dark` |
 | `hardware-minimal` | フラッグシップ・ハードウェア・ナラティブ | `hardware` | `light` |
+| `editorial-atelier` | エディトリアル・ブランド公式 | `brand-editorial` | `light` |
+| `ai-canvas-product` | モダン AI・プロダクトページ | `product-app` | `light` |
+| `obsidian-flagship` | ノワール・ラグジュアリー公式 | `brand-editorial` | `dark` |
+| `neo-brutalist` | スイス・ネオブルータリズム | `creative-showcase` | `light` |
 | `corporate-trust` | モダン・エンタープライズ・トラスト | `enterprise` | `light` |
 | `dark-precision-saas` | プレシジョン・ダーク開発者 SaaS | `developer-saas` | `dark` |
 

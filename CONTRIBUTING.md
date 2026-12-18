@@ -18,7 +18,7 @@ Design Codex follows a **Curated Open Source** model: every submission is review
 ## 2. Adding a New Design Standard
 
 1. Create a folder `content/styles/<your-slug>/` containing:
-   - `meta.json` — localized metadata (`en` required; any additional locale registered in `src/i18n/locales.json` is optional), palette swatches, category, tags, and verified models.
+   - `meta.json` — localized metadata (`en` required; any additional locale registered in `src/i18n/locales.json` is optional), palette swatches, category (`hardware`, `product-app`, `brand-editorial`, `creative-showcase`, `enterprise`, or `developer-saas`), tags, and verified models.
    - `DESIGN.md` — 8-section specification including Visual Philosophy, Color System, Typography, Layout & Spacing, Component Anatomy, Motion, Page Section Blueprint, and Strict Anti-Patterns.
    - `tokens.css` — `:root` CSS custom properties (`>= 8` tokens).
    - `snippet.html` — concise framework-agnostic HTML + CSS baseline.

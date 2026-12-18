@@ -1,0 +1,103 @@
+{
+  "slug": "neo-brutalist",
+  "version": "1.0.0",
+  "name": {
+    "en": "Swiss Neo-Brutalist Pop",
+    "zh-CN": "新野兽派高对比潮流风",
+    "zh-TW": "新野獸派高對比潮流風",
+    "ja": "スイス・ネオブルータリズム",
+    "ko": "스위스 네오 브루탈리즘 팝",
+    "es": "Pop neobrutalista suizo",
+    "fr": "Pop néo-brutaliste suisse",
+    "de": "Schweizer Neo-Brutalismus Pop"
+  },
+  "tagline": {
+    "en": "Stark 2px ink outlines, zero-blur hard offset shadows, punchy Sunburst Yellow & Signal Mint color blocks, and tactile press mechanics.",
+    "zh-CN": "锐利 2px 纯黑描边、零模糊硬投影、高饱和亮黄与信号薄荷色块碰撞，以及按压即下沉的实体按钮手感。",
+    "zh-TW": "銳利 2px 純黑描邊、零模糊硬投影、高飽和亮黃與訊號薄荷色塊碰撞，以及按壓即下沉的實體按鈕手感。",
+    "ja": "くっきりとした 2px 黒枠線、ぼかしのないハードシャドウ、サンバーストイエロー＆ミントの配色ブロック、押下感のある触覚UI。",
+    "ko": "선명한 2px 잉크 외곽선, 블러 없는 하드 오프셋 섀도, 선버스트 옐로우·시그널 민트 컬러 블록과 경쾌한 클릭 감각.",
+    "es": "Contornos marcados de 2px, sombras duras sin desenfoque, bloques amarillo solar y menta señal con botones de pulsación táctil.",
+    "fr": "Contours nets de 2px, ombres dures sans flou, aplats jaune soleil et menthe signal avec boutons à enfoncement tactile.",
+    "de": "Prägnante 2px-Konturen, harte Schatten ohne Weichzeichner, kräftiges Sonnengelb & Signalmint sowie taktile Klick-Mechanik."
+  },
+  "description": {
+    "en": "A bold, joyful creator-commerce and design-event aesthetic inspired by Gumroad and Swiss poster typography—replacing hazy blur shadows with unblurred ink borders, stark contrast, and immediate visual punch.",
+    "zh-CN": "受 Gumroad 与瑞士海报排版启发的高辨识度潮流风格：彻底抛弃朦胧弥散阴影，用纯黑 2px 硬框线、大色块撞色与机械按键位移制造强烈记忆点。",
+    "zh-TW": "受 Gumroad 與瑞士海報排版啟發的高辨識度潮流風格：徹底拋棄朦朧彌散陰影，用純黑 2px 硬框線、大色塊撞色與機械按鍵位移製造強烈記憶點。",
+    "ja": "Gumroad やスイス・ポスタータイポグラフィに着想を得たポップで力強いデザイン標準。ぼかし影を排し、2pxの太線と鮮やかなカラーブロック、押し込めるハードシャドウで際立つ個性を生みます。",
+    "ko": "Gumroad와 스위스 포스터 타이포그래피에서 영감을 받은 강렬하고 경쾌한 스타일입니다. 흐릿한 그림자 대신 2px 실선, 원색 컬러 블록, 눌리는 하드 섀도로 뚜렷한 개성을 구현합니다.",
+    "es": "Estética vibrante para plataformas de creadores y eventos de diseño inspirada en el cartelismo suizo, con bordes nítidos de 2px y bloques cromáticos de alto contraste.",
+    "fr": "Esthétique audacieuse pour plateformes de créateurs et événements design inspirée de l'affiche suisse, avec bordures franches de 2px et aplats contrastés.",
+    "de": "Markante Creator- und Event-Ästhetik inspiriert von Gumroad und Schweizer Plakattypografie – mit harten 2px-Konturen, klaren Farbblöcken und unverwechselbarem Punch."
+  },
+  "category": "creative-showcase",
+  "colorScheme": "light",
+  "palette": [
+    { "name": "Archival Cream", "hex": "#FFFDF7" },
+    { "name": "Sunburst Yellow", "hex": "#FFD43B" },
+    { "name": "Signal Mint", "hex": "#2EE59D" },
+    { "name": "Stark Ink", "hex": "#111111" }
+  ],
+  "typography": {
+    "display": "Space Grotesk / Inter",
+    "body": "Inter",
+    "mono": "JetBrains Mono"
+  },
+  "tags": ["neo-brutalist", "pop", "hard-shadow", "creator", "light"],
+  "bestFor": {
+    "en": [
+      "Indie Creator Marketplaces",
+      "Design Conferences & Hackathons",
+      "Interactive Tool & Asset Drops",
+      "Playful Developer & Community Sites"
+    ],
+    "zh-CN": [
+      "独立创作者数字商品市集",
+      "设计大会、黑客松与潮流活动官网",
+      "字体、图标与合成器插件发布页",
+      "高记忆点社区与年轻向产品站"
+    ],
+    "zh-TW": [
+      "獨立創作者數位商品市集",
+      "設計大會、黑客松與潮流活動官網",
+      "字體、圖示與合成器外掛發表頁",
+      "高記憶點社群與年輕向產品站"
+    ],
+    "ja": [
+      "個人クリエイター向けマーケットプレイス",
+      "デザインカンファレンス・ハッカソン公式サイト",
+      "デジタルアセット・フォント・プラグイン配布ページ",
+      "ポップで記憶に残るコミュニティサイト"
+    ],
+    "ko": [
+      "인디 크리에이터 디지털 마켓플레이스",
+      "디자인 콘퍼런스 및 해커톤 공식 사이트",
+      "디지털 에셋·아이콘·신스 킷 드롭 페이지",
+      "개성 강한 커뮤니티·개발자 이벤트 사이트"
+    ],
+    "es": [
+      "Tiendas para creadores independientes",
+      "Conferencias de diseño y hackathones",
+      "Lanzamientos de kits y recursos digitales",
+      "Sitios creativos de alto contraste"
+    ],
+    "fr": [
+      "Boutiques de créateurs indépendants",
+      "Conférences design et hackathons",
+      "Sorties de packs graphiques et outils",
+      "Sites communautaires à fort contraste"
+    ],
+    "de": [
+      "Marktplätze für Indie-Creator",
+      "Design-Konferenzen & Hackathons",
+      "Digitale Asset- & Tool-Launches",
+      "Ausdrucksstarke Community-Websites"
+    ]
+  },
+  "verifiedWith": ["Claude", "Gemini", "GPT"],
+  "author": {
+    "name": "Design Codex Core",
+    "github": "Megumin-Quince"
+  }
+}

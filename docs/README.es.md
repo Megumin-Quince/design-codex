@@ -39,7 +39,13 @@ Design Codex resuelve esto con una arquitectura de doble superficie:
 
 | Slug | Nombre | Categoría | Modo |
 | :--- | :--- | :--- | :--- |
+| `liquid-glass` | Cristal líquido espacial | `product-app` | `light` |
+| `prism-kinetic` | Showcase cinético cromático | `creative-showcase` | `dark` |
 | `hardware-minimal` | Narrativa minimalista de hardware | `hardware` | `light` |
+| `editorial-atelier` | Sitio oficial editorial de marca | `brand-editorial` | `light` |
+| `ai-canvas-product` | Página de producto y espacio IA | `product-app` | `light` |
+| `obsidian-flagship` | Sitio insignia noir de lujo | `brand-editorial` | `dark` |
+| `neo-brutalist` | Pop neobrutalista suizo | `creative-showcase` | `light` |
 | `corporate-trust` | Confianza empresarial moderna | `enterprise` | `light` |
 | `dark-precision-saas` | SaaS oscuro de precisión para devs | `developer-saas` | `dark` |
 

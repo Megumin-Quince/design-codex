@@ -39,7 +39,13 @@ Design Codex löst dieses Problem mit einer Dual-Surface-Architektur:
 
 | Slug | Name | Kategorie | Modus |
 | :--- | :--- | :--- | :--- |
+| `liquid-glass` | Räumliches Liquid Glass | `product-app` | `light` |
+| `prism-kinetic` | Chromatischer Kinetik-Showcase | `creative-showcase` | `dark` |
 | `hardware-minimal` | Flaggschiff-Hardware-Narrativ | `hardware` | `light` |
+| `editorial-atelier` | Editorial-Marken-Flaggschiff | `brand-editorial` | `light` |
+| `ai-canvas-product` | Moderne KI- & Produktseite | `product-app` | `light` |
+| `obsidian-flagship` | Noir-Luxus-Flaggschiff | `brand-editorial` | `dark` |
+| `neo-brutalist` | Schweizer Neo-Brutalismus Pop | `creative-showcase` | `light` |
 | `corporate-trust` | Modernes Enterprise-Vertrauen | `enterprise` | `light` |
 | `dark-precision-saas` | Präzises Dark-Developer-SaaS | `developer-saas` | `dark` |
 

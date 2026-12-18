@@ -1,0 +1,103 @@
+{
+  "slug": "editorial-atelier",
+  "version": "1.0.0",
+  "name": {
+    "en": "Editorial Brand Flagship",
+    "zh-CN": "典雅杂志感品牌官网",
+    "zh-TW": "典雅雜誌感品牌官網",
+    "ja": "エディトリアル・ブランド公式",
+    "ko": "에디토리얼 브랜드 플래그십",
+    "es": "Sitio oficial editorial de marca",
+    "fr": "Site officiel éditorial de marque",
+    "de": "Editorial-Marken-Flaggschiff"
+  },
+  "tagline": {
+    "en": "Warm archival paper tones, serif display authority, Roman-numeral chapter indices, and crisp 1px architectural grid hairlines for brand websites.",
+    "zh-CN": "温润美术馆纸张底色、高对比衬线大字、罗马数字章节索引与 1px 建筑格线，专为高品质品牌官网打造。",
+    "zh-TW": "溫潤美術館紙張底色、高對比襯線大字、羅馬數字章節索引與 1px 建築格線，專為高品質品牌官網打造。",
+    "ja": "温かみのあるアーカイブ紙の質感、セリフ体の格調、ローマ数字の章立て、1pxの建築的罫線で構成されたブランド公式サイト標準。",
+    "ko": "따뜻한 아카이브 페이퍼 톤, 세리프 디스플레이 타이포그래피, 로마 숫자 챕터 인덱스, 1px 건축 그리드로 완성한 브랜드 공식 사이트.",
+    "es": "Tonos de papel cálido de archivo, autoridad tipográfica serif, índices romanos y retículas arquitectónicas de 1px para sitios de marca.",
+    "fr": "Tons papier d'archives chaleureux, titres serif affirmés, chapitres en chiffres romains et grilles architecturales à filets 1px.",
+    "de": "Warme Archivpapier-Töne, autoritative Serif-Typografie, römische Kapitelindizes und feine 1px-Architekturraster für Markenwebsites."
+  },
+  "description": {
+    "en": "A calm print-editorial official website specification inspired by independent ateliers, architectural practices, and cultural design houses—substituting noisy card shadows with disciplined 1px hairlines and tactile typography.",
+    "zh-CN": "灵感源自独立设计工坊、建筑事务所与文化品牌官网的纸媒叙事规范：以克制的 1px 建筑分割线和舒展衬线字体替代生硬阴影与商业 SaaS 按钮。",
+    "zh-TW": "靈感源自獨立設計工坊、建築事務所與文化品牌官網的紙媒敘事規範：以克制的 1px 建築分割線和舒展襯線字體替代生硬陰影與商業 SaaS 按鈕。",
+    "ja": "独立系アトリエ、建築設計事務所、デザインメゾンの公式サイトに倣った印刷物のような静謐な設計標準。過剰なドロップシャドウを排し、1pxの罫線と端正なセリフ体で品格を伝えます。",
+    "ko": "독립 아틀리에와 건축 스튜디오, 문화적 디자인 하우스 공식 웹사이트에서 영감을 받은 인쇄 매거진 스타일 표준입니다. 무거운 그림자 대신 절제된 1px 헤어라인과 세리프 타이포그래피를 활용합니다.",
+    "es": "Especificación de sitio oficial inspirada en ateliers independientes, estudios de arquitectura y casas de diseño, reemplazando sombras pesadas por filetes de 1px y tipografía editorial.",
+    "fr": "Spécification de site officiel inspirée des ateliers indépendants et maisons de design, remplaçant les ombres par des filets architecturaux de 1px et une typographie de revue.",
+    "de": "Ruhige Print-Editorial-Spezifikation für unabhängige Ateliers, Architekturbüros und Designhäuser mit präzisen 1px-Haarlinien statt schwerer Kartenschatten."
+  },
+  "category": "brand-editorial",
+  "colorScheme": "light",
+  "palette": [
+    { "name": "Alabaster Paper", "hex": "#F7F3EC" },
+    { "name": "Raw Linen", "hex": "#ECE6DA" },
+    { "name": "Espresso Ink", "hex": "#191715" },
+    { "name": "Terracotta Bronze", "hex": "#9A4A2B" }
+  ],
+  "typography": {
+    "display": "Playfair Display / Songti SC",
+    "body": "Inter",
+    "mono": "JetBrains Mono"
+  },
+  "tags": ["editorial", "brand-site", "serif", "atelier", "light"],
+  "bestFor": {
+    "en": [
+      "Architecture & Interior Studios",
+      "Botanical, Skincare & Lifestyle Brands",
+      "Cultural Museums & Design Houses",
+      "Hospitality & Monograph Websites"
+    ],
+    "zh-CN": [
+      "建筑与空间设计事务所官网",
+      "植物护肤、香氛与生活方式品牌",
+      "美术馆、出版机构与独立设计工坊",
+      "精品酒店与品牌画册型官网"
+    ],
+    "zh-TW": [
+      "建築與空間設計事務所官網",
+      "植物護膚、香氛與生活風格品牌",
+      "美術館、出版機構與獨立設計工坊",
+      "精品酒店與品牌畫冊型官網"
+    ],
+    "ja": [
+      "建築・インテリアデザイン事務所",
+      "ボタニカル・スキンケア・ライフスタイルブランド",
+      "美術館・出版社・デザインメゾン",
+      "ブティックホテル・ブランド公式サイト"
+    ],
+    "ko": [
+      "건축 및 인테리어 스튜디오 공식 사이트",
+      "보태니컬·스킨케어·라이프스타일 브랜드",
+      "미술관·출판사·디자인 하우스",
+      "부티크 호텔 및 브랜드 모노그래프 사이트"
+    ],
+    "es": [
+      "Estudios de arquitectura e interiorismo",
+      "Marcas botánicas y de estilo de vida",
+      "Museos culturales y casas de diseño",
+      "Hoteles boutique y sitios monográficos"
+    ],
+    "fr": [
+      "Agences d'architecture et d'intérieur",
+      "Maisons botaniques, soin et art de vivre",
+      "Musées, éditeurs et maisons de design",
+      "Hôtels de caractère et sites monographiques"
+    ],
+    "de": [
+      "Architektur- & Innenarchitekturbüros",
+      "Botanik-, Pflege- & Lifestyle-Marken",
+      "Kulturinstitutionen & Designhäuser",
+      "Boutique-Hotels & Markenmonografien"
+    ]
+  },
+  "verifiedWith": ["Claude", "Gemini", "GPT"],
+  "author": {
+    "name": "Design Codex Core",
+    "github": "Megumin-Quince"
+  }
+}

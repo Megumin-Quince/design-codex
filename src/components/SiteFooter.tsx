@@ -16,7 +16,7 @@ export function SiteFooter({ styleSlugs }: { styleSlugs: string[] }) {
   return (
     <footer className="mt-auto border-t border-neutral-200 bg-white">
       <div className="mx-auto max-w-6xl px-4 py-10 sm:px-6">
-        <div className="grid grid-cols-1 gap-8 sm:grid-cols-3">
+        <div className="grid grid-cols-1 gap-8 sm:grid-cols-4">
           <div className="sm:col-span-1">
             <p className="text-sm font-semibold text-neutral-950">
               {SITE_CONFIG.name}
@@ -27,11 +27,11 @@ export function SiteFooter({ styleSlugs }: { styleSlugs: string[] }) {
             <p className="mt-3 text-xs text-neutral-500">{t.footer.license}</p>
           </div>
 
-          <div>
+          <div className="sm:col-span-2">
             <p className="text-xs font-semibold uppercase tracking-wider text-neutral-500">
               {t.footer.endpoints}
             </p>
-            <ul className="mt-3 space-y-2 text-xs text-neutral-600">
+            <ul className="mt-3 grid grid-cols-1 gap-x-6 gap-y-2 text-xs text-neutral-600 sm:grid-cols-2">
               <li>
                 <a
                   href="/llms.txt"
