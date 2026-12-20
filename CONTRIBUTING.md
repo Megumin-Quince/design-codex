@@ -12,6 +12,7 @@ Design Codex follows a **Curated Open Source** model: every submission is review
 2. **Single Source of Truth**: Your interactive demo must consume the exact CSS custom properties defined in `content/styles/<slug>/tokens.css`.
 3. **LLM-First Precision**: Write `DESIGN.md` with concrete pixel/rem scales, contrast rules, section blueprints, and explicit `Strict Anti-Patterns` so AI coding agents do not fall back to generic template habits.
 4. **Progressive Internationalization**: English (`en`) is the required default fallback for style metadata and demos. All UI chrome lives in `src/i18n/messages/<locale>.json`, and every registered language has a matching README listed in `src/i18n/locales.json`.
+5. **Visual Conciseness — Zero AI Subtitle Bloat**: Never stack redundant eyebrows and explanatory small-text subtitles under self-evident headings, gallery cards, or component cards. Let live visuals, interactive controls, and crisp primary titles speak for themselves; keep verbose descriptions strictly in `meta.json` for SEO and `/llms.txt`.
 
 ---
 

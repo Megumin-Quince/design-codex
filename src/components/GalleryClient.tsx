@@ -139,17 +139,14 @@ export function GalleryClient({ styles }: { styles: StyleRecord[] }) {
   return (
     <div className="mx-auto max-w-6xl px-4 pb-20 pt-8 sm:px-6 sm:pt-10">
       {/* Compact Single-Fold Editorial Hero */}
-      <section className="flex flex-col gap-4 border-b border-neutral-200/80 pb-7 lg:flex-row lg:items-end lg:justify-between">
+      <section className="flex flex-col gap-4 border-b border-neutral-200/80 pb-6 lg:flex-row lg:items-center lg:justify-between">
         <div className="max-w-2xl">
           <h1 className="text-balance text-2xl font-semibold tracking-tight text-neutral-950 sm:text-3xl">
             {t.hero.title}
           </h1>
-          <p className="mt-2 text-sm leading-relaxed text-neutral-600">
-            {t.hero.subtitle}
-          </p>
         </div>
 
-        <div className="flex shrink-0 flex-col items-start gap-2 lg:items-end">
+        <div className="flex shrink-0 items-start lg:items-end">
           <a
             href="/llms.txt"
             target="_blank"
@@ -159,7 +156,6 @@ export function GalleryClient({ styles }: { styles: StyleRecord[] }) {
             <FileText className="h-3.5 w-3.5 text-neutral-500" aria-hidden="true" />
             <span>{t.hero.secondaryCta}</span>
           </a>
-          <p className="text-[11px] text-neutral-500">{t.hero.aiReadyNote}</p>
         </div>
       </section>
 
@@ -341,7 +337,6 @@ export function GalleryClient({ styles }: { styles: StyleRecord[] }) {
             {filteredStyles.map((style) => {
               const isCopied = copiedSlug === style.meta.slug;
               const styleName = pickLocalized(style.meta.name, locale);
-              const styleTagline = pickLocalized(style.meta.tagline, locale);
 
               return (
                 <article
@@ -356,7 +351,7 @@ export function GalleryClient({ styles }: { styles: StyleRecord[] }) {
                       <StyleThumbnail meta={style.meta} />
                     </div>
 
-                    <div className="p-4">
+                    <div className="px-4 py-3.5">
                       <div className="flex items-baseline justify-between gap-3">
                         <h2 className="truncate text-[15px] font-semibold tracking-tight text-neutral-950 group-hover:underline">
                           {styleName}
@@ -365,9 +360,6 @@ export function GalleryClient({ styles }: { styles: StyleRecord[] }) {
                           {t.categories[style.meta.category]}
                         </span>
                       </div>
-                      <p className="mt-1 line-clamp-1 text-xs text-neutral-500">
-                        {styleTagline}
-                      </p>
                     </div>
                   </LocalizedLink>
 

@@ -305,22 +305,6 @@ export default function PrismKineticDemo({ lang = "en" }: { lang?: Locale }) {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
           {/* Left Kinetic Typography & Controls */}
           <div className="lg:col-span-6">
-            <p
-              className="pk-hero-item"
-              style={{
-                fontFamily: "var(--font-mono)",
-                fontSize: "0.75rem",
-                fontWeight: 600,
-                letterSpacing: "0.1em",
-                color: activeShader.primary,
-                marginBottom: "0.85rem",
-                opacity: introReady ? 1 : 0,
-                transform: introReady ? "translate3d(0, 0, 0)" : "translate3d(0, 14px, 0)",
-                transition: "opacity 560ms var(--ease-kinetic), transform 560ms var(--ease-kinetic)",
-              }}
-            >
-              {t.eyebrow}
-            </p>
             <h1
               className="pk-hero-item"
               style={{
@@ -329,7 +313,7 @@ export default function PrismKineticDemo({ lang = "en" }: { lang?: Locale }) {
                 fontWeight: 700,
                 letterSpacing: "var(--tracking-kinetic)",
                 lineHeight: "var(--leading-display)",
-                marginBottom: "1.25rem",
+                marginBottom: "1.75rem",
                 opacity: introReady ? 1 : 0,
                 transform: introReady ? "translate3d(0, 0, 0)" : "translate3d(0, 20px, 0)",
                 transition:
@@ -338,22 +322,6 @@ export default function PrismKineticDemo({ lang = "en" }: { lang?: Locale }) {
             >
               {t.headline}
             </h1>
-            <p
-              className="pk-hero-item"
-              style={{
-                fontSize: "var(--text-body-lg)",
-                color: "var(--color-text-muted)",
-                lineHeight: "var(--leading-body)",
-                maxWidth: "48ch",
-                marginBottom: "1.75rem",
-                opacity: introReady ? 1 : 0,
-                transform: introReady ? "translate3d(0, 0, 0)" : "translate3d(0, 20px, 0)",
-                transition:
-                  "opacity 620ms var(--ease-kinetic) 150ms, transform 620ms var(--ease-kinetic) 150ms",
-              }}
-            >
-              {t.subtitle}
-            </p>
 
             {/* Shader Mode Switcher */}
             <div
@@ -710,32 +678,16 @@ export default function PrismKineticDemo({ lang = "en" }: { lang?: Locale }) {
       >
         <Reveal>
           <div className="max-w-2xl mb-8">
-            <p
-              style={{
-                fontFamily: "var(--font-mono)",
-                fontSize: "0.75rem",
-                fontWeight: 600,
-                letterSpacing: "0.1em",
-                color: "var(--color-volt)",
-                marginBottom: "0.45rem",
-              }}
-            >
-              {t.synthEyebrow}
-            </p>
             <h2
               style={{
                 fontFamily: "var(--font-display)",
                 fontSize: "var(--text-section)",
                 fontWeight: 700,
                 letterSpacing: "var(--tracking-kinetic)",
-                marginBottom: "0.6rem",
               }}
             >
               {t.synthTitle}
             </h2>
-            <p style={{ color: "var(--color-text-muted)", lineHeight: "var(--leading-body)" }}>
-              {t.synthSubtitle}
-            </p>
           </div>
         </Reveal>
 
@@ -952,18 +904,6 @@ export default function PrismKineticDemo({ lang = "en" }: { lang?: Locale }) {
       >
         <Reveal>
           <div className="mb-8">
-            <p
-              style={{
-                fontFamily: "var(--font-mono)",
-                fontSize: "0.75rem",
-                fontWeight: 600,
-                letterSpacing: "0.1em",
-                color: "var(--color-accent)",
-                marginBottom: "0.45rem",
-              }}
-            >
-              {t.reelEyebrow}
-            </p>
             <h2
               style={{
                 fontFamily: "var(--font-display)",
@@ -1208,32 +1148,16 @@ export default function PrismKineticDemo({ lang = "en" }: { lang?: Locale }) {
         <Reveal>
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
             <div className="max-w-xl">
-              <p
-                style={{
-                  fontFamily: "var(--font-mono)",
-                  fontSize: "0.75rem",
-                  fontWeight: 600,
-                  letterSpacing: "0.1em",
-                  color: "var(--color-coral)",
-                  marginBottom: "0.45rem",
-                }}
-              >
-                {t.pipelineEyebrow}
-              </p>
               <h2
                 style={{
                   fontFamily: "var(--font-display)",
                   fontSize: "var(--text-section)",
                   fontWeight: 700,
                   letterSpacing: "var(--tracking-kinetic)",
-                  marginBottom: "0.5rem",
                 }}
               >
                 {t.pipelineTitle}
               </h2>
-              <p style={{ color: "var(--color-text-muted)", lineHeight: "var(--leading-body)" }}>
-                {t.pipelineSubtitle}
-              </p>
             </div>
 
             <div
@@ -1363,32 +1287,16 @@ export default function PrismKineticDemo({ lang = "en" }: { lang?: Locale }) {
       >
         <Reveal>
           <div className="max-w-2xl mb-8">
-            <p
-              style={{
-                fontFamily: "var(--font-mono)",
-                fontSize: "0.75rem",
-                fontWeight: 600,
-                letterSpacing: "0.1em",
-                color: "var(--color-amber)",
-                marginBottom: "0.45rem",
-              }}
-            >
-              {t.scopeEyebrow}
-            </p>
             <h2
               style={{
                 fontFamily: "var(--font-display)",
                 fontSize: "var(--text-section)",
                 fontWeight: 700,
                 letterSpacing: "var(--tracking-kinetic)",
-                marginBottom: "0.5rem",
               }}
             >
               {t.scopeTitle}
             </h2>
-            <p style={{ color: "var(--color-text-muted)", lineHeight: "var(--leading-body)" }}>
-              {t.scopeSubtitle}
-            </p>
           </div>
         </Reveal>
 
@@ -1644,14 +1552,10 @@ export default function PrismKineticDemo({ lang = "en" }: { lang?: Locale }) {
                   fontWeight: 700,
                   letterSpacing: "-0.03em",
                   lineHeight: 1.05,
-                  marginBottom: "0.6rem",
                 }}
               >
                 {t.closingTitle}
               </h2>
-              <p className="text-sm sm:text-base font-medium opacity-85">
-                {t.closingDesc}
-              </p>
             </div>
             <a
               href="#stage"

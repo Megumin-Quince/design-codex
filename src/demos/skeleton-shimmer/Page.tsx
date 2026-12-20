@@ -295,35 +295,9 @@ export default function SkeletonShimmerDemo({ lang = "en" }: { lang?: Locale }) 
           padding: 0 1rem;
         }
         .skk-hero {
-          padding: 2.75rem 0 2.25rem;
-          display: flex;
-          flex-direction: column;
-          gap: 0.75rem;
+          padding: 1.75rem 0 1.25rem;
           border-bottom: 1px solid var(--color-border, #e2e8f0);
-          margin-bottom: 2rem;
-        }
-        .skk-eyebrow-row {
-          display: flex;
-          flex-wrap: wrap;
-          align-items: center;
-          gap: 0.6rem;
-        }
-        .skk-eyebrow {
-          font-family: var(--font-mono, ui-monospace, monospace);
-          font-size: 0.72rem;
-          font-weight: 600;
-          letter-spacing: 0.1em;
-          color: var(--color-accent, #2563eb);
-        }
-        .skk-cls-pill {
-          font-family: var(--font-mono, ui-monospace, monospace);
-          font-size: 0.6875rem;
-          font-weight: 600;
-          color: #047857;
-          background: #ecfdf5;
-          border: 1px solid #a7f3d0;
-          padding: 0.15rem 0.55rem;
-          border-radius: 9999px;
+          margin-bottom: 1.5rem;
         }
         .skk-hero h1 {
           margin: 0;
@@ -332,13 +306,6 @@ export default function SkeletonShimmerDemo({ lang = "en" }: { lang?: Locale }) 
           letter-spacing: -0.03em;
           line-height: 1.08;
           font-weight: 700;
-        }
-        .skk-hero p {
-          margin: 0;
-          max-width: 64ch;
-          color: var(--color-text-muted, #475569);
-          line-height: 1.6;
-          font-size: 0.96875rem;
         }
         .skk-gallery {
           display: grid;
@@ -363,7 +330,7 @@ export default function SkeletonShimmerDemo({ lang = "en" }: { lang?: Locale }) 
         }
         .skk-section-title-group {
           display: flex;
-          align-items: flex-start;
+          align-items: center;
           gap: 0.75rem;
           min-width: 0;
         }
@@ -383,11 +350,6 @@ export default function SkeletonShimmerDemo({ lang = "en" }: { lang?: Locale }) 
           font-size: 0.98rem;
           font-weight: 650;
           letter-spacing: -0.015em;
-        }
-        .skk-section-sub {
-          margin: 0.15rem 0 0;
-          font-size: 0.8125rem;
-          color: var(--color-text-muted, #475569);
         }
         .skk-copy-btn {
           display: inline-flex;
@@ -862,14 +824,6 @@ export default function SkeletonShimmerDemo({ lang = "en" }: { lang?: Locale }) 
           text-align: center;
         }
 
-        .skk-footer {
-          margin-top: 2rem;
-          text-align: center;
-          font-family: var(--font-mono, monospace);
-          font-size: 0.72rem;
-          color: var(--color-text-subtle, #64748b);
-        }
-
         @media (max-width: 780px) {
           .skk-editorial-grid { grid-template-columns: 1fr; }
           .skk-shelf { grid-template-columns: 1fr; }
@@ -969,12 +923,7 @@ export default function SkeletonShimmerDemo({ lang = "en" }: { lang?: Locale }) 
 
       <main className="skk-container">
         <div className="skk-hero">
-          <div className="skk-eyebrow-row">
-            <span className="skk-eyebrow">{copy.eyebrow}</span>
-            <span className="skk-cls-pill">{copy.zeroClsTag}</span>
-          </div>
           <h1>{copy.title}</h1>
-          <p>{copy.subtitle}</p>
         </div>
 
         <div className="skk-gallery">
@@ -983,10 +932,7 @@ export default function SkeletonShimmerDemo({ lang = "en" }: { lang?: Locale }) 
             <div className="skk-section-head">
               <div className="skk-section-title-group">
                 <span className="skk-index">{copy.patterns.editorial.index}</span>
-                <div>
-                  <h2 className="skk-section-title">{copy.patterns.editorial.title}</h2>
-                  <p className="skk-section-sub">{copy.patterns.editorial.subtitle}</p>
-                </div>
+                <h2 className="skk-section-title">{copy.patterns.editorial.title}</h2>
               </div>
               {renderCopyBtn("editorial", copy.patterns.editorial.title)}
             </div>
@@ -1054,10 +1000,7 @@ export default function SkeletonShimmerDemo({ lang = "en" }: { lang?: Locale }) 
             <div className="skk-section-head">
               <div className="skk-section-title-group">
                 <span className="skk-index">{copy.patterns.ecommerce.index}</span>
-                <div>
-                  <h2 className="skk-section-title">{copy.patterns.ecommerce.title}</h2>
-                  <p className="skk-section-sub">{copy.patterns.ecommerce.subtitle}</p>
-                </div>
+                <h2 className="skk-section-title">{copy.patterns.ecommerce.title}</h2>
               </div>
               {renderCopyBtn("ecommerce", copy.patterns.ecommerce.title)}
             </div>
@@ -1152,10 +1095,7 @@ export default function SkeletonShimmerDemo({ lang = "en" }: { lang?: Locale }) 
             <div className="skk-section-head">
               <div className="skk-section-title-group">
                 <span className="skk-index">{copy.patterns.table.index}</span>
-                <div>
-                  <h2 className="skk-section-title">{copy.patterns.table.title}</h2>
-                  <p className="skk-section-sub">{copy.patterns.table.subtitle}</p>
-                </div>
+                <h2 className="skk-section-title">{copy.patterns.table.title}</h2>
               </div>
               {renderCopyBtn("table", copy.patterns.table.title)}
             </div>
@@ -1321,10 +1261,7 @@ export default function SkeletonShimmerDemo({ lang = "en" }: { lang?: Locale }) 
             <div className="skk-section-head">
               <div className="skk-section-title-group">
                 <span className="skk-index">{copy.patterns.aiChat.index}</span>
-                <div>
-                  <h2 className="skk-section-title">{copy.patterns.aiChat.title}</h2>
-                  <p className="skk-section-sub">{copy.patterns.aiChat.subtitle}</p>
-                </div>
+                <h2 className="skk-section-title">{copy.patterns.aiChat.title}</h2>
               </div>
               {renderCopyBtn("aiChat", copy.patterns.aiChat.title)}
             </div>
@@ -1428,10 +1365,7 @@ export default function SkeletonShimmerDemo({ lang = "en" }: { lang?: Locale }) 
             <div className="skk-section-head">
               <div className="skk-section-title-group">
                 <span className="skk-index">{copy.patterns.glassProfile.index}</span>
-                <div>
-                  <h2 className="skk-section-title">{copy.patterns.glassProfile.title}</h2>
-                  <p className="skk-section-sub">{copy.patterns.glassProfile.subtitle}</p>
-                </div>
+                <h2 className="skk-section-title">{copy.patterns.glassProfile.title}</h2>
               </div>
               {renderCopyBtn("glassProfile", copy.patterns.glassProfile.title)}
             </div>
@@ -1521,8 +1455,6 @@ export default function SkeletonShimmerDemo({ lang = "en" }: { lang?: Locale }) 
             </div>
           </section>
         </div>
-
-        <p className="skk-footer">{copy.footerNote}</p>
       </main>
     </div>
   );

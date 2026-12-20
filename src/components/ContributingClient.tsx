@@ -26,16 +26,10 @@ export function ContributingClient() {
         {t.contributing.backHome}
       </LocalizedLink>
 
-      <div className="mt-6 border-b border-neutral-200 pb-8">
-        <p className="text-xs font-semibold tracking-wider text-neutral-500">
-          {t.contributing.eyebrow}
-        </p>
-        <h1 className="mt-2 text-3xl font-semibold tracking-tight text-neutral-950 sm:text-4xl">
+      <div className="mt-6 border-b border-neutral-200 pb-6">
+        <h1 className="text-3xl font-semibold tracking-tight text-neutral-950 sm:text-4xl">
           {t.contributing.title}
         </h1>
-        <p className="mt-3 text-sm leading-relaxed text-neutral-600 sm:text-base">
-          {t.contributing.subtitle}
-        </p>
       </div>
 
       <div className="mt-8 space-y-8">
@@ -55,9 +49,6 @@ export function ContributingClient() {
               {t.contributing.anatomyTitle}
             </h2>
           </div>
-          <p className="mt-1.5 text-sm text-neutral-600">
-            {t.contributing.anatomyDesc}
-          </p>
           <pre className="codex-code mt-4 overflow-x-auto rounded-xl p-4 text-xs leading-relaxed">
             <code>{DIRECTORY_TREE}</code>
           </pre>
@@ -101,9 +92,6 @@ npm run build      # Verify static pre-rendering & TypeScript`}</code>
           <h2 className="text-base font-semibold text-neutral-950">
             {t.contributing.aiProtocolTitle}
           </h2>
-          <p className="mt-1.5 text-sm text-neutral-600">
-            {t.contributing.aiProtocolDesc}
-          </p>
           <div className="mt-4 grid grid-cols-1 gap-3 sm:grid-cols-3">
             <a
               href="/llms.txt"

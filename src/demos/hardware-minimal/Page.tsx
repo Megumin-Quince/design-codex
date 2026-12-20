@@ -386,22 +386,6 @@ export default function HardwareMinimalDemo({ lang = "en" }: { lang?: Locale }) 
           margin: "0 auto",
         }}
       >
-        <p
-          className="hm-hero-item"
-          style={{
-            fontSize: "0.8125rem",
-            fontWeight: 600,
-            letterSpacing: "0.08em",
-            color: "var(--color-text-muted)",
-            marginBottom: "0.85rem",
-            opacity: introReady ? 1 : 0,
-            transform: introReady ? "translate3d(0, 0, 0)" : "translate3d(0, 14px, 0)",
-            transition: "opacity 600ms var(--ease-out-expo), transform 600ms var(--ease-out-expo)",
-          }}
-        >
-          {t.eyebrow}
-        </p>
-
         <h1
           className="hm-hero-item"
           style={{
@@ -411,7 +395,7 @@ export default function HardwareMinimalDemo({ lang = "en" }: { lang?: Locale }) 
             letterSpacing: "var(--tracking-display)",
             lineHeight: "var(--leading-display)",
             maxWidth: "15ch",
-            margin: "0 auto 1.25rem",
+            margin: "0 auto 1.75rem",
             opacity: introReady ? 1 : 0,
             transform: introReady ? "translate3d(0, 0, 0)" : "translate3d(0, 20px, 0)",
             transition:
@@ -420,23 +404,6 @@ export default function HardwareMinimalDemo({ lang = "en" }: { lang?: Locale }) 
         >
           {t.headline}
         </h1>
-
-        <p
-          className="hm-hero-item"
-          style={{
-            fontSize: "var(--text-body-lg)",
-            lineHeight: "var(--leading-body)",
-            color: "var(--color-text-muted)",
-            maxWidth: "54ch",
-            margin: "0 auto 2rem",
-            opacity: introReady ? 1 : 0,
-            transform: introReady ? "translate3d(0, 0, 0)" : "translate3d(0, 20px, 0)",
-            transition:
-              "opacity 650ms var(--ease-out-expo) 170ms, transform 650ms var(--ease-out-expo) 170ms",
-          }}
-        >
-          {t.subtitle}
-        </p>
 
         <div
           className="hm-hero-item flex flex-wrap items-center justify-center gap-5 mb-9"
@@ -846,17 +813,6 @@ export default function HardwareMinimalDemo({ lang = "en" }: { lang?: Locale }) 
             {/* Header + Chapter Pills */}
             <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-5 mb-6">
               <div className="max-w-xl">
-                <p
-                  style={{
-                    fontSize: "0.75rem",
-                    fontWeight: 600,
-                    letterSpacing: "0.08em",
-                    color: "var(--color-accent)",
-                    marginBottom: "0.4rem",
-                  }}
-                >
-                  {t.explodeEyebrow}
-                </p>
                 <h2
                   style={{
                     fontFamily: "var(--font-display)",
@@ -864,20 +820,10 @@ export default function HardwareMinimalDemo({ lang = "en" }: { lang?: Locale }) 
                     fontWeight: 600,
                     letterSpacing: "var(--tracking-headline)",
                     lineHeight: 1.08,
-                    marginBottom: "0.5rem",
                   }}
                 >
                   {t.explodeTitle}
                 </h2>
-                <p
-                  style={{
-                    fontSize: "0.9375rem",
-                    color: "var(--color-text-muted)",
-                    lineHeight: "var(--leading-body)",
-                  }}
-                >
-                  {t.explodeSubtitle}
-                </p>
               </div>
 
               {/* Scroll Axis Progress Readout */}
@@ -1268,17 +1214,11 @@ export default function HardwareMinimalDemo({ lang = "en" }: { lang?: Locale }) 
                       fontWeight: 600,
                       letterSpacing: "var(--tracking-headline)",
                       lineHeight: 1.15,
-                      marginBottom: "0.35rem",
+                      marginBottom: "0.85rem",
                     }}
                   >
                     {activeChapter.title}
                   </h3>
-                  <p
-                    className="text-sm font-medium mb-4"
-                    style={{ color: "var(--color-accent)" }}
-                  >
-                    {activeChapter.subtitle}
-                  </p>
                   <p
                     style={{
                       color: "var(--color-text-muted)",
@@ -1347,17 +1287,6 @@ export default function HardwareMinimalDemo({ lang = "en" }: { lang?: Locale }) 
       >
         <Reveal>
           <div className="max-w-2xl mb-8">
-            <p
-              style={{
-                fontSize: "0.8125rem",
-                fontWeight: 600,
-                letterSpacing: "0.06em",
-                color: "var(--color-accent)",
-                marginBottom: "0.5rem",
-              }}
-            >
-              {t.ancEyebrow}
-            </p>
             <h2
               style={{
                 fontFamily: "var(--font-display)",
@@ -1365,19 +1294,10 @@ export default function HardwareMinimalDemo({ lang = "en" }: { lang?: Locale }) 
                 fontWeight: 600,
                 letterSpacing: "var(--tracking-headline)",
                 lineHeight: 1.08,
-                marginBottom: "0.75rem",
               }}
             >
               {t.ancTitle}
             </h2>
-            <p
-              style={{
-                color: "var(--color-text-muted)",
-                lineHeight: "var(--leading-body)",
-              }}
-            >
-              {t.ancSubtitle}
-            </p>
           </div>
         </Reveal>
 
@@ -1634,17 +1554,6 @@ export default function HardwareMinimalDemo({ lang = "en" }: { lang?: Locale }) 
         >
           <Reveal>
             <div className="mb-10 max-w-2xl">
-              <p
-                style={{
-                  fontSize: "0.8125rem",
-                  fontWeight: 600,
-                  letterSpacing: "0.06em",
-                  color: "var(--color-accent)",
-                  marginBottom: "0.5rem",
-                }}
-              >
-                {t.bentoEyebrow}
-              </p>
               <h2
                 style={{
                   fontFamily: "var(--font-display)",
@@ -1761,17 +1670,6 @@ export default function HardwareMinimalDemo({ lang = "en" }: { lang?: Locale }) 
         >
           <Reveal>
             <div className="max-w-2xl mb-10">
-              <p
-                style={{
-                  fontSize: "0.8125rem",
-                  fontWeight: 600,
-                  letterSpacing: "0.08em",
-                  color: "#60A5FA",
-                  marginBottom: "0.5rem",
-                }}
-              >
-                {t.curveEyebrow}
-              </p>
               <h2
                 style={{
                   fontFamily: "var(--font-display)",
@@ -1779,14 +1677,10 @@ export default function HardwareMinimalDemo({ lang = "en" }: { lang?: Locale }) 
                   fontWeight: 600,
                   letterSpacing: "var(--tracking-headline)",
                   lineHeight: 1.08,
-                  marginBottom: "0.75rem",
                 }}
               >
                 {t.curveTitle}
               </h2>
-              <p style={{ color: "#A1A1AA", lineHeight: "var(--leading-body)" }}>
-                {t.curveSubtitle}
-              </p>
             </div>
           </Reveal>
 
@@ -2039,17 +1933,6 @@ export default function HardwareMinimalDemo({ lang = "en" }: { lang?: Locale }) 
       >
         <Reveal>
           <div className="mb-10 max-w-2xl">
-            <p
-              style={{
-                fontSize: "0.8125rem",
-                fontWeight: 600,
-                letterSpacing: "0.06em",
-                color: "var(--color-accent)",
-                marginBottom: "0.5rem",
-              }}
-            >
-              {t.compareEyebrow}
-            </p>
             <h2
               style={{
                 fontFamily: "var(--font-display)",
@@ -2186,17 +2069,6 @@ export default function HardwareMinimalDemo({ lang = "en" }: { lang?: Locale }) 
         >
           <Reveal>
             <div className="max-w-2xl mb-10">
-              <p
-                style={{
-                  fontSize: "0.8125rem",
-                  fontWeight: 600,
-                  letterSpacing: "0.06em",
-                  color: "var(--color-accent)",
-                  marginBottom: "0.5rem",
-                }}
-              >
-                {t.orderEyebrow}
-              </p>
               <h2
                 style={{
                   fontFamily: "var(--font-display)",
@@ -2204,19 +2076,10 @@ export default function HardwareMinimalDemo({ lang = "en" }: { lang?: Locale }) 
                   fontWeight: 600,
                   letterSpacing: "var(--tracking-headline)",
                   lineHeight: 1.08,
-                  marginBottom: "0.75rem",
                 }}
               >
                 {t.orderTitle}
               </h2>
-              <p
-                style={{
-                  color: "var(--color-text-muted)",
-                  lineHeight: "var(--leading-body)",
-                }}
-              >
-                {t.orderSubtitle}
-              </p>
             </div>
           </Reveal>
 

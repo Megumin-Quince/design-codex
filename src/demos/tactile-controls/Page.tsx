@@ -389,18 +389,9 @@ export default function TactileControlsDemo({ lang = "en" }: { lang?: Locale }) 
           padding: 0 1rem;
         }
         .tck-hero {
-          padding: 2.75rem 0 2.1rem;
-          display: grid;
-          gap: 0.7rem;
+          padding: 1.75rem 0 1.25rem;
           border-bottom: 1px solid var(--color-border, #e4e4df);
-          margin-bottom: 1.75rem;
-        }
-        .tck-eyebrow {
-          font-family: var(--font-mono, monospace);
-          font-size: 0.72rem;
-          font-weight: 600;
-          letter-spacing: 0.1em;
-          color: var(--color-accent, #0066ff);
+          margin-bottom: 1.4rem;
         }
         .tck-hero h1 {
           margin: 0;
@@ -409,13 +400,6 @@ export default function TactileControlsDemo({ lang = "en" }: { lang?: Locale }) 
           letter-spacing: -0.03em;
           line-height: 1.08;
           font-weight: 700;
-        }
-        .tck-hero p {
-          margin: 0;
-          max-width: 66ch;
-          color: var(--color-text-muted, #52525b);
-          line-height: 1.6;
-          font-size: 0.96875rem;
         }
 
         .tck-grid {
@@ -437,14 +421,14 @@ export default function TactileControlsDemo({ lang = "en" }: { lang?: Locale }) 
           border-bottom: 1px solid var(--color-border, #e4e4df);
           display: flex;
           flex-wrap: wrap;
-          align-items: flex-start;
+          align-items: center;
           justify-content: space-between;
           gap: 0.65rem;
           background: #fafaf7;
         }
         .tck-head-left {
           display: flex;
-          align-items: flex-start;
+          align-items: center;
           gap: 0.65rem;
           min-width: 0;
           flex: 1;
@@ -465,12 +449,6 @@ export default function TactileControlsDemo({ lang = "en" }: { lang?: Locale }) 
           font-size: 0.96rem;
           font-weight: 700;
           letter-spacing: -0.015em;
-        }
-        .tck-card-sub {
-          margin: 0.2rem 0 0;
-          font-size: 0.79rem;
-          line-height: 1.45;
-          color: var(--color-text-muted, #52525b);
         }
         .tck-copy-btn {
           display: inline-flex;
@@ -882,14 +860,6 @@ export default function TactileControlsDemo({ lang = "en" }: { lang?: Locale }) 
         }
         .tck-holo-btn:hover .tck-holo-arrow { transform: translateX(4px); }
 
-        .tck-footer {
-          margin-top: 2rem;
-          text-align: center;
-          font-family: var(--font-mono, monospace);
-          font-size: 0.72rem;
-          color: var(--color-text-subtle, #71717a);
-        }
-
         @media (max-width: 820px) {
           .tck-grid { grid-template-columns: 1fr; }
         }
@@ -934,9 +904,7 @@ export default function TactileControlsDemo({ lang = "en" }: { lang?: Locale }) 
 
       <main className="tck-container">
         <div className="tck-hero">
-          <span className="tck-eyebrow">{copy.eyebrow}</span>
           <h1>{copy.title}</h1>
-          <p>{copy.subtitle}</p>
         </div>
 
         <div className="tck-grid">
@@ -945,10 +913,7 @@ export default function TactileControlsDemo({ lang = "en" }: { lang?: Locale }) 
             <div className="tck-card-head">
               <div className="tck-head-left">
                 <span className="tck-index">{copy.controls.asyncSubmit.index}</span>
-                <div>
-                  <h2 className="tck-card-title">{copy.controls.asyncSubmit.title}</h2>
-                  <p className="tck-card-sub">{copy.controls.asyncSubmit.subtitle}</p>
-                </div>
+                <h2 className="tck-card-title">{copy.controls.asyncSubmit.title}</h2>
               </div>
               {renderCopyBtn("asyncSubmit", copy.controls.asyncSubmit.title)}
             </div>
@@ -975,7 +940,6 @@ export default function TactileControlsDemo({ lang = "en" }: { lang?: Locale }) 
               </button>
             </div>
             <div className="tck-stage-foot">
-              <span>{copy.controls.asyncSubmit.hint}</span>
               <span className="tck-spec">{copy.controls.asyncSubmit.spec}</span>
             </div>
           </article>
@@ -985,10 +949,7 @@ export default function TactileControlsDemo({ lang = "en" }: { lang?: Locale }) 
             <div className="tck-card-head">
               <div className="tck-head-left">
                 <span className="tck-index">{copy.controls.liquidGlass.index}</span>
-                <div>
-                  <h2 className="tck-card-title">{copy.controls.liquidGlass.title}</h2>
-                  <p className="tck-card-sub">{copy.controls.liquidGlass.subtitle}</p>
-                </div>
+                <h2 className="tck-card-title">{copy.controls.liquidGlass.title}</h2>
               </div>
               {renderCopyBtn("liquidGlass", copy.controls.liquidGlass.title)}
             </div>
@@ -1066,10 +1027,7 @@ export default function TactileControlsDemo({ lang = "en" }: { lang?: Locale }) 
             <div className="tck-card-head">
               <div className="tck-head-left">
                 <span className="tck-index">{copy.controls.copyMorph.index}</span>
-                <div>
-                  <h2 className="tck-card-title">{copy.controls.copyMorph.title}</h2>
-                  <p className="tck-card-sub">{copy.controls.copyMorph.subtitle}</p>
-                </div>
+                <h2 className="tck-card-title">{copy.controls.copyMorph.title}</h2>
               </div>
               {renderCopyBtn("copyMorph", copy.controls.copyMorph.title)}
             </div>
@@ -1109,7 +1067,6 @@ export default function TactileControlsDemo({ lang = "en" }: { lang?: Locale }) 
               </div>
             </div>
             <div className="tck-stage-foot">
-              <span>{copy.controls.copyMorph.hint}</span>
               <span className="tck-spec">{copy.controls.copyMorph.spec}</span>
             </div>
           </article>
@@ -1119,10 +1076,7 @@ export default function TactileControlsDemo({ lang = "en" }: { lang?: Locale }) 
             <div className="tck-card-head">
               <div className="tck-head-left">
                 <span className="tck-index">{copy.controls.pressHold.index}</span>
-                <div>
-                  <h2 className="tck-card-title">{copy.controls.pressHold.title}</h2>
-                  <p className="tck-card-sub">{copy.controls.pressHold.subtitle}</p>
-                </div>
+                <h2 className="tck-card-title">{copy.controls.pressHold.title}</h2>
               </div>
               {renderCopyBtn("pressHold", copy.controls.pressHold.title)}
             </div>
@@ -1189,7 +1143,6 @@ export default function TactileControlsDemo({ lang = "en" }: { lang?: Locale }) 
               ) : null}
             </div>
             <div className="tck-stage-foot">
-              <span>{copy.controls.pressHold.hint}</span>
               <span className="tck-spec">{copy.controls.pressHold.spec}</span>
             </div>
           </article>
@@ -1199,10 +1152,7 @@ export default function TactileControlsDemo({ lang = "en" }: { lang?: Locale }) 
             <div className="tck-card-head">
               <div className="tck-head-left">
                 <span className="tck-index">{copy.controls.keycap.index}</span>
-                <div>
-                  <h2 className="tck-card-title">{copy.controls.keycap.title}</h2>
-                  <p className="tck-card-sub">{copy.controls.keycap.subtitle}</p>
-                </div>
+                <h2 className="tck-card-title">{copy.controls.keycap.title}</h2>
               </div>
               {renderCopyBtn("keycap", copy.controls.keycap.title)}
             </div>
@@ -1238,12 +1188,9 @@ export default function TactileControlsDemo({ lang = "en" }: { lang?: Locale }) 
               </div>
             </div>
             <div className="tck-stage-foot">
-              <span>
-                {copy.controls.keycap.hint} ·{" "}
-                <strong style={{ fontFamily: "var(--font-mono, monospace)", fontVariantNumeric: "tabular-nums" }}>
-                  {keycapPresses} {copy.controls.keycap.pressesLabel}
-                </strong>
-              </span>
+              <strong style={{ fontFamily: "var(--font-mono, monospace)", fontVariantNumeric: "tabular-nums" }}>
+                {keycapPresses} {copy.controls.keycap.pressesLabel}
+              </strong>
               <span className="tck-spec">{copy.controls.keycap.spec}</span>
             </div>
           </article>
@@ -1253,10 +1200,7 @@ export default function TactileControlsDemo({ lang = "en" }: { lang?: Locale }) 
             <div className="tck-card-head">
               <div className="tck-head-left">
                 <span className="tck-index">{copy.controls.holoCta.index}</span>
-                <div>
-                  <h2 className="tck-card-title">{copy.controls.holoCta.title}</h2>
-                  <p className="tck-card-sub">{copy.controls.holoCta.subtitle}</p>
-                </div>
+                <h2 className="tck-card-title">{copy.controls.holoCta.title}</h2>
               </div>
               {renderCopyBtn("holoCta", copy.controls.holoCta.title)}
             </div>
@@ -1308,13 +1252,10 @@ export default function TactileControlsDemo({ lang = "en" }: { lang?: Locale }) 
               </div>
             </div>
             <div className="tck-stage-foot">
-              <span>{copy.controls.holoCta.hint}</span>
               <span className="tck-spec">{copy.controls.holoCta.spec}</span>
             </div>
           </article>
         </div>
-
-        <p className="tck-footer">{copy.footerNote}</p>
       </main>
     </div>
   );

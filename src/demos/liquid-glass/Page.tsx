@@ -425,22 +425,6 @@ export default function LiquidGlassDemo({ lang = "en" }: { lang?: Locale }) {
       >
         {/* Hero */}
         <section className="text-center max-w-3xl mx-auto">
-          <p
-            className="lg-hero-item"
-            style={{
-              fontFamily: "var(--font-mono)",
-              fontSize: "0.75rem",
-              fontWeight: 600,
-              letterSpacing: "0.08em",
-              color: "var(--color-accent)",
-              marginBottom: "0.85rem",
-              opacity: introReady ? 1 : 0,
-              transform: introReady ? "translate3d(0, 0, 0)" : "translate3d(0, 14px, 0)",
-              transition: "opacity 560ms var(--ease-liquid), transform 560ms var(--ease-liquid)",
-            }}
-          >
-            {t.eyebrow}
-          </p>
           <h1
             className="lg-hero-item text-balance"
             style={{
@@ -449,7 +433,7 @@ export default function LiquidGlassDemo({ lang = "en" }: { lang?: Locale }) {
               fontWeight: 600,
               letterSpacing: "var(--tracking-display)",
               lineHeight: "var(--leading-display)",
-              marginBottom: "1.1rem",
+              marginBottom: "1.75rem",
               opacity: introReady ? 1 : 0,
               transform: introReady ? "translate3d(0, 0, 0)" : "translate3d(0, 18px, 0)",
               transition:
@@ -458,26 +442,10 @@ export default function LiquidGlassDemo({ lang = "en" }: { lang?: Locale }) {
           >
             {t.headline}
           </h1>
-          <p
-            className="lg-hero-item"
-            style={{
-              fontSize: "var(--text-body-lg)",
-              color: "var(--color-text-muted)",
-              lineHeight: "var(--leading-body)",
-              maxWidth: "56ch",
-              margin: "0 auto 1.75rem",
-              opacity: introReady ? 1 : 0,
-              transform: introReady ? "translate3d(0, 0, 0)" : "translate3d(0, 18px, 0)",
-              transition:
-                "opacity 620ms var(--ease-liquid) 150ms, transform 620ms var(--ease-liquid) 150ms",
-            }}
-          >
-            {t.subtitle}
-          </p>
 
           {/* Ambient Scene Switcher with Viscous Sliding Glass Pill Thumb */}
           <div
-            className="lg-hero-item inline-flex flex-col sm:flex-row items-center gap-2.5 p-2"
+            className="lg-hero-item inline-flex w-full sm:w-auto flex-col sm:flex-row items-center gap-2.5 p-2"
             role="group"
             aria-label={t.sceneLabel}
             style={{
@@ -502,6 +470,7 @@ export default function LiquidGlassDemo({ lang = "en" }: { lang?: Locale }) {
             </span>
 
             <div
+              className="w-full sm:w-auto"
               style={{
                 position: "relative",
                 display: "grid",
@@ -509,7 +478,7 @@ export default function LiquidGlassDemo({ lang = "en" }: { lang?: Locale }) {
                 padding: "4px",
                 borderRadius: "var(--radius-pill)",
                 backgroundColor: "var(--color-surface-recessed)",
-                minWidth: "min(340px, 82vw)",
+                minWidth: "min(310px, 84vw)",
               }}
             >
               {/* Viscous Sliding Thumb */}
@@ -547,7 +516,7 @@ export default function LiquidGlassDemo({ lang = "en" }: { lang?: Locale }) {
                     type="button"
                     onClick={() => handleSceneChange(id)}
                     aria-pressed={active}
-                    className="relative z-10 cursor-pointer inline-flex items-center justify-center gap-1.5 px-2.5 py-1.5 text-xs font-semibold whitespace-nowrap"
+                    className="relative z-10 cursor-pointer inline-flex items-center justify-center gap-1 sm:gap-1.5 px-2 py-1.5 text-[11px] sm:text-xs font-semibold whitespace-nowrap"
                     style={{
                       color: active ? "var(--color-text)" : "var(--color-text-muted)",
                     }}
@@ -1115,18 +1084,6 @@ export default function LiquidGlassDemo({ lang = "en" }: { lang?: Locale }) {
         <section id="dock" style={{ paddingTop: "var(--space-section)" }}>
           <Reveal>
             <div className="text-center max-w-2xl mx-auto mb-8">
-              <p
-                style={{
-                  fontFamily: "var(--font-mono)",
-                  fontSize: "0.75rem",
-                  fontWeight: 600,
-                  letterSpacing: "0.08em",
-                  color: "var(--color-accent)",
-                  marginBottom: "0.45rem",
-                }}
-              >
-                {t.dockEyebrow}
-              </p>
               <h2
                 style={{
                   fontFamily: "var(--font-display)",
@@ -1134,14 +1091,10 @@ export default function LiquidGlassDemo({ lang = "en" }: { lang?: Locale }) {
                   fontWeight: 600,
                   letterSpacing: "-0.025em",
                   lineHeight: 1.12,
-                  marginBottom: "0.6rem",
                 }}
               >
                 {t.dockTitle}
               </h2>
-              <p style={{ color: "var(--color-text-muted)", lineHeight: "var(--leading-body)" }}>
-                {t.dockSubtitle}
-              </p>
             </div>
           </Reveal>
 
@@ -1381,18 +1334,7 @@ export default function LiquidGlassDemo({ lang = "en" }: { lang?: Locale }) {
         <section style={{ paddingTop: "var(--space-section)" }}>
           <Reveal>
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
-              <div className="lg:col-span-5 space-y-4">
-                <p
-                  style={{
-                    fontFamily: "var(--font-mono)",
-                    fontSize: "0.75rem",
-                    fontWeight: 600,
-                    letterSpacing: "0.08em",
-                    color: "var(--color-accent)",
-                  }}
-                >
-                  {t.notifEyebrow}
-                </p>
+              <div className="lg:col-span-5 space-y-5">
                 <h2
                   style={{
                     fontFamily: "var(--font-display)",
@@ -1404,9 +1346,6 @@ export default function LiquidGlassDemo({ lang = "en" }: { lang?: Locale }) {
                 >
                   {t.notifTitle}
                 </h2>
-                <p style={{ color: "var(--color-text-muted)", lineHeight: "var(--leading-body)" }}>
-                  {t.notifSubtitle}
-                </p>
                 <button
                   type="button"
                   onClick={() => setStackExpanded((s) => !s)}
@@ -1531,18 +1470,6 @@ export default function LiquidGlassDemo({ lang = "en" }: { lang?: Locale }) {
               <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
                 <div className="lg:col-span-5 space-y-5">
                   <div>
-                    <p
-                      style={{
-                        fontFamily: "var(--font-mono)",
-                        fontSize: "0.75rem",
-                        fontWeight: 600,
-                        letterSpacing: "0.08em",
-                        color: "var(--color-accent)",
-                        marginBottom: "0.45rem",
-                      }}
-                    >
-                      {t.geomEyebrow}
-                    </p>
                     <h2
                       style={{
                         fontFamily: "var(--font-display)",
@@ -1550,20 +1477,10 @@ export default function LiquidGlassDemo({ lang = "en" }: { lang?: Locale }) {
                         fontWeight: 600,
                         letterSpacing: "-0.025em",
                         lineHeight: 1.12,
-                        marginBottom: "0.6rem",
                       }}
                     >
                       {t.geomTitle}
                     </h2>
-                    <p
-                      className="text-sm"
-                      style={{
-                        color: "var(--color-text-muted)",
-                        lineHeight: "var(--leading-body)",
-                      }}
-                    >
-                      {t.geomSubtitle}
-                    </p>
                   </div>
 
                   {/* Viscous Padding Preset Selector */}
@@ -1738,18 +1655,6 @@ export default function LiquidGlassDemo({ lang = "en" }: { lang?: Locale }) {
         <section id="architecture" style={{ paddingTop: "var(--space-section)" }}>
           <Reveal>
             <div className="mb-8 max-w-2xl">
-              <p
-                style={{
-                  fontFamily: "var(--font-mono)",
-                  fontSize: "0.75rem",
-                  fontWeight: 600,
-                  letterSpacing: "0.08em",
-                  color: "var(--color-accent)",
-                  marginBottom: "0.4rem",
-                }}
-              >
-                {t.bentoEyebrow}
-              </p>
               <h2
                 style={{
                   fontFamily: "var(--font-display)",
@@ -1842,18 +1747,6 @@ export default function LiquidGlassDemo({ lang = "en" }: { lang?: Locale }) {
             >
               <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-5 mb-6">
                 <div className="max-w-xl">
-                  <p
-                    style={{
-                      fontFamily: "var(--font-mono)",
-                      fontSize: "0.75rem",
-                      fontWeight: 600,
-                      letterSpacing: "0.08em",
-                      color: "var(--color-accent)",
-                      marginBottom: "0.4rem",
-                    }}
-                  >
-                    {t.sdkEyebrow}
-                  </p>
                   <h2
                     style={{
                       fontFamily: "var(--font-display)",
@@ -1861,14 +1754,10 @@ export default function LiquidGlassDemo({ lang = "en" }: { lang?: Locale }) {
                       fontWeight: 600,
                       letterSpacing: "-0.025em",
                       lineHeight: 1.12,
-                      marginBottom: "0.5rem",
                     }}
                   >
                     {t.sdkTitle}
                   </h2>
-                  <p className="text-sm" style={{ color: "var(--color-text-muted)" }}>
-                    {t.sdkSubtitle}
-                  </p>
                 </div>
 
                 {/* Viscous Sliding SDK Tabs */}
@@ -2014,20 +1903,11 @@ export default function LiquidGlassDemo({ lang = "en" }: { lang?: Locale }) {
                   fontSize: "var(--text-section)",
                   fontWeight: 600,
                   letterSpacing: "-0.025em",
-                  marginBottom: "0.75rem",
+                  marginBottom: "1.5rem",
                 }}
               >
                 {t.closingTitle}
               </h2>
-              <p
-                className="mx-auto mb-6 max-w-xl"
-                style={{
-                  color: "var(--color-text-muted)",
-                  lineHeight: "var(--leading-body)",
-                }}
-              >
-                {t.closingDesc}
-              </p>
               <a
                 href="#control-deck"
                 className="inline-flex items-center gap-2 font-semibold text-sm"

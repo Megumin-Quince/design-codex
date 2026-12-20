@@ -511,20 +511,6 @@ export default function NeoBrutalistDemo({ lang = "en" }: { lang?: Locale }) {
               transform: heroReady ? "translate3d(0,0,0)" : "translate3d(0,14px,0)",
             }}
           >
-            <span
-              className="inline-block px-3.5 py-1.5 text-xs font-bold mb-5"
-              style={{
-                fontFamily: "var(--font-mono)",
-                backgroundColor: "var(--color-mint)",
-                color: "#111111",
-                border: "2px solid var(--color-border)",
-                borderRadius: "var(--radius-pill)",
-                boxShadow: "var(--shadow-hard-sm)",
-              }}
-            >
-              {t.sticker}
-            </span>
-
             <h1
               style={{
                 fontFamily: "var(--font-display)",
@@ -532,23 +518,11 @@ export default function NeoBrutalistDemo({ lang = "en" }: { lang?: Locale }) {
                 fontWeight: 700,
                 letterSpacing: "var(--tracking-poster)",
                 lineHeight: "var(--leading-display)",
-                marginBottom: "1.25rem",
+                marginBottom: "1.75rem",
               }}
             >
               {t.headline}
             </h1>
-
-            <p
-              className="mb-7"
-              style={{
-                fontSize: "var(--text-body-lg)",
-                color: "var(--color-text-muted)",
-                lineHeight: "var(--leading-body)",
-                maxWidth: "48ch",
-              }}
-            >
-              {t.subtitle}
-            </p>
 
             <div className="flex flex-wrap items-center gap-3.5 mb-7">
               <a
@@ -916,14 +890,7 @@ export default function NeoBrutalistDemo({ lang = "en" }: { lang?: Locale }) {
           <Reveal>
             <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-9">
               <div className="max-w-2xl">
-                <p
-                  className="text-xs font-bold uppercase tracking-wider mb-2"
-                  style={{ fontFamily: "var(--font-mono)" }}
-                >
-                  {t.catalogEyebrow}
-                </p>
                 <h2
-                  className="mb-2.5"
                   style={{
                     fontFamily: "var(--font-display)",
                     fontSize: "var(--text-section)",
@@ -934,12 +901,6 @@ export default function NeoBrutalistDemo({ lang = "en" }: { lang?: Locale }) {
                 >
                   {t.catalogTitle}
                 </h2>
-                <p
-                  className="text-sm sm:text-base font-medium"
-                  style={{ color: "var(--color-text-muted)" }}
-                >
-                  {t.catalogSubtitle}
-                </p>
               </div>
 
               <div
@@ -1076,12 +1037,6 @@ export default function NeoBrutalistDemo({ lang = "en" }: { lang?: Locale }) {
         }}
       >
         <Reveal>
-          <p
-            className="text-xs font-bold uppercase tracking-wider mb-2"
-            style={{ fontFamily: "var(--font-mono)" }}
-          >
-            {t.bentoEyebrow}
-          </p>
           <h2
             className="mb-8 max-w-2xl"
             style={{
@@ -1183,14 +1138,7 @@ export default function NeoBrutalistDemo({ lang = "en" }: { lang?: Locale }) {
           <Reveal>
             <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-8">
               <div className="max-w-2xl">
-                <p
-                  className="text-xs font-bold uppercase tracking-wider mb-2"
-                  style={{ fontFamily: "var(--font-mono)" }}
-                >
-                  {t.feeEyebrow}
-                </p>
                 <h2
-                  className="mb-2.5"
                   style={{
                     fontFamily: "var(--font-display)",
                     fontSize: "var(--text-section)",
@@ -1201,12 +1149,6 @@ export default function NeoBrutalistDemo({ lang = "en" }: { lang?: Locale }) {
                 >
                   {t.feeTitle}
                 </h2>
-                <p
-                  className="text-sm sm:text-base font-medium"
-                  style={{ color: "var(--color-text-muted)" }}
-                >
-                  {t.feeSubtitle}
-                </p>
               </div>
 
               <div>
@@ -1424,12 +1366,6 @@ export default function NeoBrutalistDemo({ lang = "en" }: { lang?: Locale }) {
         }}
       >
         <Reveal>
-          <p
-            className="text-xs font-bold uppercase tracking-wider mb-2"
-            style={{ fontFamily: "var(--font-mono)" }}
-          >
-            {t.quotesEyebrow}
-          </p>
           <h2
             className="mb-8 max-w-2xl"
             style={{
@@ -1513,12 +1449,6 @@ export default function NeoBrutalistDemo({ lang = "en" }: { lang?: Locale }) {
         <div id="faq">
           <Reveal>
             <div className="mb-6">
-              <p
-                className="text-xs font-bold uppercase tracking-wider mb-2"
-                style={{ fontFamily: "var(--font-mono)" }}
-              >
-                {t.faqEyebrow}
-              </p>
               <h3
                 style={{
                   fontFamily: "var(--font-display)",
@@ -1608,21 +1538,7 @@ export default function NeoBrutalistDemo({ lang = "en" }: { lang?: Locale }) {
           className="flex flex-col lg:flex-row items-start lg:items-center justify-between gap-8"
         >
           <div className="max-w-2xl">
-            <span
-              className="inline-block px-3 py-1 text-[11px] font-bold mb-4"
-              style={{
-                fontFamily: "var(--font-mono)",
-                backgroundColor: "#FFFFFF",
-                color: "#111111",
-                border: "2px solid #111111",
-                borderRadius: "var(--radius-pill)",
-                boxShadow: "var(--shadow-hard-sm)",
-              }}
-            >
-              {t.closingSticker}
-            </span>
             <h2
-              className="mb-3"
               style={{
                 fontFamily: "var(--font-display)",
                 fontSize: "clamp(1.75rem, 3.6vw, 2.85rem)",
@@ -1634,9 +1550,6 @@ export default function NeoBrutalistDemo({ lang = "en" }: { lang?: Locale }) {
             >
               {t.closingTitle}
             </h2>
-            <p className="text-base font-semibold" style={{ color: "#111111" }}>
-              {t.closingDesc}
-            </p>
           </div>
 
           <div className="flex flex-wrap items-center gap-3.5 shrink-0">

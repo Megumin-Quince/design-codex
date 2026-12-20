@@ -60,7 +60,6 @@ export function StyleWorkbench({
 
   const { meta, designMd, tokensCss, snippetHtml, tokenGroups } = style;
   const styleName = pickLocalized(meta.name, locale);
-  const styleDescription = pickLocalized(meta.description, locale);
   const bestForItems = pickLocalized(meta.bestFor, locale);
   const specPath = `/specs/${meta.slug}`;
   const previewSrc = `/preview/${meta.slug}?lang=${encodeURIComponent(locale)}`;
@@ -139,9 +138,6 @@ export function StyleWorkbench({
           <h1 className="mt-3 text-2xl font-semibold tracking-tight text-neutral-950 sm:text-3xl">
             {styleName}
           </h1>
-          <p className="mt-2 text-sm leading-relaxed text-neutral-600">
-            {styleDescription}
-          </p>
         </div>
 
         {/* Prompt Copy Controls */}
@@ -350,12 +346,6 @@ export function StyleWorkbench({
                   </button>
                 </div>
 
-                <span className="hidden lg:inline font-mono text-[11px] text-neutral-500">
-                  {formatMessage(t.workbench.previewControls.isolatedNote, {
-                    slug: meta.slug,
-                  })}
-                </span>
-
                 <div className="flex items-center gap-2">
                   <button
                     type="button"
@@ -491,9 +481,6 @@ export function StyleWorkbench({
                   <h2 className="text-sm font-semibold text-neutral-950">
                     {t.workbench.tokensTab.tableTitle}
                   </h2>
-                  <span className="text-xs text-neutral-500">
-                    {t.workbench.tokensTab.clickToCopy}
-                  </span>
                 </div>
 
                 <div className="mt-5 space-y-6">
@@ -594,9 +581,6 @@ export function StyleWorkbench({
                 <h2 className="text-sm font-semibold text-neutral-950">
                   {t.workbench.snippetTab.agentUsageTitle}
                 </h2>
-                <p className="mt-1 text-xs text-neutral-600">
-                  {t.workbench.snippetTab.agentUsageDesc}
-                </p>
 
                 <div className="mt-4 grid grid-cols-1 gap-4 md:grid-cols-2">
                   <div className="rounded-xl border border-neutral-200 bg-neutral-50 p-4">

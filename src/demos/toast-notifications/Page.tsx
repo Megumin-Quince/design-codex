@@ -416,18 +416,9 @@ export default function ToastNotificationsDemo({ lang = "en" }: { lang?: Locale 
           padding: 0 1rem;
         }
         .tnk-hero {
-          padding: 2.75rem 0 2rem;
-          display: grid;
-          gap: 0.7rem;
+          padding: 1.75rem 0 1.25rem;
           border-bottom: 1px solid var(--color-border, #e2e8f0);
-          margin-bottom: 1.75rem;
-        }
-        .tnk-eyebrow {
-          font-family: var(--font-mono, ui-monospace, monospace);
-          font-size: 0.72rem;
-          font-weight: 600;
-          letter-spacing: 0.1em;
-          color: var(--color-info, #2563eb);
+          margin-bottom: 1.4rem;
         }
         .tnk-hero h1 {
           margin: 0;
@@ -436,13 +427,6 @@ export default function ToastNotificationsDemo({ lang = "en" }: { lang?: Locale 
           letter-spacing: -0.03em;
           line-height: 1.08;
           font-weight: 700;
-        }
-        .tnk-hero p {
-          margin: 0;
-          max-width: 66ch;
-          color: var(--color-text-muted, #475569);
-          line-height: 1.6;
-          font-size: 0.96875rem;
         }
         .tnk-card {
           background: var(--color-surface, #ffffff);
@@ -463,7 +447,7 @@ export default function ToastNotificationsDemo({ lang = "en" }: { lang?: Locale 
         }
         .tnk-title-group {
           display: flex;
-          align-items: flex-start;
+          align-items: center;
           gap: 0.75rem;
           min-width: 0;
         }
@@ -483,11 +467,6 @@ export default function ToastNotificationsDemo({ lang = "en" }: { lang?: Locale 
           font-size: 1rem;
           font-weight: 650;
           letter-spacing: -0.015em;
-        }
-        .tnk-card-sub {
-          margin: 0.15rem 0 0;
-          font-size: 0.8125rem;
-          color: var(--color-text-muted, #475569);
         }
         .tnk-copy-btn {
           display: inline-flex;
@@ -952,14 +931,6 @@ export default function ToastNotificationsDemo({ lang = "en" }: { lang?: Locale 
           font-weight: 600;
           cursor: pointer;
         }
-        .tnk-footer {
-          margin-top: 2rem;
-          text-align: center;
-          font-family: var(--font-mono, monospace);
-          font-size: 0.72rem;
-          color: var(--color-text-subtle, #64748b);
-        }
-
         @media (max-width: 820px) {
           .tnk-badges-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
         }
@@ -977,9 +948,7 @@ export default function ToastNotificationsDemo({ lang = "en" }: { lang?: Locale 
 
       <main className="tnk-container">
         <header className="tnk-hero">
-          <span className="tnk-eyebrow">{copy.eyebrow}</span>
           <h1>{copy.title}</h1>
-          <p>{copy.subtitle}</p>
         </header>
 
         {/* Interactive Live Toast Playground */}
@@ -987,10 +956,7 @@ export default function ToastNotificationsDemo({ lang = "en" }: { lang?: Locale 
           <div className="tnk-card-head">
             <div className="tnk-title-group">
               <span className="tnk-index">LIVE</span>
-              <div>
-                <h2 className="tnk-card-title">{copy.playgroundTitle}</h2>
-                <p className="tnk-card-sub">{copy.playgroundSubtitle}</p>
-              </div>
+              <h2 className="tnk-card-title">{copy.playgroundTitle}</h2>
             </div>
             {renderCopyBtn("playground", `${copy.playgroundTitle} (${copy.grammars[grammar]})`)}
           </div>
@@ -1168,10 +1134,7 @@ export default function ToastNotificationsDemo({ lang = "en" }: { lang?: Locale 
             <div className="tnk-card-head">
               <div className="tnk-title-group">
                 <span className="tnk-index">{copy.gallery.banners.index}</span>
-                <div>
-                  <h2 className="tnk-card-title">{copy.gallery.banners.title}</h2>
-                  <p className="tnk-card-sub">{copy.gallery.banners.subtitle}</p>
-                </div>
+                <h2 className="tnk-card-title">{copy.gallery.banners.title}</h2>
               </div>
               <div style={{ display: "flex", gap: "0.5rem", flexWrap: "wrap" }}>
                 {dismissedBanners.length > 0 ? (
@@ -1228,10 +1191,7 @@ export default function ToastNotificationsDemo({ lang = "en" }: { lang?: Locale 
             <div className="tnk-card-head">
               <div className="tnk-title-group">
                 <span className="tnk-index">{copy.gallery.badges.index}</span>
-                <div>
-                  <h2 className="tnk-card-title">{copy.gallery.badges.title}</h2>
-                  <p className="tnk-card-sub">{copy.gallery.badges.subtitle}</p>
-                </div>
+                <h2 className="tnk-card-title">{copy.gallery.badges.title}</h2>
               </div>
               {renderCopyBtn("badges", copy.gallery.badges.title)}
             </div>
@@ -1268,10 +1228,7 @@ export default function ToastNotificationsDemo({ lang = "en" }: { lang?: Locale 
             <div className="tnk-card-head">
               <div className="tnk-title-group">
                 <span className="tnk-index">{copy.gallery.emptyState.index}</span>
-                <div>
-                  <h2 className="tnk-card-title">{copy.gallery.emptyState.title}</h2>
-                  <p className="tnk-card-sub">{copy.gallery.emptyState.subtitle}</p>
-                </div>
+                <h2 className="tnk-card-title">{copy.gallery.emptyState.title}</h2>
               </div>
               {renderCopyBtn("emptyState", copy.gallery.emptyState.title)}
             </div>
@@ -1331,8 +1288,6 @@ export default function ToastNotificationsDemo({ lang = "en" }: { lang?: Locale 
             </div>
           </section>
         </div>
-
-        <p className="tnk-footer">{copy.footerNote}</p>
       </main>
     </div>
   );

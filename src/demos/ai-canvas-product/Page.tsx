@@ -426,21 +426,6 @@ export default function AiCanvasProductDemo({ lang = "en" }: { lang?: Locale }) 
         }}
       >
         <div className="text-center max-w-3xl mx-auto">
-          <p
-            className="ac-hero-stagger"
-            style={{
-              fontFamily: "var(--font-mono)",
-              fontSize: "0.75rem",
-              fontWeight: 600,
-              letterSpacing: "0.08em",
-              color: "var(--color-accent-dark)",
-              marginBottom: "0.75rem",
-              opacity: heroReady ? 1 : 0,
-              transform: heroReady ? "translate3d(0,0,0)" : "translate3d(0,10px,0)",
-            }}
-          >
-            {t.eyebrow}
-          </p>
           <h1
             className="text-balance ac-hero-stagger"
             style={{
@@ -448,7 +433,7 @@ export default function AiCanvasProductDemo({ lang = "en" }: { lang?: Locale }) 
               fontWeight: 600,
               letterSpacing: "var(--tracking-display)",
               lineHeight: "var(--leading-display)",
-              marginBottom: "1rem",
+              marginBottom: "1.75rem",
               opacity: heroReady ? 1 : 0,
               transform: heroReady ? "translate3d(0,0,0)" : "translate3d(0,14px,0)",
               transitionDelay: "80ms",
@@ -456,21 +441,6 @@ export default function AiCanvasProductDemo({ lang = "en" }: { lang?: Locale }) 
           >
             {t.headline}
           </h1>
-          <p
-            className="ac-hero-stagger"
-            style={{
-              fontSize: "var(--text-body-lg)",
-              color: "var(--color-text-muted)",
-              lineHeight: "var(--leading-body)",
-              maxWidth: "54ch",
-              margin: "0 auto 1.75rem",
-              opacity: heroReady ? 1 : 0,
-              transform: heroReady ? "translate3d(0,0,0)" : "translate3d(0,14px,0)",
-              transitionDelay: "150ms",
-            }}
-          >
-            {t.subtitle}
-          </p>
 
           <div
             className="ac-hero-stagger flex flex-wrap items-center justify-center gap-3 mb-10"
@@ -853,19 +823,6 @@ export default function AiCanvasProductDemo({ lang = "en" }: { lang?: Locale }) 
       >
         <Reveal>
           <div style={{ maxWidth: "var(--container-max)", margin: "0 auto" }}>
-            <p
-              className="mb-5 text-center"
-              style={{
-                fontFamily: "var(--font-mono)",
-                fontSize: "0.75rem",
-                fontWeight: 600,
-                letterSpacing: "0.08em",
-                color: "var(--color-accent-dark)",
-              }}
-            >
-              {t.metricsEyebrow}
-            </p>
-
             <dl className="grid grid-cols-2 lg:grid-cols-4 gap-4 mb-8">
               {t.metrics.map((m) => (
                 <div
@@ -934,17 +891,6 @@ export default function AiCanvasProductDemo({ lang = "en" }: { lang?: Locale }) 
         <Reveal>
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-8">
             <div className="max-w-xl">
-              <p
-                style={{
-                  fontFamily: "var(--font-mono)",
-                  fontSize: "0.75rem",
-                  fontWeight: 600,
-                  color: "var(--color-accent-dark)",
-                  marginBottom: "0.4rem",
-                }}
-              >
-                {t.featuresEyebrow}
-              </p>
               <h2
                 style={{
                   fontSize: "var(--text-section)",
@@ -1060,19 +1006,7 @@ export default function AiCanvasProductDemo({ lang = "en" }: { lang?: Locale }) 
       >
         <Reveal>
           <div className="mb-8 max-w-xl">
-            <p
-              style={{
-                fontFamily: "var(--font-mono)",
-                fontSize: "0.75rem",
-                fontWeight: 600,
-                color: "var(--color-accent-dark)",
-                marginBottom: "0.4rem",
-              }}
-            >
-              {t.playgroundEyebrow}
-            </p>
             <h2
-              className="mb-2"
               style={{
                 fontSize: "var(--text-section)",
                 fontWeight: 600,
@@ -1082,15 +1016,6 @@ export default function AiCanvasProductDemo({ lang = "en" }: { lang?: Locale }) 
             >
               {t.playgroundTitle}
             </h2>
-            <p
-              className="text-sm"
-              style={{
-                color: "var(--color-text-muted)",
-                lineHeight: "var(--leading-body)",
-              }}
-            >
-              {t.playgroundSubtitle}
-            </p>
           </div>
 
           {/* ⌘K Mini Playground */}
@@ -1275,17 +1200,6 @@ export default function AiCanvasProductDemo({ lang = "en" }: { lang?: Locale }) 
           <div style={{ maxWidth: "var(--container-max)", margin: "0 auto" }}>
             <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-8">
               <div className="max-w-xl">
-                <p
-                  style={{
-                    fontFamily: "var(--font-mono)",
-                    fontSize: "0.75rem",
-                    fontWeight: 600,
-                    color: "var(--color-accent-dark)",
-                    marginBottom: "0.4rem",
-                  }}
-                >
-                  {t.morphEyebrow}
-                </p>
                 <h2
                   style={{
                     fontSize: "var(--text-section)",
@@ -1477,17 +1391,6 @@ export default function AiCanvasProductDemo({ lang = "en" }: { lang?: Locale }) 
         <Reveal>
           <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-6 mb-10">
             <div>
-              <p
-                style={{
-                  fontFamily: "var(--font-mono)",
-                  fontSize: "0.75rem",
-                  fontWeight: 600,
-                  color: "var(--color-accent-dark)",
-                  marginBottom: "0.4rem",
-                }}
-              >
-                {t.pricingEyebrow}
-              </p>
               <h2
                 style={{
                   fontSize: "var(--text-section)",
@@ -1677,17 +1580,6 @@ export default function AiCanvasProductDemo({ lang = "en" }: { lang?: Locale }) 
       >
         <Reveal>
           <div className="mb-8 max-w-xl">
-            <p
-              style={{
-                fontFamily: "var(--font-mono)",
-                fontSize: "0.75rem",
-                fontWeight: 600,
-                color: "var(--color-accent-dark)",
-                marginBottom: "0.4rem",
-              }}
-            >
-              {t.faqEyebrow}
-            </p>
             <h2
               style={{
                 fontSize: "var(--text-section)",
@@ -1779,19 +1671,8 @@ export default function AiCanvasProductDemo({ lang = "en" }: { lang?: Locale }) 
               boxShadow: "var(--shadow-paper)",
             }}
           >
-            <p
-              style={{
-                fontFamily: "var(--font-mono)",
-                fontSize: "0.75rem",
-                fontWeight: 600,
-                color: "var(--color-accent-dark)",
-                marginBottom: "0.5rem",
-              }}
-            >
-              {t.calloutEyebrow}
-            </p>
             <h2
-              className="mx-auto max-w-2xl mb-3"
+              className="mx-auto max-w-2xl mb-7"
               style={{
                 fontSize: "var(--text-section)",
                 fontWeight: 600,
@@ -1801,15 +1682,6 @@ export default function AiCanvasProductDemo({ lang = "en" }: { lang?: Locale }) 
             >
               {t.calloutTitle}
             </h2>
-            <p
-              className="mx-auto max-w-xl text-sm sm:text-base mb-7"
-              style={{
-                color: "var(--color-text-muted)",
-                lineHeight: "var(--leading-body)",
-              }}
-            >
-              {t.calloutDesc}
-            </p>
             <div className="flex flex-wrap items-center justify-center gap-3">
               <a
                 href="#live-editor"

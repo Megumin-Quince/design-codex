@@ -284,36 +284,15 @@ export default function StepIndicatorsDemo({ lang = "en" }: { lang?: Locale }) {
           padding: 0 clamp(1rem, 3vw, 2rem);
         }
         .si-hero {
-          padding: clamp(2.5rem, 5vw, 3.75rem) 0 1.75rem;
-        }
-        .si-eyebrow {
-          display: inline-flex;
-          align-items: center;
-          gap: 0.45rem;
-          padding: 0.28rem 0.72rem;
-          border-radius: 9999px;
-          border: 1px solid rgba(56, 189, 248, 0.28);
-          background: rgba(56, 189, 248, 0.08);
-          font-family: var(--font-mono, "JetBrains Mono", monospace);
-          font-size: 0.7rem;
-          font-weight: 600;
-          letter-spacing: 0.08em;
-          color: var(--color-accent, #38bdf8);
+          padding: clamp(1.5rem, 3vw, 2.25rem) 0 1.1rem;
         }
         .si-title {
-          margin: 1rem 0 0.65rem;
+          margin: 0;
           font-family: var(--font-display, "Inter", sans-serif);
           font-size: var(--text-title, clamp(1.9rem, 4vw, 3rem));
           font-weight: 700;
           letter-spacing: -0.03em;
           line-height: 1.08;
-        }
-        .si-sub {
-          margin: 0;
-          max-width: 64ch;
-          font-size: 0.96rem;
-          line-height: 1.6;
-          color: var(--color-text-muted, #94a3b8);
         }
         .si-bar {
           position: sticky;
@@ -421,30 +400,27 @@ export default function StepIndicatorsDemo({ lang = "en" }: { lang?: Locale }) {
           display: flex;
           flex-wrap: wrap;
           justify-content: space-between;
-          align-items: flex-start;
+          align-items: center;
           gap: 0.85rem;
-          margin-bottom: 1.4rem;
+          margin-bottom: 1.25rem;
         }
         .si-idx {
           font-family: var(--font-mono, "JetBrains Mono", monospace);
           font-size: 0.68rem;
           font-weight: 600;
           letter-spacing: 0.08em;
-          color: var(--color-text-subtle, #64748b);
-          margin-bottom: 0.25rem;
+          color: var(--color-text-subtle, #94a3b8);
+          padding: 0.16rem 0.45rem;
+          border-radius: 7px;
+          background: rgba(148, 163, 184, 0.1);
+          border: 1px solid rgba(148, 163, 184, 0.2);
+          flex-shrink: 0;
         }
         .si-card-title {
-          margin: 0 0 0.25rem;
+          margin: 0;
           font-size: 1.12rem;
           font-weight: 650;
           letter-spacing: -0.015em;
-        }
-        .si-card-desc {
-          margin: 0;
-          font-size: 0.85rem;
-          line-height: 1.5;
-          color: var(--color-text-muted, #94a3b8);
-          max-width: 62ch;
         }
         .si-stage {
           border-radius: 14px;
@@ -642,15 +618,6 @@ export default function StepIndicatorsDemo({ lang = "en" }: { lang?: Locale }) {
           overflow-x: auto;
           white-space: pre;
         }
-        .si-footer {
-          border-top: 1px solid rgba(148, 163, 184, 0.14);
-          padding: 1.5rem 0 2.75rem;
-          text-align: center;
-          font-family: var(--font-mono, "JetBrains Mono", monospace);
-          font-size: 0.7rem;
-          letter-spacing: 0.06em;
-          color: #64748b;
-        }
         @keyframes si-pulse {
           0%, 100% { box-shadow: 0 0 0 4px rgba(56, 189, 248, 0.12); }
           50% { box-shadow: 0 0 0 9px rgba(56, 189, 248, 0.22); }
@@ -695,9 +662,7 @@ export default function StepIndicatorsDemo({ lang = "en" }: { lang?: Locale }) {
 
       <header className="si-hero">
         <div className="si-container">
-          <span className="si-eyebrow">{copy.eyebrow}</span>
           <h1 className="si-title">{copy.title}</h1>
-          <p className="si-sub">{copy.subtitle}</p>
         </div>
       </header>
 
@@ -777,12 +742,9 @@ export default function StepIndicatorsDemo({ lang = "en" }: { lang?: Locale }) {
             return (
               <article key={variant.id} className="si-card">
                 <div className="si-card-head">
-                  <div>
-                    <div className="si-idx">
-                      {variant.index} · {variant.tag}
-                    </div>
+                  <div style={{ display: "flex", alignItems: "center", gap: "0.625rem", minWidth: 0 }}>
+                    <span className="si-idx">{variant.index}</span>
                     <h2 className="si-card-title">{variant.title}</h2>
-                    <p className="si-card-desc">{variant.description}</p>
                   </div>
                   <div className="si-ctrl-row">
                     <button
@@ -846,32 +808,22 @@ export default function StepIndicatorsDemo({ lang = "en" }: { lang?: Locale }) {
                                     idx + 1
                                   )}
                                 </span>
-                                <div>
-                                  <div
-                                    style={{
-                                      fontSize: "0.88rem",
-                                      fontWeight:
-                                        state === "active" || state === "done"
-                                          ? 650
-                                          : 500,
-                                      color:
-                                        state === "error"
-                                          ? "#fca5a5"
-                                          : state === "pending"
-                                            ? "#94a3b8"
-                                            : "#f8fafc",
-                                    }}
-                                  >
-                                    {st.title}
-                                  </div>
-                                  <div
-                                    style={{
-                                      fontSize: "0.74rem",
-                                      color: "#64748b",
-                                    }}
-                                  >
-                                    {st.subtitle}
-                                  </div>
+                                <div
+                                  style={{
+                                    fontSize: "0.88rem",
+                                    fontWeight:
+                                      state === "active" || state === "done"
+                                        ? 650
+                                        : 500,
+                                    color:
+                                      state === "error"
+                                        ? "#fca5a5"
+                                        : state === "pending"
+                                          ? "#94a3b8"
+                                          : "#f8fafc",
+                                  }}
+                                >
+                                  {st.title}
                                 </div>
                               </button>
                             </li>
@@ -1196,21 +1148,10 @@ export default function StepIndicatorsDemo({ lang = "en" }: { lang?: Locale }) {
                                 fontWeight: 600,
                                 color:
                                   state === "pending" ? "#94a3b8" : "#f8fafc",
-                                marginBottom: "0.3rem",
                               }}
                             >
                               {st.editorialTitle}
                             </div>
-                            <p
-                              style={{
-                                margin: 0,
-                                fontSize: "0.75rem",
-                                lineHeight: 1.5,
-                                color: "#64748b",
-                              }}
-                            >
-                              {st.editorialNote}
-                            </p>
                             <span
                               className="si-roman-line"
                               style={{
@@ -1241,10 +1182,6 @@ export default function StepIndicatorsDemo({ lang = "en" }: { lang?: Locale }) {
           })}
         </div>
       </main>
-
-      <footer className="si-footer">
-        <div className="si-container">{copy.footer}</div>
-      </footer>
     </div>
   );
 }

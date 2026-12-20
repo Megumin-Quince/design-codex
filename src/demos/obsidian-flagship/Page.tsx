@@ -286,20 +286,6 @@ export default function ObsidianFlagshipDemo({ lang = "en" }: { lang?: Locale })
         }}
       >
         <div className="text-center max-w-3xl mx-auto mb-12">
-          <p
-            className="of-hero-reveal"
-            style={{
-              fontFamily: "var(--font-mono)",
-              fontSize: "0.75rem",
-              letterSpacing: "0.18em",
-              color: "var(--color-accent)",
-              marginBottom: "1rem",
-              opacity: heroReady ? 1 : 0,
-              transform: heroReady ? "translate3d(0,0,0)" : "translate3d(0,12px,0)",
-            }}
-          >
-            {t.eyebrow}
-          </p>
           <h1
             className="text-balance of-hero-reveal"
             style={{
@@ -308,7 +294,6 @@ export default function ObsidianFlagshipDemo({ lang = "en" }: { lang?: Locale })
               fontWeight: 500,
               letterSpacing: "var(--tracking-serif)",
               lineHeight: "var(--leading-display)",
-              marginBottom: "1.25rem",
               opacity: heroReady ? 1 : 0,
               transform: heroReady ? "translate3d(0,0,0)" : "translate3d(0,18px,0)",
               transitionDelay: "90ms",
@@ -316,21 +301,6 @@ export default function ObsidianFlagshipDemo({ lang = "en" }: { lang?: Locale })
           >
             {t.headline}
           </h1>
-          <p
-            className="of-hero-reveal"
-            style={{
-              fontSize: "var(--text-body-lg)",
-              color: "var(--color-text-muted)",
-              lineHeight: "var(--leading-body)",
-              maxWidth: "52ch",
-              margin: "0 auto",
-              opacity: heroReady ? 1 : 0,
-              transform: heroReady ? "translate3d(0,0,0)" : "translate3d(0,16px,0)",
-              transitionDelay: "180ms",
-            }}
-          >
-            {t.subtitle}
-          </p>
         </div>
 
         {/* Calibre Showcase Card */}
@@ -747,19 +717,7 @@ export default function ObsidianFlagshipDemo({ lang = "en" }: { lang?: Locale })
         <div className="lg:sticky lg:top-[88px]">
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
             <div className="max-w-xl">
-              <p
-                style={{
-                  fontFamily: "var(--font-mono)",
-                  fontSize: "0.75rem",
-                  letterSpacing: "0.18em",
-                  color: "var(--color-accent)",
-                  marginBottom: "0.5rem",
-                }}
-              >
-                {t.explodedEyebrow}
-              </p>
               <h2
-                className="mb-2"
                 style={{
                   fontFamily: "var(--font-display)",
                   fontSize: "var(--text-section)",
@@ -770,15 +728,6 @@ export default function ObsidianFlagshipDemo({ lang = "en" }: { lang?: Locale })
               >
                 {t.explodedTitle}
               </h2>
-              <p
-                className="text-sm"
-                style={{
-                  color: "var(--color-text-muted)",
-                  lineHeight: "var(--leading-body)",
-                }}
-              >
-                {t.explodedSubtitle}
-              </p>
             </div>
 
             <div className="flex items-center gap-3 self-start md:self-auto">
@@ -1110,17 +1059,6 @@ export default function ObsidianFlagshipDemo({ lang = "en" }: { lang?: Locale })
       >
         <Reveal>
           <div className="mb-10 max-w-xl">
-            <p
-              style={{
-                fontFamily: "var(--font-mono)",
-                fontSize: "0.75rem",
-                letterSpacing: "0.18em",
-                color: "var(--color-accent)",
-                marginBottom: "0.5rem",
-              }}
-            >
-              {t.craftEyebrow}
-            </p>
             <h2
               style={{
                 fontFamily: "var(--font-display)",
@@ -1340,39 +1278,16 @@ export default function ObsidianFlagshipDemo({ lang = "en" }: { lang?: Locale })
 
             {/* Chime Controls & Gong Pitch Telemetry */}
             <div className="lg:col-span-6 p-6 sm:p-10 space-y-6">
-              <div>
-                <p
-                  style={{
-                    fontFamily: "var(--font-mono)",
-                    fontSize: "0.75rem",
-                    letterSpacing: "0.18em",
-                    color: "var(--color-accent)",
-                    marginBottom: "0.5rem",
-                  }}
-                >
-                  {t.chimeEyebrow}
-                </p>
-                <h2
-                  className="mb-3"
-                  style={{
-                    fontFamily: "var(--font-display)",
-                    fontSize: "clamp(1.5rem, 2.8vw, 2.15rem)",
-                    fontWeight: 500,
-                    lineHeight: 1.15,
-                  }}
-                >
-                  {t.chimeTitle}
-                </h2>
-                <p
-                  className="text-sm"
-                  style={{
-                    color: "var(--color-text-muted)",
-                    lineHeight: "var(--leading-body)",
-                  }}
-                >
-                  {t.chimeSubtitle}
-                </p>
-              </div>
+              <h2
+                style={{
+                  fontFamily: "var(--font-display)",
+                  fontSize: "clamp(1.5rem, 2.8vw, 2.15rem)",
+                  fontWeight: 500,
+                  lineHeight: 1.15,
+                }}
+              >
+                {t.chimeTitle}
+              </h2>
 
               <div className="flex flex-wrap gap-2">
                 {CHIME_ORDER.map((mId) => {
@@ -1514,17 +1429,6 @@ export default function ObsidianFlagshipDemo({ lang = "en" }: { lang?: Locale })
       >
         <Reveal>
           <div className="mb-10 max-w-xl">
-            <p
-              style={{
-                fontFamily: "var(--font-mono)",
-                fontSize: "0.75rem",
-                letterSpacing: "0.18em",
-                color: "var(--color-accent)",
-                marginBottom: "0.5rem",
-              }}
-            >
-              {t.ledgerEyebrow}
-            </p>
             <h2
               style={{
                 fontFamily: "var(--font-display)",
@@ -1581,24 +1485,13 @@ export default function ObsidianFlagshipDemo({ lang = "en" }: { lang?: Locale })
                 borderRadius: "var(--radius-card)",
               }}
             >
-              <div className="flex items-start justify-between gap-4">
-                <div>
-                  <div
-                    className="text-[10px] tracking-widest mb-2"
-                    style={{
-                      fontFamily: "var(--font-mono)",
-                      color: "var(--color-accent)",
-                    }}
-                  >
-                    {t.hallmarkSubtitle}
-                  </div>
-                  <h3
-                    className="text-2xl font-medium"
-                    style={{ fontFamily: "var(--font-display)" }}
-                  >
-                    {t.hallmarkTitle}
-                  </h3>
-                </div>
+              <div className="flex items-center justify-between gap-4">
+                <h3
+                  className="text-2xl font-medium"
+                  style={{ fontFamily: "var(--font-display)" }}
+                >
+                  {t.hallmarkTitle}
+                </h3>
 
                 {/* Bespoke Geneva Seal Crest SVG */}
                 <svg
@@ -1684,17 +1577,6 @@ export default function ObsidianFlagshipDemo({ lang = "en" }: { lang?: Locale })
       >
         <Reveal>
           <div className="mb-10 max-w-xl">
-            <p
-              style={{
-                fontFamily: "var(--font-mono)",
-                fontSize: "0.75rem",
-                letterSpacing: "0.18em",
-                color: "var(--color-accent)",
-                marginBottom: "0.5rem",
-              }}
-            >
-              {t.heritageEyebrow}
-            </p>
             <h2
               style={{
                 fontFamily: "var(--font-display)",
@@ -1823,17 +1705,6 @@ export default function ObsidianFlagshipDemo({ lang = "en" }: { lang?: Locale })
             }}
           >
             <div className="max-w-xl">
-              <p
-                style={{
-                  fontFamily: "var(--font-mono)",
-                  fontSize: "0.75rem",
-                  letterSpacing: "0.18em",
-                  color: "var(--color-accent)",
-                  marginBottom: "0.5rem",
-                }}
-              >
-                {t.salonEyebrow}
-              </p>
               <h2
                 className="mb-5"
                 style={{

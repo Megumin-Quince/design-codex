@@ -28,3 +28,9 @@ Upgrade reminders emitted by this project's installed Next.js CLI during `next d
 - **Adding a new language**: Add its entry to `src/i18n/locales.json`, add the code to `Locale` in `src/i18n/config.ts`, register the lazy loader in `src/i18n/dictionaries.ts`, add `src/i18n/messages/<locale>.json` and `docs/README.<locale>.md`, run `npm run i18n:sync-nav`, and verify with `npm run validate`.
 - **Always validate before finishing**: Run `npm run validate` (which checks both style folders and i18n/README parity) alongside `npm run lint` and `npm run build` when code or docs change.
 
+## UI & Visual Conciseness Rules (No AI Subtitle Bloat)
+
+- **Zero redundant subtitle bloat ("Show, don't over-explain")**: Never generate stacked `[Eyebrow] + [Heading] + [Small descriptive subtitle]` patterns on pages, sections, gallery cards, or component cards.
+- **Visual-first cards & thumbnails**: Gallery cards and component cards render only the visual preview + crisp title + category/index badge — never add descriptive small-text blurbs underneath card titles or noisy micro-text spec footnotes inside thumbnails.
+- **Self-standing section headings**: Lead sections and heroes with a clean `<h1>` or `<h2>` and go directly into interactive UI, visuals, or controls without filler prose explaining what is immediately visible below.
+- **Keep verbose descriptions in `meta.json` for SEO & AI endpoints only**: `tagline` and `description` in `content/styles/*/meta.json` serve `<meta>` tags, `/llms.txt`, and `/specs/*` — do not repeat them as small-text UI clutter on visual cards or headers.

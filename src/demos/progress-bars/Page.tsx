@@ -319,12 +319,11 @@ export default function ProgressBarsDemo({ lang = "en" }: { lang?: Locale }) {
       metrics.ringSize,
       metrics.ringStroke
     );
-    void copyTextFallback(snippet).then(() => {
-      setCopiedId(id);
-      window.setTimeout(() => {
-        setCopiedId((current) => (current === id ? null : current));
-      }, 1700);
-    });
+    setCopiedId(id);
+    void copyTextFallback(snippet);
+    window.setTimeout(() => {
+      setCopiedId((current) => (current === id ? null : current));
+    }, 1700);
   };
 
   const renderStatusIcon = () => {
@@ -366,36 +365,15 @@ export default function ProgressBarsDemo({ lang = "en" }: { lang?: Locale }) {
           padding: 0 clamp(1rem, 3vw, 2rem);
         }
         .pb-hero {
-          padding: clamp(2.5rem, 5vw, 3.75rem) 0 1.75rem;
-        }
-        .pb-eyebrow {
-          display: inline-flex;
-          align-items: center;
-          gap: 0.5rem;
-          padding: 0.3rem 0.75rem;
-          border-radius: 9999px;
-          border: 1px solid var(--color-border, #e2e8f0);
-          background: rgba(255, 255, 255, 0.85);
-          font-family: var(--font-mono, "JetBrains Mono", monospace);
-          font-size: 0.72rem;
-          font-weight: 600;
-          letter-spacing: 0.08em;
-          color: var(--color-accent, #0066ff);
+          padding: clamp(1.5rem, 3vw, 2.25rem) 0 1.1rem;
         }
         .pb-hero-title {
-          margin: 1rem 0 0.65rem;
+          margin: 0;
           font-family: var(--font-display, "Inter", sans-serif);
           font-size: var(--text-title, clamp(1.9rem, 4vw, 3rem));
           font-weight: 700;
           letter-spacing: -0.03em;
           line-height: 1.08;
-        }
-        .pb-hero-sub {
-          margin: 0;
-          max-width: 64ch;
-          font-size: 0.98rem;
-          line-height: 1.6;
-          color: var(--color-text-muted, #475569);
         }
         .pb-lab-bar {
           position: sticky;
@@ -512,9 +490,9 @@ export default function ProgressBarsDemo({ lang = "en" }: { lang?: Locale }) {
         .pb-card-head {
           display: flex;
           justify-content: space-between;
-          align-items: flex-start;
-          gap: 0.75rem;
-          margin-bottom: 1.1rem;
+          align-items: center;
+          gap: 0.625rem;
+          margin-bottom: 1rem;
         }
         .pb-card-index {
           display: inline-flex;
@@ -525,7 +503,7 @@ export default function ProgressBarsDemo({ lang = "en" }: { lang?: Locale }) {
           font-weight: 600;
           letter-spacing: 0.08em;
           color: var(--color-text-subtle, #64748b);
-          margin-bottom: 0.35rem;
+          flex-shrink: 0;
         }
         .pb-tag-dot {
           width: 6px;
@@ -534,17 +512,11 @@ export default function ProgressBarsDemo({ lang = "en" }: { lang?: Locale }) {
           background: var(--color-accent, #0066ff);
         }
         .pb-card-title {
-          margin: 0 0 0.25rem;
+          margin: 0;
           font-size: 1.06rem;
           font-weight: 650;
           letter-spacing: -0.015em;
           color: var(--color-text, #0f172a);
-        }
-        .pb-card-desc {
-          margin: 0;
-          font-size: 0.84rem;
-          line-height: 1.5;
-          color: var(--color-text-muted, #475569);
         }
         .pb-stage {
           flex: 1;
@@ -767,15 +739,6 @@ export default function ProgressBarsDemo({ lang = "en" }: { lang?: Locale }) {
           width: 1px;
           background: #3f3f46;
         }
-        .pb-footer {
-          border-top: 1px solid var(--color-border, #e2e8f0);
-          padding: 1.5rem 0 2.75rem;
-          text-align: center;
-          font-family: var(--font-mono, "JetBrains Mono", monospace);
-          font-size: 0.72rem;
-          letter-spacing: 0.06em;
-          color: var(--color-text-subtle, #64748b);
-        }
         @keyframes pb-caustic {
           from { transform: translate3d(-120%, 0, 0); }
           to { transform: translate3d(120%, 0, 0); }
@@ -824,9 +787,7 @@ export default function ProgressBarsDemo({ lang = "en" }: { lang?: Locale }) {
 
       <header className="pb-hero">
         <div className="pb-container">
-          <span className="pb-eyebrow">{copy.eyebrow}</span>
           <h1 className="pb-hero-title">{copy.title}</h1>
-          <p className="pb-hero-sub">{copy.subtitle}</p>
         </div>
       </header>
 
@@ -932,8 +893,8 @@ export default function ProgressBarsDemo({ lang = "en" }: { lang?: Locale }) {
             return (
               <article key={variant.id} className="pb-card">
                 <div className="pb-card-head">
-                  <div style={{ minWidth: 0 }}>
-                    <div className="pb-card-index">
+                  <div style={{ display: "flex", alignItems: "center", gap: "0.625rem", minWidth: 0, flexWrap: "wrap" }}>
+                    <span className="pb-card-index">
                       <span
                         className="pb-tag-dot"
                         style={{
@@ -945,12 +906,9 @@ export default function ProgressBarsDemo({ lang = "en" }: { lang?: Locale }) {
                                 : effectiveTheme.color,
                         }}
                       />
-                      <span>
-                        {variant.index} · {variant.tag}
-                      </span>
-                    </div>
+                      <span>{variant.index}</span>
+                    </span>
                     <h2 className="pb-card-title">{variant.title}</h2>
-                    <p className="pb-card-desc">{variant.description}</p>
                   </div>
                 </div>
 
@@ -958,7 +916,6 @@ export default function ProgressBarsDemo({ lang = "en" }: { lang?: Locale }) {
                   <div className="pb-stage pb-stage-liquid">
                     <div className="pb-row-between">
                       <span className="pb-sample-label">{variant.sampleLabel}</span>
-                      <span className="pb-sample-meta">{variant.sampleDetail}</span>
                     </div>
                     <div
                       className="pb-liquid-track"
@@ -1095,11 +1052,8 @@ export default function ProgressBarsDemo({ lang = "en" }: { lang?: Locale }) {
                       </div>
                     </div>
                     <div style={{ minWidth: 140 }}>
-                      <div className="pb-sample-label" style={{ marginBottom: 4 }}>
+                      <div className="pb-sample-label" style={{ marginBottom: 10 }}>
                         {variant.sampleLabel}
-                      </div>
-                      <div className="pb-sample-meta" style={{ marginBottom: 10 }}>
-                        {variant.sampleDetail}
                       </div>
                       <span
                         className="pb-badge"
@@ -1201,7 +1155,7 @@ export default function ProgressBarsDemo({ lang = "en" }: { lang?: Locale }) {
                       className="pb-sample-meta"
                       style={{ marginTop: 10, fontSize: "0.68rem" }}
                     >
-                      {transferredMb} / {TOTAL_MB} MB · {variant.sampleDetail}
+                      {transferredMb} / {TOTAL_MB} MB
                     </div>
                   </div>
                 )}
@@ -1253,9 +1207,6 @@ export default function ProgressBarsDemo({ lang = "en" }: { lang?: Locale }) {
                       }}
                     >
                       <span>{copy.indeterminateHint}</span>
-                      <span className="pb-sample-meta" style={{ fontSize: "0.68rem" }}>
-                        {variant.sampleDetail}
-                      </span>
                     </div>
                   </div>
                 )}
@@ -1324,13 +1275,13 @@ export default function ProgressBarsDemo({ lang = "en" }: { lang?: Locale }) {
                       className="pb-row-between"
                       style={{
                         marginTop: 12,
+                        justifyContent: "flex-end",
                         fontFamily: "var(--font-mono, monospace)",
                         fontSize: "0.68rem",
                         fontWeight: 700,
                         color: "#111111",
                       }}
                     >
-                      <span>{variant.sampleDetail}</span>
                       <span>
                         {copy.blocksLabel}: {filledBlocks * 10}%
                       </span>
@@ -1429,9 +1380,7 @@ export default function ProgressBarsDemo({ lang = "en" }: { lang?: Locale }) {
                       }}
                     >
                       <span>{copy.throughputLabel}</span>
-                      <span>
-                        {rounded}% · {variant.sampleDetail}
-                      </span>
+                      <span>{rounded}%</span>
                     </div>
                   </div>
                 )}
@@ -1487,10 +1436,6 @@ export default function ProgressBarsDemo({ lang = "en" }: { lang?: Locale }) {
           })}
         </div>
       </main>
-
-      <footer className="pb-footer">
-        <div className="pb-container">{copy.footer}</div>
-      </footer>
     </div>
   );
 }

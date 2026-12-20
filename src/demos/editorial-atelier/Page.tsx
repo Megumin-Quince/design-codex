@@ -651,20 +651,6 @@ export default function EditorialAtelierDemo({ lang = "en" }: { lang?: Locale })
       >
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
           <div className="lg:col-span-7 min-w-0">
-            <p
-              className="ea-hero-stagger"
-              style={{
-                fontFamily: "var(--font-mono)",
-                fontSize: "0.75rem",
-                letterSpacing: "0.14em",
-                color: "var(--color-accent)",
-                marginBottom: "1rem",
-                opacity: heroReady ? 1 : 0,
-                transform: heroReady ? "translate3d(0,0,0)" : "translate3d(0,12px,0)",
-              }}
-            >
-              {t.chapterEyebrow}
-            </p>
             <h1
               className="ea-hero-stagger"
               style={{
@@ -674,7 +660,7 @@ export default function EditorialAtelierDemo({ lang = "en" }: { lang?: Locale })
                 letterSpacing: "var(--tracking-serif)",
                 lineHeight: "var(--leading-display)",
                 maxWidth: "15ch",
-                marginBottom: "1.5rem",
+                marginBottom: "2rem",
                 opacity: heroReady ? 1 : 0,
                 transform: heroReady ? "translate3d(0,0,0)" : "translate3d(0,18px,0)",
                 transitionDelay: "90ms",
@@ -682,21 +668,6 @@ export default function EditorialAtelierDemo({ lang = "en" }: { lang?: Locale })
             >
               {t.headline}
             </h1>
-            <p
-              className="ea-hero-stagger"
-              style={{
-                fontSize: "var(--text-body-lg)",
-                color: "var(--color-text-muted)",
-                lineHeight: "var(--leading-body)",
-                maxWidth: "50ch",
-                marginBottom: "2rem",
-                opacity: heroReady ? 1 : 0,
-                transform: heroReady ? "translate3d(0,0,0)" : "translate3d(0,18px,0)",
-                transitionDelay: "180ms",
-              }}
-            >
-              {t.manifesto}
-            </p>
             <div
               className="ea-hero-stagger flex flex-wrap items-center gap-3 mb-10"
               style={{
@@ -929,18 +900,6 @@ export default function EditorialAtelierDemo({ lang = "en" }: { lang?: Locale })
             </div>
 
             <div className="p-6 sm:p-12 lg:p-16">
-              <p
-                className="text-center mb-6"
-                style={{
-                  fontFamily: "var(--font-mono)",
-                  fontSize: "0.75rem",
-                  letterSpacing: "0.16em",
-                  color: "var(--color-accent)",
-                }}
-              >
-                {t.manifestoEyebrow}
-              </p>
-
               <blockquote
                 className="mx-auto text-center max-w-4xl mb-6"
                 style={{
@@ -1006,17 +965,6 @@ export default function EditorialAtelierDemo({ lang = "en" }: { lang?: Locale })
         <Reveal>
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
             <div className="max-w-xl">
-              <p
-                style={{
-                  fontFamily: "var(--font-mono)",
-                  fontSize: "0.75rem",
-                  letterSpacing: "0.14em",
-                  color: "var(--color-accent)",
-                  marginBottom: "0.5rem",
-                }}
-              >
-                {t.craftEyebrow}
-              </p>
               <h2
                 style={{
                   fontFamily: "var(--font-display)",
@@ -1140,7 +1088,7 @@ export default function EditorialAtelierDemo({ lang = "en" }: { lang?: Locale })
                     color: "var(--color-accent)",
                   }}
                 >
-                  {activeStage.num} — {activeStage.subtitle}
+                  {activeStage.num}
                 </div>
                 <h3
                   className="text-2xl font-medium mb-3"
@@ -1239,17 +1187,6 @@ export default function EditorialAtelierDemo({ lang = "en" }: { lang?: Locale })
       >
         <Reveal>
           <div className="mb-10 max-w-xl">
-            <p
-              style={{
-                fontFamily: "var(--font-mono)",
-                fontSize: "0.75rem",
-                letterSpacing: "0.14em",
-                color: "var(--color-accent)",
-                marginBottom: "0.5rem",
-              }}
-            >
-              {t.archiveEyebrow}
-            </p>
             <h2
               style={{
                 fontFamily: "var(--font-display)",
@@ -1308,12 +1245,6 @@ export default function EditorialAtelierDemo({ lang = "en" }: { lang?: Locale })
                           style={{ fontFamily: "var(--font-display)" }}
                         >
                           {item.title}
-                        </div>
-                        <div
-                          className="text-xs mt-1"
-                          style={{ color: "var(--color-text-muted)" }}
-                        >
-                          {item.subtitle}
                         </div>
                       </div>
                     </div>
@@ -1468,17 +1399,6 @@ export default function EditorialAtelierDemo({ lang = "en" }: { lang?: Locale })
         <Reveal>
           <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-10">
             <div className="max-w-xl">
-              <p
-                style={{
-                  fontFamily: "var(--font-mono)",
-                  fontSize: "0.75rem",
-                  letterSpacing: "0.14em",
-                  color: "var(--color-accent)",
-                  marginBottom: "0.5rem",
-                }}
-              >
-                {t.patinaEyebrow}
-              </p>
               <h2
                 style={{
                   fontFamily: "var(--font-display)",
@@ -1683,17 +1603,6 @@ export default function EditorialAtelierDemo({ lang = "en" }: { lang?: Locale })
       >
         <Reveal>
           <div className="mb-10 max-w-xl">
-            <p
-              style={{
-                fontFamily: "var(--font-mono)",
-                fontSize: "0.75rem",
-                letterSpacing: "0.14em",
-                color: "var(--color-accent)",
-                marginBottom: "0.5rem",
-              }}
-            >
-              {t.journalEyebrow}
-            </p>
             <h2
               style={{
                 fontFamily: "var(--font-display)",
@@ -1819,17 +1728,6 @@ export default function EditorialAtelierDemo({ lang = "en" }: { lang?: Locale })
         <Reveal>
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
             <div className="lg:col-span-5">
-              <p
-                style={{
-                  fontFamily: "var(--font-mono)",
-                  fontSize: "0.75rem",
-                  letterSpacing: "0.14em",
-                  color: "var(--color-accent)",
-                  marginBottom: "0.5rem",
-                }}
-              >
-                {t.directoryEyebrow}
-              </p>
               <h2
                 className="mb-6"
                 style={{

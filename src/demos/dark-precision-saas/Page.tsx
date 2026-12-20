@@ -654,18 +654,6 @@ export default function DarkPrecisionSaasDemo({
             transform: heroReady ? "translate3d(0,0,0)" : "translate3d(0,14px,0)",
           }}
         >
-          <span
-            className="inline-block mb-6 px-3 py-1 text-xs"
-            style={{
-              fontFamily: "var(--font-mono)",
-              color: "var(--color-accent)",
-              backgroundColor: "var(--color-surface)",
-              border: "1px solid var(--color-border)",
-              borderRadius: "var(--radius-pill)",
-            }}
-          >
-            {t.badge}
-          </span>
           <h1
             style={{
               fontFamily: "var(--font-display)",
@@ -674,22 +662,11 @@ export default function DarkPrecisionSaasDemo({
               letterSpacing: "var(--tracking-tight)",
               lineHeight: "var(--leading-display)",
               maxWidth: "16ch",
-              margin: "0 auto 1.25rem",
+              margin: "0 auto 2rem",
             }}
           >
             {t.headline}
           </h1>
-          <p
-            style={{
-              fontSize: "var(--text-body-lg)",
-              color: "var(--color-text-muted)",
-              lineHeight: "var(--leading-body)",
-              maxWidth: "56ch",
-              margin: "0 auto 2rem",
-            }}
-          >
-            {t.subtitle}
-          </p>
           <div className="flex flex-wrap items-center justify-center gap-3 mb-12">
             <a
               href="#deploy"
@@ -1081,14 +1058,7 @@ export default function DarkPrecisionSaasDemo({
         <Reveal>
           <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-8">
             <div className="max-w-2xl">
-              <p
-                className="text-xs font-semibold mb-2"
-                style={{ fontFamily: "var(--font-mono)", color: "var(--color-accent)" }}
-              >
-                {t.histogramEyebrow}
-              </p>
               <h2
-                className="mb-2.5"
                 style={{
                   fontFamily: "var(--font-display)",
                   fontSize: "var(--text-section)",
@@ -1099,9 +1069,6 @@ export default function DarkPrecisionSaasDemo({
               >
                 {t.histogramTitle}
               </h2>
-              <p style={{ color: "var(--color-text-muted)", lineHeight: "var(--leading-body)" }}>
-                {t.histogramSubtitle}
-              </p>
             </div>
 
             <div
@@ -1282,14 +1249,8 @@ export default function DarkPrecisionSaasDemo({
         <Reveal>
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
             <div className="lg:col-span-5">
-              <p
-                className="text-xs font-semibold mb-2"
-                style={{ fontFamily: "var(--font-mono)", color: "var(--color-accent)" }}
-              >
-                {t.sdkEyebrow}
-              </p>
               <h2
-                className="mb-3"
+                className="mb-6"
                 style={{
                   fontFamily: "var(--font-display)",
                   fontSize: "var(--text-section)",
@@ -1300,12 +1261,6 @@ export default function DarkPrecisionSaasDemo({
               >
                 {t.sdkTitle}
               </h2>
-              <p
-                className="mb-6"
-                style={{ color: "var(--color-text-muted)", lineHeight: "var(--leading-body)" }}
-              >
-                {t.sdkSubtitle}
-              </p>
 
               <div
                 className="grid grid-cols-2 gap-2"
@@ -1429,12 +1384,6 @@ export default function DarkPrecisionSaasDemo({
       >
         <Reveal>
           <div className="mb-9 max-w-2xl">
-            <p
-              className="text-xs font-semibold mb-2"
-              style={{ fontFamily: "var(--font-mono)", color: "var(--color-accent)" }}
-            >
-              {t.bentoEyebrow}
-            </p>
             <h2
               style={{
                 fontFamily: "var(--font-display)",
@@ -1583,14 +1532,8 @@ export default function DarkPrecisionSaasDemo({
           >
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
               <div className="lg:col-span-6">
-                <p
-                  className="text-xs font-semibold mb-2"
-                  style={{ fontFamily: "var(--font-mono)", color: "var(--color-accent)" }}
-                >
-                  {t.calcEyebrow}
-                </p>
                 <h2
-                  className="mb-3"
+                  className="mb-6"
                   style={{
                     fontFamily: "var(--font-display)",
                     fontSize: "var(--text-section)",
@@ -1601,12 +1544,6 @@ export default function DarkPrecisionSaasDemo({
                 >
                   {t.calcTitle}
                 </h2>
-                <p
-                  className="mb-6"
-                  style={{ color: "var(--color-text-muted)", lineHeight: "var(--leading-body)" }}
-                >
-                  {t.calcSubtitle}
-                </p>
 
                 <div
                   className="text-[11px] font-semibold mb-2"
@@ -1805,14 +1742,7 @@ export default function DarkPrecisionSaasDemo({
         <Reveal>
           <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-8">
             <div className="max-w-2xl">
-              <p
-                className="text-xs font-semibold mb-2"
-                style={{ fontFamily: "var(--font-mono)", color: "var(--color-accent)" }}
-              >
-                {t.edgeEyebrow}
-              </p>
               <h2
-                className="mb-2.5"
                 style={{
                   fontFamily: "var(--font-display)",
                   fontSize: "var(--text-section)",
@@ -1823,9 +1753,6 @@ export default function DarkPrecisionSaasDemo({
               >
                 {t.edgeTitle}
               </h2>
-              <p style={{ color: "var(--color-text-muted)", lineHeight: "var(--leading-body)" }}>
-                {t.edgeSubtitle}
-              </p>
             </div>
 
             <div
@@ -1934,12 +1861,6 @@ export default function DarkPrecisionSaasDemo({
       >
         <Reveal>
           <div style={{ maxWidth: "42rem", margin: "0 auto" }}>
-            <p
-              className="text-xs font-semibold mb-3"
-              style={{ fontFamily: "var(--font-mono)", color: "var(--color-accent)" }}
-            >
-              {t.closingEyebrow}
-            </p>
             <h2
               style={{
                 fontFamily: "var(--font-display)",
@@ -1947,20 +1868,11 @@ export default function DarkPrecisionSaasDemo({
                 fontWeight: 600,
                 letterSpacing: "var(--tracking-tight)",
                 lineHeight: 1.12,
-                marginBottom: "0.9rem",
+                marginBottom: "1.75rem",
               }}
             >
               {t.closingTitle}
             </h2>
-            <p
-              className="mb-7"
-              style={{
-                color: "var(--color-text-muted)",
-                lineHeight: "var(--leading-body)",
-              }}
-            >
-              {t.closingDesc}
-            </p>
             <div className="flex flex-wrap items-center justify-center gap-3">
               <a
                 href="#sdk"

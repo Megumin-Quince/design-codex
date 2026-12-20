@@ -200,43 +200,15 @@ export default function LoadingOrbitalsDemo({ lang = "en" }: { lang?: Locale }) 
           padding: 0 clamp(1rem, 3vw, 2rem);
         }
         .lo-hero {
-          padding: clamp(2.5rem, 5vw, 3.75rem) 0 1.75rem;
-        }
-        .lo-eyebrow {
-          display: inline-flex;
-          align-items: center;
-          gap: 0.45rem;
-          padding: 0.28rem 0.72rem;
-          border-radius: 9999px;
-          border: 1px solid rgba(255, 255, 255, 0.12);
-          background: rgba(255, 255, 255, 0.05);
-          font-family: var(--font-mono, "JetBrains Mono", monospace);
-          font-size: 0.7rem;
-          font-weight: 600;
-          letter-spacing: 0.08em;
-          color: ${effectiveInk};
-        }
-        .lo-root[data-surface="light"] .lo-eyebrow {
-          background: #ffffff;
-          border-color: #e2e8f0;
+          padding: clamp(1.5rem, 3vw, 2.25rem) 0 1.1rem;
         }
         .lo-title {
-          margin: 1rem 0 0.65rem;
+          margin: 0;
           font-family: var(--font-display, "Inter", sans-serif);
           font-size: var(--text-title, clamp(1.9rem, 4vw, 3rem));
           font-weight: 700;
           letter-spacing: -0.03em;
           line-height: 1.08;
-        }
-        .lo-sub {
-          margin: 0;
-          max-width: 64ch;
-          font-size: 0.96rem;
-          line-height: 1.6;
-          color: var(--color-text-muted, #a1a1aa);
-        }
-        .lo-root[data-surface="light"] .lo-sub {
-          color: #475569;
         }
         .lo-bar {
           position: sticky;
@@ -354,30 +326,38 @@ export default function LoadingOrbitalsDemo({ lang = "en" }: { lang?: Locale }) 
           border-color: #e2e8f0;
           box-shadow: 0 10px 28px -18px rgba(15, 23, 42, 0.14);
         }
+        .lo-card-head {
+          display: flex;
+          align-items: center;
+          gap: 0.55rem;
+          margin-bottom: 0.85rem;
+          min-width: 0;
+        }
         .lo-idx {
+          display: inline-flex;
+          align-items: center;
+          padding: 0.14rem 0.42rem;
+          border-radius: 6px;
+          background: rgba(255, 255, 255, 0.06);
+          border: 1px solid rgba(255, 255, 255, 0.1);
           font-family: var(--font-mono, "JetBrains Mono", monospace);
           font-size: 0.66rem;
           font-weight: 600;
           letter-spacing: 0.08em;
-          color: #71717a;
-          margin-bottom: 0.25rem;
+          color: #a1a1aa;
+          flex-shrink: 0;
+        }
+        .lo-root[data-surface="light"] .lo-idx {
+          background: #f1f5f9;
+          border-color: #e2e8f0;
+          color: #475569;
         }
         .lo-card-title {
-          margin: 0 0 0.25rem;
+          margin: 0;
           font-size: 0.96rem;
           font-weight: 650;
           letter-spacing: -0.015em;
           line-height: 1.3;
-        }
-        .lo-card-desc {
-          margin: 0 0 0.95rem;
-          font-size: 0.78rem;
-          line-height: 1.48;
-          color: #a1a1aa;
-          min-height: 2.3em;
-        }
-        .lo-root[data-surface="light"] .lo-card-desc {
-          color: #475569;
         }
         .lo-stage-box {
           flex: 1;
@@ -470,18 +450,6 @@ export default function LoadingOrbitalsDemo({ lang = "en" }: { lang?: Locale }) 
           overflow-x: auto;
           white-space: pre;
         }
-        .lo-footer {
-          border-top: 1px solid rgba(255, 255, 255, 0.08);
-          padding: 1.5rem 0 2.75rem;
-          text-align: center;
-          font-family: var(--font-mono, "JetBrains Mono", monospace);
-          font-size: 0.7rem;
-          letter-spacing: 0.06em;
-          color: #71717a;
-        }
-        .lo-root[data-surface="light"] .lo-footer {
-          border-top-color: #e2e8f0;
-        }
         @keyframes lo-spin {
           to { transform: rotate(360deg); }
         }
@@ -530,9 +498,7 @@ export default function LoadingOrbitalsDemo({ lang = "en" }: { lang?: Locale }) 
 
       <header className="lo-hero">
         <div className="lo-container">
-          <span className="lo-eyebrow">{copy.eyebrow}</span>
           <h1 className="lo-title">{copy.title}</h1>
-          <p className="lo-sub">{copy.subtitle}</p>
         </div>
       </header>
 
@@ -627,11 +593,10 @@ export default function LoadingOrbitalsDemo({ lang = "en" }: { lang?: Locale }) 
 
             return (
               <article key={v.id} className="lo-card">
-                <div className="lo-idx">
-                  {v.index} · {v.tag}
+                <div className="lo-card-head">
+                  <span className="lo-idx">{v.index}</span>
+                  <h2 className="lo-card-title">{v.title}</h2>
                 </div>
-                <h2 className="lo-card-title">{v.title}</h2>
-                <p className="lo-card-desc">{v.description}</p>
 
                 <div className="lo-stage-box" role="status" aria-live="polite" aria-label={`${v.title}: ${copy.loadingSr}`}>
                   {v.id === "dual-arc" && (
@@ -1018,10 +983,6 @@ export default function LoadingOrbitalsDemo({ lang = "en" }: { lang?: Locale }) 
           })}
         </div>
       </main>
-
-      <footer className="lo-footer">
-        <div className="lo-container">{copy.footer}</div>
-      </footer>
     </div>
   );
 }

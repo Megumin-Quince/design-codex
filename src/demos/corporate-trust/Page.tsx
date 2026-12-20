@@ -298,17 +298,6 @@ export default function CorporateTrustDemo({ lang = "en" }: { lang?: Locale }) {
               transform: heroReady ? "translate3d(0,0,0)" : "translate3d(0,14px,0)",
             }}
           >
-            <p
-              style={{
-                fontSize: "0.75rem",
-                fontWeight: 600,
-                letterSpacing: "0.08em",
-                color: "var(--color-accent)",
-                marginBottom: "0.85rem",
-              }}
-            >
-              {t.eyebrow}
-            </p>
             <h1
               style={{
                 fontFamily: "var(--font-display)",
@@ -316,23 +305,12 @@ export default function CorporateTrustDemo({ lang = "en" }: { lang?: Locale }) {
                 fontWeight: 650,
                 letterSpacing: "var(--tracking-tight)",
                 lineHeight: "var(--leading-tight)",
-                marginBottom: "1.25rem",
+                marginBottom: "1.75rem",
               }}
             >
               {t.title}
             </h1>
-            <p
-              style={{
-                fontSize: "var(--text-body-lg)",
-                color: "var(--color-text-muted)",
-                lineHeight: "var(--leading-body)",
-                marginBottom: "1.85rem",
-                maxWidth: "52ch",
-              }}
-            >
-              {t.subtitle}
-            </p>
-            <div className="flex flex-wrap items-center gap-3 mb-6">
+            <div className="flex flex-wrap items-center gap-3">
               <a
                 href="#closing"
                 className="ct-btn-transition inline-flex items-center gap-1.5"
@@ -363,13 +341,6 @@ export default function CorporateTrustDemo({ lang = "en" }: { lang?: Locale }) {
                 {t.readDocs}
               </a>
             </div>
-            <p
-              className="flex items-center gap-2 text-xs font-medium"
-              style={{ color: "var(--color-text-muted)" }}
-            >
-              <Shield className="w-3.5 h-3.5 shrink-0" style={{ color: "var(--color-accent)" }} aria-hidden="true" />
-              <span>{t.assurance}</span>
-            </p>
           </div>
 
           {/* Right Live Animated Settlement Ledger */}
@@ -664,19 +635,7 @@ export default function CorporateTrustDemo({ lang = "en" }: { lang?: Locale }) {
         <Reveal>
           <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-10">
             <div className="max-w-2xl">
-              <p
-                style={{
-                  fontSize: "0.75rem",
-                  fontWeight: 600,
-                  letterSpacing: "0.08em",
-                  color: "var(--color-accent)",
-                  marginBottom: "0.5rem",
-                }}
-              >
-                {t.routingEyebrow}
-              </p>
               <h2
-                className="mb-2.5"
                 style={{
                   fontFamily: "var(--font-display)",
                   fontSize: "var(--text-section)",
@@ -687,9 +646,6 @@ export default function CorporateTrustDemo({ lang = "en" }: { lang?: Locale }) {
               >
                 {t.routingTitle}
               </h2>
-              <p style={{ color: "var(--color-text-muted)", lineHeight: "var(--leading-body)" }}>
-                {t.routingSubtitle}
-              </p>
             </div>
 
             <div
@@ -1050,19 +1006,7 @@ export default function CorporateTrustDemo({ lang = "en" }: { lang?: Locale }) {
         <div style={{ maxWidth: "var(--container-max)", margin: "0 auto" }}>
           <Reveal>
             <div className="max-w-2xl mb-8">
-              <p
-                style={{
-                  fontSize: "0.75rem",
-                  fontWeight: 600,
-                  letterSpacing: "0.08em",
-                  color: "var(--color-accent)",
-                  marginBottom: "0.5rem",
-                }}
-              >
-                {t.guardrailEyebrow}
-              </p>
               <h2
-                className="mb-2.5"
                 style={{
                   fontFamily: "var(--font-display)",
                   fontSize: "var(--text-section)",
@@ -1073,9 +1017,6 @@ export default function CorporateTrustDemo({ lang = "en" }: { lang?: Locale }) {
               >
                 {t.guardrailTitle}
               </h2>
-              <p style={{ color: "var(--color-text-muted)", lineHeight: "var(--leading-body)" }}>
-                {t.guardrailSubtitle}
-              </p>
             </div>
           </Reveal>
 
@@ -1300,19 +1241,7 @@ export default function CorporateTrustDemo({ lang = "en" }: { lang?: Locale }) {
       >
         <Reveal>
           <div className="max-w-2xl mb-10">
-            <p
-              style={{
-                fontSize: "0.75rem",
-                fontWeight: 600,
-                letterSpacing: "0.08em",
-                color: "var(--color-accent)",
-                marginBottom: "0.5rem",
-              }}
-            >
-              {t.capEyebrow}
-            </p>
             <h2
-              className="mb-2.5"
               style={{
                 fontFamily: "var(--font-display)",
                 fontSize: "var(--text-section)",
@@ -1323,9 +1252,6 @@ export default function CorporateTrustDemo({ lang = "en" }: { lang?: Locale }) {
             >
               {t.capTitle}
             </h2>
-            <p style={{ color: "var(--color-text-muted)", lineHeight: "var(--leading-body)" }}>
-              {t.capSubtitle}
-            </p>
           </div>
         </Reveal>
 
@@ -1411,19 +1337,7 @@ export default function CorporateTrustDemo({ lang = "en" }: { lang?: Locale }) {
           <Reveal>
             <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-9">
               <div className="max-w-2xl">
-                <p
-                  style={{
-                    fontSize: "0.75rem",
-                    fontWeight: 600,
-                    letterSpacing: "0.08em",
-                    color: "var(--color-accent)",
-                    marginBottom: "0.5rem",
-                  }}
-                >
-                  {t.caseEyebrow}
-                </p>
                 <h2
-                  className="mb-2.5"
                   style={{
                     fontFamily: "var(--font-display)",
                     fontSize: "var(--text-section)",
@@ -1434,9 +1348,6 @@ export default function CorporateTrustDemo({ lang = "en" }: { lang?: Locale }) {
                 >
                   {t.caseTitle}
                 </h2>
-                <p style={{ color: "var(--color-text-muted)", lineHeight: "var(--leading-body)" }}>
-                  {t.caseSubtitle}
-                </p>
               </div>
 
               <div
@@ -1578,12 +1489,6 @@ export default function CorporateTrustDemo({ lang = "en" }: { lang?: Locale }) {
           className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center"
         >
           <div className="lg:col-span-7">
-            <p
-              className="text-xs font-semibold tracking-wider mb-3"
-              style={{ fontFamily: "var(--font-mono)", color: "#93C5FD" }}
-            >
-              {t.closingEyebrow}
-            </p>
             <h2
               style={{
                 fontFamily: "var(--font-display)",
@@ -1591,17 +1496,11 @@ export default function CorporateTrustDemo({ lang = "en" }: { lang?: Locale }) {
                 fontWeight: 600,
                 letterSpacing: "var(--tracking-tight)",
                 lineHeight: 1.15,
-                marginBottom: "0.9rem",
+                marginBottom: "1.5rem",
               }}
             >
               {t.closingTitle}
             </h2>
-            <p
-              className="mb-6 max-w-xl"
-              style={{ color: "#CBD5E1", lineHeight: "var(--leading-body)" }}
-            >
-              {t.closingDesc}
-            </p>
 
             <div className="flex flex-wrap items-center gap-3">
               <a

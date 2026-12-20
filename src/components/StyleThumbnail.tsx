@@ -64,10 +64,6 @@ export function StyleThumbnail({ meta }: { meta: StyleMeta }) {
           </div>
         </div>
 
-        <div className="flex items-center justify-between text-[8px] font-mono opacity-75">
-          <span>blur(28px)</span>
-          <span>R_outer = R_inner + pad</span>
-        </div>
       </div>
     );
   }
@@ -118,13 +114,6 @@ export function StyleThumbnail({ meta }: { meta: StyleMeta }) {
           </div>
         </div>
 
-        <div className="flex items-center gap-2 font-mono text-[8px] text-slate-300">
-          <span className="text-cyan-300">3D TILT</span>
-          <span>{"//"}</span>
-          <span className="text-lime-300">WEBGPU</span>
-          <span>{"//"}</span>
-          <span className="text-rose-400">HOLO FOIL</span>
-        </div>
       </div>
     );
   }
@@ -180,13 +169,6 @@ export function StyleThumbnail({ meta }: { meta: StyleMeta }) {
           </div>
         </div>
 
-        <div
-          className="flex justify-between border-t pt-1.5 font-mono text-[8px] opacity-70"
-          style={{ borderColor: "rgba(25, 23, 21, 0.16)" }}
-        >
-          <span>KYOTO · COPENHAGEN</span>
-          <span>1px HAIRLINE</span>
-        </div>
       </div>
     );
   }
@@ -238,10 +220,6 @@ export function StyleThumbnail({ meta }: { meta: StyleMeta }) {
           </div>
         </div>
 
-        <div className="flex items-center justify-between font-mono text-[8px] text-neutral-500">
-          <span>Workspace Sandbox</span>
-          <span>Monthly / Annual -20%</span>
-        </div>
       </div>
     );
   }
@@ -291,13 +269,6 @@ export function StyleThumbnail({ meta }: { meta: StyleMeta }) {
           </svg>
         </div>
 
-        <div
-          className="flex justify-between font-mono text-[8px]"
-          style={{ color: accent || "#C9A96E" }}
-        >
-          <span>84H RESERVE</span>
-          <span>28,800 VPH</span>
-        </div>
       </div>
     );
   }
@@ -344,10 +315,6 @@ export function StyleThumbnail({ meta }: { meta: StyleMeta }) {
           </div>
         </div>
 
-        <div className="flex items-center justify-between font-mono text-[8px] font-bold">
-          <span>2px BORDER</span>
-          <span>4px 4px 0 #111</span>
-        </div>
       </div>
     );
   }
@@ -509,19 +476,14 @@ export function StyleThumbnail({ meta }: { meta: StyleMeta }) {
   if (meta.slug === "progress-bars") {
     return (
       <div
-        className="relative flex h-48 w-full flex-col justify-between overflow-hidden p-5 select-none"
+        className="relative flex h-48 w-full flex-col justify-center overflow-hidden p-5 select-none"
         style={{
           background:
             "radial-gradient(60% 70% at 18% 15%, rgba(0, 102, 255, 0.12), transparent 70%), #F8FAFC",
           color: ink || "#0F172A",
         }}
       >
-        <div className="flex items-center justify-between text-[9px] font-mono text-slate-500">
-          <span>progress-bars</span>
-          <span className="font-semibold text-[#0066FF]">68%</span>
-        </div>
-
-        <div className="my-auto space-y-3">
+        <div className="space-y-3">
           {/* Fluid Bar */}
           <div className="rounded-xl border border-slate-200/80 bg-white p-3 shadow-xs">
             <div className="h-2.5 w-full overflow-hidden rounded-full bg-slate-100">
@@ -562,10 +524,6 @@ export function StyleThumbnail({ meta }: { meta: StyleMeta }) {
           </div>
         </div>
 
-        <div className="flex items-center justify-between text-[8px] font-mono text-slate-400">
-          <span>6 variants</span>
-          <span>{'role="progressbar"'}</span>
-        </div>
       </div>
     );
   }
@@ -573,7 +531,7 @@ export function StyleThumbnail({ meta }: { meta: StyleMeta }) {
   if (meta.slug === "loading-orbitals") {
     return (
       <div
-        className="relative flex h-48 w-full flex-col justify-between overflow-hidden p-5 select-none"
+        className="relative flex h-48 w-full flex-col justify-center overflow-hidden p-5 select-none"
         style={{
           backgroundColor: canvas || "#09090B",
           backgroundImage:
@@ -581,12 +539,7 @@ export function StyleThumbnail({ meta }: { meta: StyleMeta }) {
           color: "#F8FAFC",
         }}
       >
-        <div className="flex items-center justify-between text-[9px] font-mono text-slate-400">
-          <span>loading-orbitals</span>
-          <span className="text-[#CCFF00]">8 loaders</span>
-        </div>
-
-        <div className="my-auto grid grid-cols-3 items-center justify-items-center gap-3">
+        <div className="grid grid-cols-3 items-center justify-items-center gap-3">
           {/* Dual Arc Orbital */}
           <div className="relative flex h-12 w-12 items-center justify-center rounded-xl border border-white/10 bg-[#13131A]">
             <svg viewBox="0 0 36 36" className="codex-thumb-spin h-7 w-7" aria-hidden="true">
@@ -609,10 +562,6 @@ export function StyleThumbnail({ meta }: { meta: StyleMeta }) {
           </div>
         </div>
 
-        <div className="flex items-center justify-between text-[8px] font-mono text-slate-500">
-          <span>Dark / Light stage</span>
-          <span>{'role="status"'}</span>
-        </div>
       </div>
     );
   }
@@ -620,18 +569,13 @@ export function StyleThumbnail({ meta }: { meta: StyleMeta }) {
   if (meta.slug === "step-indicators") {
     return (
       <div
-        className="relative flex h-48 w-full flex-col justify-between overflow-hidden p-5 select-none"
+        className="relative flex h-48 w-full flex-col justify-center overflow-hidden p-5 select-none"
         style={{
           backgroundColor: canvas || "#0B0D12",
           color: "#F8FAFC",
         }}
       >
-        <div className="flex items-center justify-between text-[9px] font-mono text-slate-400">
-          <span>step-indicators</span>
-          <span className="text-[#34D399]">Step 3 / 4</span>
-        </div>
-
-        <div className="my-auto space-y-3">
+        <div className="space-y-3">
           {/* Horizontal Stepper */}
           <div className="rounded-xl border border-white/10 bg-[#141821] p-3.5">
             <div className="flex items-center gap-1.5">
@@ -661,10 +605,6 @@ export function StyleThumbnail({ meta }: { meta: StyleMeta }) {
           </div>
         </div>
 
-        <div className="flex items-center justify-between text-[8px] font-mono text-slate-500">
-          <span>CI/CD & Checkout</span>
-          <span>4 workflows</span>
-        </div>
       </div>
     );
   }
@@ -672,15 +612,10 @@ export function StyleThumbnail({ meta }: { meta: StyleMeta }) {
   if (meta.slug === "skeleton-shimmer") {
     return (
       <div
-        className="relative flex h-48 w-full flex-col justify-between overflow-hidden p-5 select-none"
+        className="relative flex h-48 w-full flex-col justify-center overflow-hidden p-5 select-none"
         style={{ backgroundColor: canvas || "#FAFAFA", color: "#0F172A" }}
       >
-        <div className="flex items-center justify-between text-[9px] font-mono text-slate-500">
-          <span>skeleton-shimmer</span>
-          <span className="text-[#2563EB]">0 CLS</span>
-        </div>
-
-        <div className="my-auto rounded-xl border border-slate-200 bg-white p-3 shadow-xs">
+        <div className="rounded-xl border border-slate-200 bg-white p-3 shadow-xs">
           <div className="flex items-center gap-3">
             <div className="codex-thumb-shimmer relative h-10 w-10 shrink-0 overflow-hidden rounded-full bg-[#E9EDF3]" />
             <div className="flex-1 space-y-2">
@@ -694,10 +629,6 @@ export function StyleThumbnail({ meta }: { meta: StyleMeta }) {
           </div>
         </div>
 
-        <div className="flex items-center justify-between text-[8px] font-mono text-slate-400">
-          <span>Skeleton ↔ Loaded</span>
-          <span>5 patterns</span>
-        </div>
       </div>
     );
   }
@@ -705,15 +636,10 @@ export function StyleThumbnail({ meta }: { meta: StyleMeta }) {
   if (meta.slug === "toast-notifications") {
     return (
       <div
-        className="relative flex h-48 w-full flex-col justify-between overflow-hidden p-5 select-none"
+        className="relative flex h-48 w-full flex-col justify-center overflow-hidden p-5 select-none"
         style={{ backgroundColor: canvas || "#F7F8FA", color: "#0F172A" }}
       >
-        <div className="flex items-center justify-between text-[9px] font-mono text-slate-500">
-          <span>toast-notifications</span>
-          <span>4 themes</span>
-        </div>
-
-        <div className="my-auto space-y-2">
+        <div className="space-y-2">
           <div className="flex items-center justify-between rounded-lg border border-emerald-200 bg-white px-3 py-2 shadow-xs">
             <div className="flex items-center gap-2">
               <span className="h-2 w-2 rounded-full bg-[#10B981]" />
@@ -730,10 +656,6 @@ export function StyleThumbnail({ meta }: { meta: StyleMeta }) {
           </div>
         </div>
 
-        <div className="flex items-center justify-between text-[8px] font-mono text-slate-400">
-          <span>{'aria-live="polite"'}</span>
-          <span>Live playground</span>
-        </div>
       </div>
     );
   }
@@ -741,15 +663,10 @@ export function StyleThumbnail({ meta }: { meta: StyleMeta }) {
   if (meta.slug === "tactile-controls") {
     return (
       <div
-        className="relative flex h-48 w-full flex-col justify-between overflow-hidden p-5 select-none"
+        className="relative flex h-48 w-full flex-col justify-center overflow-hidden p-5 select-none"
         style={{ backgroundColor: canvas || "#FCFCFA", color: "#111111" }}
       >
-        <div className="flex items-center justify-between text-[9px] font-mono text-neutral-500">
-          <span>tactile-controls</span>
-          <span>6 controls</span>
-        </div>
-
-        <div className="my-auto flex flex-col items-center gap-2.5">
+        <div className="flex flex-col items-center gap-2.5">
           <div className="flex items-center gap-2.5">
             <span
               className="rounded-lg px-3 py-1.5 text-[10px] font-semibold text-white"
@@ -774,10 +691,6 @@ export function StyleThumbnail({ meta }: { meta: StyleMeta }) {
           </div>
         </div>
 
-        <div className="flex items-center justify-between text-[8px] font-mono text-neutral-400">
-          <span>Idle → Spin → Done</span>
-          <span>Copy CSS</span>
-        </div>
       </div>
     );
   }
@@ -816,11 +729,6 @@ export function StyleThumbnail({ meta }: { meta: StyleMeta }) {
         </div>
       </div>
 
-      <div className="flex gap-1.5 font-mono text-[8px] opacity-70 truncate">
-        {meta.tags.slice(0, 3).map((tag) => (
-          <span key={tag}>#{tag}</span>
-        ))}
-      </div>
     </div>
   );
 }
