@@ -1,0 +1,56 @@
+:root {
+  /* Desktop Wallpaper Themes */
+  --color-bg: #efe9dc;
+  --color-bg-sand: #efe9dc;
+  --color-bg-mint: #dcede7;
+  --color-bg-dusk: #e4e0ef;
+  --color-dot-grid: rgba(26, 23, 21, 0.14);
+
+  /* Window Surfaces & Ink */
+  --color-surface: #faf7f0;
+  --color-surface-alt: #f2ece0;
+  --color-surface-white: #ffffff;
+  --color-terminal-bg: #1a1715;
+  --color-terminal-text: #faf7f0;
+  --color-terminal-accent: #2ee5c8;
+  --color-text: #1a1715;
+  --color-text-muted: #544c44;
+  --color-border: #1a1715;
+
+  /* Studio Signal Accents */
+  --color-coral: #ff5a36;
+  --color-teal: #00a896;
+  --color-cobalt: #2563eb;
+  --color-amber: #f5b700;
+  --color-on-accent: #faf7f0;
+
+  /* Typography */
+  --font-display: var(--font-space-grotesk), "Space Grotesk", "Inter", sans-serif;
+  --font-body: var(--font-inter), "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: var(--font-jetbrains-mono), "JetBrains Mono", ui-monospace, monospace;
+
+  --text-hero: clamp(2.1rem, 4.4vw, 3.5rem);
+  --text-section: clamp(1.35rem, 2.4vw, 1.9rem);
+  --text-titlebar: 0.78rem;
+  --text-body: 0.9rem;
+  --text-mono-sm: 0.76rem;
+
+  --tracking-tight: -0.03em;
+  --leading-tight: 1.05;
+  --leading-body: 1.45;
+
+  /* Retro Window Geometry & Hard Shadows */
+  --border-width: 2px;
+  --radius-window: 8px;
+  --radius-control: 5px;
+  --radius-pill: 9999px;
+
+  --shadow-window: 4px 4px 0 #1a1715;
+  --shadow-window-active: 6px 6px 0 #1a1715;
+  --shadow-btn: 2px 2px 0 #1a1715;
+  --shadow-dock: 5px 5px 0 #1a1715;
+
+  --container-max: 1240px;
+  --ease-snap: cubic-bezier(0.2, 0, 0, 1);
+  --duration-snap: 120ms;
+}

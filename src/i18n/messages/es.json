@@ -18,7 +18,12 @@
     "mainNavAria": "Navegación principal",
     "switchLangAria": "Cambiar idioma de la interfaz",
     "pages": "Páginas",
-    "components": "Componentes"
+    "components": "Componentes",
+    "allPages": "Todos los estilos de página",
+    "allComponents": "Todos los componentes UI",
+    "categoriesHeading": "Categorías",
+    "featuredHeading": "Destacados",
+    "menuAria": "Alternar menú de navegación"
   },
   "categories": {
     "hardware": "Hardware y producto",
@@ -29,7 +34,8 @@
     "developer-saas": "SaaS para desarrolladores",
     "progress": "Progreso y pasos",
     "loading": "Carga y espera",
-    "feedback": "Feedback y controles"
+    "feedback": "Feedback y controles",
+    "interactive": "Creativos y movimiento"
   },
   "hero": {
     "badge": "ESTÁNDARES DE DISEÑO OPEN-SOURCE PARA IA",
@@ -37,7 +43,11 @@
     "subtitle": "Explora páginas de referencia interactivas en vivo para personas y copia especificaciones DESIGN.md + tokens CSS legibles por máquinas que cualquier agente de IA puede ejecutar sin deriva estética.",
     "primaryCta": "Explorar estándares",
     "secondaryCta": "Leer /llms.txt",
-    "aiReadyNote": "Compatible con Cursor, Claude Code, Antigravity, Gemini y GPT"
+    "aiReadyNote": "Compatible con Cursor, Claude Code, Antigravity, Gemini y GPT",
+    "surfaceHuman": "Humano · UI en vivo",
+    "surfaceAi": "Agente IA · /specs",
+    "openStandard": "Abrir estándar",
+    "statsSummary": "{pages} páginas · {components} kits · {locales} idiomas"
   },
   "workflow": {
     "step1Title": "1. Elige un estándar visual en vivo",

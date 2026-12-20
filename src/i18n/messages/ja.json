@@ -18,7 +18,12 @@
     "mainNavAria": "メインナビゲーション",
     "switchLangAria": "表示言語を切り替え",
     "pages": "ページ",
-    "components": "コンポーネント"
+    "components": "コンポーネント",
+    "allPages": "すべてのページスタイル",
+    "allComponents": "すべてのUIコンポーネント",
+    "categoriesHeading": "カテゴリー",
+    "featuredHeading": "ピックアップ",
+    "menuAria": "ナビゲーションメニューを切替"
   },
   "categories": {
     "hardware": "ハードウェア・製品",
@@ -29,7 +34,8 @@
     "developer-saas": "開発者向け SaaS",
     "progress": "進捗・ステッパー",
     "loading": "ローディング",
-    "feedback": "フィードバック"
+    "feedback": "フィードバック",
+    "interactive": "クリエイティブ＆モーション"
   },
   "hero": {
     "badge": "AI 向け厳選オープンソースデザイン標準",
@@ -37,7 +43,11 @@
     "subtitle": "人間が操作できるライブベンチマークページと、AI コーディングエージェントがデザインのブレなく実装できる機械可読の DESIGN.md 仕様 + CSS トークンを提供します。",
     "primaryCta": "デザイン標準を見る",
     "secondaryCta": "/llms.txt を読む",
-    "aiReadyNote": "Cursor、Claude Code、Antigravity、Gemini、GPT に対応"
+    "aiReadyNote": "Cursor、Claude Code、Antigravity、Gemini、GPT に対応",
+    "surfaceHuman": "人間向け · ライブUI",
+    "surfaceAi": "AI向け · /specs",
+    "openStandard": "ワークベンチを開く",
+    "statsSummary": "{pages} 種のページ · {components} 種のキット · {locales} 言語"
   },
   "workflow": {
     "step1Title": "1. ライブ標準スタイルを選ぶ",

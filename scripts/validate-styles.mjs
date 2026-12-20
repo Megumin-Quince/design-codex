@@ -102,7 +102,7 @@ for (const slug of styleFolders) {
         "enterprise",
         "developer-saas",
       ];
-      const COMPONENT_CATEGORIES = ["progress", "loading", "feedback"];
+      const COMPONENT_CATEGORIES = ["interactive", "progress", "loading", "feedback"];
       if (!["page", "component"].includes(meta.kind)) {
         errors.push(`[${slug}] meta.json "kind" must be "page" or "component" (got ${meta.kind})`);
       } else if (meta.kind === "page" && !PAGE_CATEGORIES.includes(meta.category)) {

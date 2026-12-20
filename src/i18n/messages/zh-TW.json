@@ -18,7 +18,12 @@
     "mainNavAria": "主導覽",
     "switchLangAria": "切換介面語言",
     "pages": "整頁風格",
-    "components": "高頻元件"
+    "components": "高頻元件",
+    "allPages": "全部整頁風格",
+    "allComponents": "全部高頻元件",
+    "categoriesHeading": "分類篩選",
+    "featuredHeading": "精選直達",
+    "menuAria": "切換導覽選單"
   },
   "categories": {
     "hardware": "硬體發表頁",
@@ -29,7 +34,8 @@
     "developer-saas": "開發者 SaaS",
     "progress": "進度條與步驟",
     "loading": "等待與載入",
-    "feedback": "回饋與微控制項"
+    "feedback": "回饋與微控制項",
+    "interactive": "創意與動效元件"
   },
   "hero": {
     "badge": "面向 AI 開發的開源設計標準庫",
@@ -37,7 +43,11 @@
     "subtitle": "為人打造的可互動標竿 Demo，給 AI 讀取的結構化 DESIGN.md 規範與 CSS Tokens。一鍵複製標準包或直連 /specs 介面，讓任何 AI 穩定還原頂級審美。",
     "primaryCta": "瀏覽設計標準",
     "secondaryCta": "檢視 /llms.txt",
-    "aiReadyNote": "支援 Cursor、Claude Code、Antigravity、Gemini 與 GPT"
+    "aiReadyNote": "支援 Cursor、Claude Code、Antigravity、Gemini 與 GPT",
+    "surfaceHuman": "人類視角 · 活網頁",
+    "surfaceAi": "AI 視角 · /specs",
+    "openStandard": "開啟完整工作台",
+    "statsSummary": "{pages} 套整頁風格 · {components} 套元件套件 · {locales} 種語言"
   },
   "workflow": {
     "step1Title": "1. 挑選出眾的即時網頁風格",

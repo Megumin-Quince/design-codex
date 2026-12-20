@@ -1,0 +1,107 @@
+{
+  "slug": "spatial-canvas",
+  "version": "1.0.0",
+  "kind": "page",
+  "name": {
+    "en": "Spatial Blueprint Canvas",
+    "zh-CN": "空间蓝图无限画布",
+    "zh-TW": "空間藍圖無限畫布",
+    "ja": "空間ブループリント・キャンバス",
+    "ko": "공간 블루프린트 캔버스",
+    "es": "Lienzo espacial de planos",
+    "fr": "Canevas spatial d'architecture",
+    "de": "Räumlicher Blueprint-Canvas"
+  },
+  "tagline": {
+    "en": "Architectural dot-grid canvas homepage with selectable artboards, SVG Bézier wires, creatable sticky notes, multiplayer cursors, and live CSS token inspector.",
+    "zh-CN": "工程点阵无限画布首页，支持可选中画板节点、SVG 贝塞尔连线、可新建/删除便利贴、协作光标动画与实时 CSS 令牌检查器。",
+    "zh-TW": "工程點陣無限畫布首頁，支援可選中畫板節點、SVG 貝茲曲線連線、可新增/刪除便利貼、協作游標動畫與即時 CSS 權杖檢查器。",
+    "ja": "エンジニアリングドットグリッドのキャンバス UI。選択可能なアートボード、SVG ベジェ曲線配線、付箋作成・削除、マルチカーソル、トークンインスペクタを統合。",
+    "ko": "엔지니어링 도트 그리드 캔버스 홈페이지. 선택 가능한 아트보드, SVG 베지어 와이어, 메모 생성/삭제, 멀티플레이어 커서 및 CSS 토큰 인스펙터를 제공합니다.",
+    "es": "Lienzo arquitectónico de puntos con mesas de trabajo seleccionables, cables Bézier SVG, notas adhesivas editables, cursores colaborativos e inspector de tokens CSS.",
+    "fr": "Canevas architectural à grille de points avec plans de travail sélectionnables, câbles Bézier SVG, post-its éditables, curseurs collaboratifs et inspecteur de tokens.",
+    "de": "Architektonischer Punktgitter-Canvas mit wählbaren Artboards, SVG-Bézier-Verbindungen, editierbaren Haftnotizen, Live-Cursorn und CSS-Token-Inspektor."
+  },
+  "description": {
+    "en": "A crisp light-mode spatial workspace design standard inspired by modern infinite-canvas tools, pairing engineering paper textures and blueprint blue focus rings with tactile pastel sticky notes and structured token inspection.",
+    "zh-CN": "受现代无限画布工具启发的清爽浅色空间工作台标准：结合工程纸张质感、蓝图蓝选中态、柔和便利贴色块与结构化设计令牌检查面板。",
+    "zh-TW": "受現代無限畫布工具啟發的清爽淺色空間工作台標準：結合工程紙張質感、藍圖藍選取態、柔和便利貼色塊與結構化設計權杖檢查面板。",
+    "ja": "モダンな無限キャンバスツールに着想を得た明るい空間ワークスペース標準。方眼紙の質感とブループリントブルーの選択枠、パステル付箋、トークン検査パネルを融合。",
+    "ko": "모던 무한 캔버스 도구에서 영감을 받은 라이트 모드 공간 워크스페이스 표준. 설계 도면 질감, 블루프린트 블루 포커스 링, 파스텔 스티키 노트와 토큰 인스펙터를 결합했습니다.",
+    "es": "Estándar espacial de modo claro inspirado en herramientas de lienzo infinito, combinando papel técnico, azul plano, notas pastel y un inspector de tokens estructurado.",
+    "fr": "Standard spatial clair inspiré des outils de canevas infini, associant papier technique, bleu blueprint, post-its pastel et inspecteur de tokens structuré.",
+    "de": "Ein klarer Light-Mode-Standard für räumliche Arbeitsflächen im Stil moderner Infinite-Canvas-Tools mit technischem Punktpapier, Blueprint-Blau, Pastell-Notizen und Token-Inspektor."
+  },
+  "category": "creative-showcase",
+  "colorScheme": "light",
+  "palette": [
+    { "name": "Architectural Paper", "hex": "#F6F7F9" },
+    { "name": "Pure Artboard", "hex": "#FFFFFF" },
+    { "name": "Blueprint Ink", "hex": "#111827" },
+    { "name": "Blueprint Blue", "hex": "#2563EB" },
+    { "name": "Sticky Yellow", "hex": "#FEF08A" },
+    { "name": "Sticky Mint", "hex": "#BBF7D0" },
+    { "name": "Sticky Coral", "hex": "#FECACA" }
+  ],
+  "typography": {
+    "display": "Space Grotesk / Inter",
+    "body": "Inter",
+    "mono": "JetBrains Mono"
+  },
+  "tags": ["spatial-canvas", "dot-grid", "bezier-wires", "multiplayer", "sticky-notes", "light"],
+  "bestFor": {
+    "en": [
+      "Collaborative Canvas & Whiteboard Products",
+      "Design Tool & System Homepages",
+      "Architecture & Workflow Map Showcases",
+      "Interactive Prototyping Studios"
+    ],
+    "zh-CN": [
+      "协作白板与无限画布产品",
+      "设计工具与系统官网",
+      "架构图与工作流展示页",
+      "互动原型设计工作室"
+    ],
+    "zh-TW": [
+      "協作白板與無限畫布產品",
+      "設計工具與系統官網",
+      "架構圖與工作流展示頁",
+      "互動原型設計工作室"
+    ],
+    "ja": [
+      "共同編集キャンバス・ホワイトボード",
+      "デザインツール・デザインシステム公式サイト",
+      "アーキテクチャ図・フロー可視化",
+      "インタラクティブ試作スタジオ"
+    ],
+    "ko": [
+      "협업 캔버스 및 화이트보드 제품",
+      "디자인 툴 및 시스템 홈페이지",
+      "아키텍처 및 워크플로 쇼케이스",
+      "인터랙티브 프로토타이핑 스튜디오"
+    ],
+    "es": [
+      "Productos de pizarra y lienzo colaborativo",
+      "Sitios de herramientas y sistemas de diseño",
+      "Mapas de arquitectura y flujos",
+      "Estudios de prototipado interactivo"
+    ],
+    "fr": [
+      "Outils de tableau blanc et canevas collaboratif",
+      "Sites d'outils et systèmes de design",
+      "Cartographies d'architecture et workflows",
+      "Studios de prototypage interactif"
+    ],
+    "de": [
+      "Kollaborative Canvas- & Whiteboard-Tools",
+      "Design-Tool- & Designsystem-Websites",
+      "Architektur- & Workflow-Visualisierungen",
+      "Interaktive Prototyping-Studios"
+    ]
+  },
+  "verifiedWith": ["Claude", "Gemini", "GPT"],
+  "author": {
+    "name": "Design Codex Core",
+    "github": "Megumin-Quince"
+  }
+}

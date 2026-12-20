@@ -695,6 +695,329 @@ export function StyleThumbnail({ meta }: { meta: StyleMeta }) {
     );
   }
 
+  if (meta.slug === "retro-desktop-os") {
+    return (
+      <div
+        className="relative flex h-48 w-full flex-col justify-center overflow-hidden p-4 select-none"
+        style={{
+          backgroundColor: canvas || "#EFE9DC",
+          backgroundImage:
+            "radial-gradient(rgba(26, 23, 21, 0.14) 1px, transparent 1px)",
+          backgroundSize: "12px 12px",
+        }}
+      >
+        {/* Top OS Menu Strip */}
+        <div className="mb-2.5 flex items-center justify-between border-b-2 border-[#1A1715] bg-[#FAF7F0] px-2.5 py-1 text-[8px] font-bold text-[#1A1715]">
+          <span>SUNSET OS</span>
+          <span className="flex gap-1">
+            <span className="h-2 w-2 rounded-full bg-[#FF5A36]" />
+            <span className="h-2 w-2 rounded-full bg-[#00A896]" />
+            <span className="h-2 w-2 rounded-full bg-[#2563EB]" />
+          </span>
+        </div>
+
+        {/* Overlapping Classic Windows */}
+        <div className="relative mx-auto h-24 w-full max-w-[230px]">
+          <div
+            className="absolute right-0 top-1 w-28 rounded-sm border-2 border-[#1A1715] bg-[#FAF7F0]"
+            style={{ boxShadow: "3px 3px 0 #1A1715" }}
+          >
+            <div className="flex items-center gap-1 border-b-2 border-[#1A1715] bg-[#00A896] px-1.5 py-0.5">
+              <span className="h-1.5 w-1.5 border border-[#1A1715] bg-[#FAF7F0]" />
+              <span className="h-0.5 flex-1 bg-[#1A1715]/40" />
+            </div>
+            <div className="flex items-center justify-center gap-1.5 p-2.5">
+              <span className="h-5 w-5 rounded-full border-2 border-[#1A1715] bg-[#EFE9DC]" />
+              <span className="h-5 w-5 rounded-full border-2 border-[#1A1715] bg-[#FF5A36]" />
+            </div>
+          </div>
+
+          <div
+            className="absolute left-0 top-4 w-32 rounded-sm border-2 border-[#1A1715] bg-[#FAF7F0]"
+            style={{ boxShadow: "4px 4px 0 #1A1715" }}
+          >
+            <div className="flex items-center gap-1 border-b-2 border-[#1A1715] bg-[#FF5A36] px-1.5 py-0.5">
+              <span className="h-1.5 w-1.5 border border-[#1A1715] bg-[#FAF7F0]" />
+              <span className="h-0.5 flex-1 bg-[#1A1715]/40" />
+            </div>
+            <div className="grid grid-cols-6 gap-1 p-2">
+              {[
+                0, 1, 0, 0, 1, 0,
+                1, 1, 1, 1, 1, 1,
+                0, 1, 1, 1, 1, 0,
+                0, 0, 1, 1, 0, 0,
+              ].map((on, i) => (
+                <span
+                  key={i}
+                  className="h-2.5 w-full rounded-[1px]"
+                  style={{
+                    backgroundColor: on ? "#FF5A36" : "#E5DEC9",
+                  }}
+                />
+              ))}
+            </div>
+          </div>
+        </div>
+
+        {/* Mini Dock */}
+        <div className="mx-auto mt-2 flex items-center gap-1.5 rounded-full border-2 border-[#1A1715] bg-[#FAF7F0] px-2.5 py-1">
+          <span className="h-2.5 w-2.5 rounded-xs bg-[#FF5A36]" />
+          <span className="h-2.5 w-2.5 rounded-xs bg-[#00A896]" />
+          <span className="h-2.5 w-2.5 rounded-xs bg-[#2563EB]" />
+          <span className="h-2.5 w-2.5 rounded-xs bg-[#1A1715]" />
+        </div>
+      </div>
+    );
+  }
+
+  if (meta.slug === "bento-spotlight") {
+    return (
+      <div
+        className="relative flex h-48 w-full flex-col justify-center overflow-hidden p-5 select-none"
+        style={{
+          backgroundColor: canvas || "#07080B",
+          backgroundImage:
+            "radial-gradient(60% 55% at 50% 0%, rgba(56, 189, 248, 0.28), transparent 72%)",
+        }}
+      >
+        <div className="grid grid-cols-3 gap-2">
+          <div className="col-span-2 relative overflow-hidden rounded-xl border border-sky-400/50 bg-[#101218] p-3">
+            <div className="h-1.5 w-12 rounded-full bg-sky-400/80" />
+            <svg viewBox="0 0 120 34" className="mt-2 h-8 w-full" aria-hidden="true">
+              <path
+                d="M6 17 C36 2, 84 32, 114 17"
+                fill="none"
+                stroke="#38BDF8"
+                strokeWidth="1.5"
+                strokeDasharray="6 4"
+              />
+              <circle cx="8" cy="17" r="3.5" fill="#38BDF8" />
+              <circle cx="60" cy="17" r="4.5" fill="#B4FF39" />
+              <circle cx="112" cy="17" r="3.5" fill="#FB7185" />
+            </svg>
+          </div>
+          <div className="rounded-xl border border-white/15 bg-[#101218] p-3 flex flex-col items-center justify-center gap-1.5">
+            <span className="h-6 w-6 rounded-lg bg-gradient-to-br from-sky-400 to-lime-300 opacity-90" />
+            <span className="h-1.5 w-8 rounded-full bg-white/25" />
+          </div>
+          <div className="rounded-xl border border-white/15 bg-[#101218] p-2.5 flex items-center justify-center gap-1">
+            <span className="h-5 w-5 rounded border border-white/20 bg-white/10" />
+            <span className="h-5 w-5 rounded border border-sky-400/60 bg-sky-400/20" />
+          </div>
+          <div className="col-span-2 rounded-xl border border-white/15 bg-[#101218] p-3 flex items-center justify-between gap-3">
+            <div className="flex gap-1.5">
+              <span className="h-2.5 w-8 rounded-full bg-white/20" />
+              <span className="h-2.5 w-14 rounded-full bg-lime-300/80" />
+            </div>
+            <span className="h-4 w-4 rounded-full bg-sky-400/30 ring-2 ring-sky-400/70" />
+          </div>
+        </div>
+      </div>
+    );
+  }
+
+  if (meta.slug === "spatial-canvas") {
+    return (
+      <div
+        className="relative flex h-48 w-full flex-col justify-center overflow-hidden p-4 select-none"
+        style={{
+          backgroundColor: canvas || "#F6F7F9",
+          backgroundImage:
+            "radial-gradient(rgba(17, 24, 39, 0.16) 1px, transparent 1px)",
+          backgroundSize: "14px 14px",
+        }}
+      >
+        <div className="relative mx-auto h-32 w-full max-w-[240px]">
+          {/* Curved Bezier Connector */}
+          <svg
+            viewBox="0 0 240 128"
+            className="absolute inset-0 h-full w-full"
+            aria-hidden="true"
+          >
+            <path
+              d="M78 44 C112 44, 118 76, 150 76"
+              fill="none"
+              stroke="#2563EB"
+              strokeWidth="2"
+              strokeDasharray="4 3"
+            />
+            <circle cx="78" cy="44" r="3" fill="#2563EB" />
+            <circle cx="150" cy="76" r="3" fill="#2563EB" />
+          </svg>
+
+          {/* Left Artboard Node */}
+          <div className="absolute left-2 top-4 w-20 rounded-lg border-2 border-[#2563EB] bg-white p-2 shadow-sm">
+            <div className="h-2 w-10 rounded bg-blue-600/80" />
+            <div className="mt-1.5 h-1.5 w-full rounded bg-slate-200" />
+            <div className="mt-1 h-1.5 w-2/3 rounded bg-slate-200" />
+          </div>
+
+          {/* Right Artboard Node */}
+          <div className="absolute right-2 top-11 w-20 rounded-lg border border-slate-300 bg-white p-2 shadow-sm">
+            <div className="h-8 w-full rounded bg-slate-100" />
+            <div className="mt-1.5 h-1.5 w-10 rounded bg-slate-300" />
+          </div>
+
+          {/* Sticky Note */}
+          <div
+            className="absolute bottom-2 left-10 h-11 w-14 rounded-sm border border-amber-300 bg-[#FEF08A] p-1.5 shadow-sm"
+            style={{ transform: "rotate(-4deg)" }}
+          >
+            <div className="h-1 w-8 rounded bg-amber-600/40" />
+            <div className="mt-1 h-1 w-6 rounded bg-amber-600/30" />
+          </div>
+
+          {/* Collaborator Cursor */}
+          <svg
+            viewBox="0 0 18 18"
+            className="codex-thumb-pulse absolute right-11 top-4 h-4 w-4"
+            aria-hidden="true"
+          >
+            <polygon points="2,2 15,8 9,10 7,16" fill="#2563EB" stroke="#FFFFFF" strokeWidth="1.2" />
+          </svg>
+        </div>
+      </div>
+    );
+  }
+
+  if (meta.slug === "spotlight-cards") {
+    return (
+      <div
+        className="relative flex h-48 w-full items-center justify-center overflow-hidden p-5 select-none"
+        style={{
+          backgroundColor: canvas || "#07080C",
+          backgroundImage:
+            "radial-gradient(50% 60% at 30% 30%, rgba(56, 189, 248, 0.2), transparent 70%), radial-gradient(50% 60% at 75% 75%, rgba(167, 139, 250, 0.22), transparent 70%)",
+        }}
+      >
+        <div
+          className="relative h-28 w-44 rounded-2xl p-[1.5px]"
+          style={{
+            background:
+              "linear-gradient(125deg, #38BDF8, #A78BFA, rgba(255,255,255,0.12), #CCFF00)",
+            transform: "perspective(520px) rotateY(-12deg) rotateX(6deg)",
+            boxShadow: "0 18px 40px -16px rgba(56, 189, 248, 0.38)",
+          }}
+        >
+          <div className="relative flex h-full w-full flex-col justify-between overflow-hidden rounded-[14.5px] bg-[#11131A] p-3.5">
+            <div
+              className="pointer-events-none absolute -right-6 -top-6 h-20 w-20 rounded-full"
+              style={{
+                background:
+                  "radial-gradient(circle, rgba(255,255,255,0.28), transparent 70%)",
+              }}
+            />
+            <div className="h-2 w-12 rounded-full bg-gradient-to-r from-sky-400 to-violet-400" />
+            <div className="space-y-1.5">
+              <div className="h-2 w-24 rounded-full bg-white/80" />
+              <div className="h-1.5 w-16 rounded-full bg-white/25" />
+            </div>
+            <div className="flex gap-1.5">
+              <span className="h-3 w-3 rounded-full bg-sky-400" />
+              <span className="h-3 w-3 rounded-full bg-violet-400" />
+              <span className="h-3 w-3 rounded-full bg-lime-300" />
+            </div>
+          </div>
+        </div>
+      </div>
+    );
+  }
+
+  if (meta.slug === "magnetic-dock") {
+    return (
+      <div
+        className="relative flex h-48 w-full flex-col items-center justify-center gap-5 overflow-hidden p-5 select-none"
+        style={{
+          backgroundColor: canvas || "#09090D",
+          backgroundImage:
+            "radial-gradient(60% 55% at 50% 80%, rgba(56, 189, 248, 0.16), transparent 70%)",
+        }}
+      >
+        {/* Dynamic Island Capsule */}
+        <div className="flex items-center gap-2 rounded-full border border-white/15 bg-black px-3.5 py-1.5 shadow-lg">
+          <span className="h-2 w-2 rounded-full bg-emerald-400" />
+          <div className="flex items-end gap-0.5 h-3">
+            <span className="codex-thumb-pulse h-2 w-0.5 rounded-full bg-sky-400" />
+            <span className="codex-thumb-pulse h-3 w-0.5 rounded-full bg-lime-300" />
+            <span className="codex-thumb-pulse h-1.5 w-0.5 rounded-full bg-sky-400" />
+          </div>
+          <span className="h-1.5 w-10 rounded-full bg-white/25" />
+        </div>
+
+        {/* Floating Dock with Magnified Center Tile */}
+        <div className="flex items-end gap-2 rounded-2xl border border-white/15 bg-white/8 px-3.5 py-2 backdrop-blur-md">
+          <span className="h-7 w-7 rounded-xl bg-white/15 border border-white/15" />
+          <span className="h-8 w-8 rounded-xl bg-sky-400/25 border border-sky-400/40" />
+          <span className="h-11 w-11 -translate-y-1.5 rounded-2xl bg-gradient-to-br from-sky-400 to-indigo-500 shadow-lg shadow-sky-500/35 ring-1 ring-white/40" />
+          <span className="h-8 w-8 rounded-xl bg-lime-300/20 border border-lime-300/40" />
+          <span className="h-7 w-7 rounded-xl bg-white/15 border border-white/15" />
+        </div>
+      </div>
+    );
+  }
+
+  if (meta.slug === "kinetic-typography") {
+    return (
+      <div
+        className="relative flex h-48 w-full flex-col items-center justify-center gap-3 overflow-hidden p-5 select-none"
+        style={{
+          backgroundColor: canvas || "#08090C",
+          backgroundImage:
+            "radial-gradient(50% 60% at 50% 50%, rgba(251, 191, 36, 0.14), transparent 72%)",
+        }}
+      >
+        {/* Split-Flap Character Plates */}
+        <div className="flex items-center gap-1.5 font-mono text-lg font-bold text-amber-300">
+          {["S", "H", "I", "P"].map((ch) => (
+            <span
+              key={ch}
+              className="relative flex h-12 w-10 items-center justify-center rounded-md border border-white/15 bg-[#161922] shadow-md"
+            >
+              <span
+                aria-hidden="true"
+                className="absolute inset-x-0 top-1/2 h-px bg-black/80"
+              />
+              <span>{ch}</span>
+            </span>
+          ))}
+        </div>
+
+        <div className="h-1 w-28 rounded-full bg-gradient-to-r from-sky-400 via-amber-300 to-lime-300 opacity-85" />
+      </div>
+    );
+  }
+
+  if (meta.slug === "command-beam") {
+    return (
+      <div
+        className="relative flex h-48 w-full items-center justify-center overflow-hidden p-5 select-none"
+        style={{
+          backgroundColor: canvas || "#08090D",
+          backgroundImage:
+            "radial-gradient(55% 60% at 50% 50%, rgba(52, 211, 153, 0.14), transparent 72%)",
+        }}
+      >
+        <svg viewBox="0 0 240 112" className="h-28 w-full max-w-[230px]" aria-hidden="true">
+          <path d="M28 22 C74 22, 82 56, 120 56" fill="none" stroke="rgba(56,189,248,0.45)" strokeWidth="2" />
+          <path d="M28 56 L120 56" fill="none" stroke="rgba(52,211,153,0.75)" strokeWidth="2" strokeDasharray="6 4" />
+          <path d="M28 90 C74 90, 82 56, 120 56" fill="none" stroke="rgba(167,139,250,0.45)" strokeWidth="2" />
+          <path d="M120 56 C158 56, 168 32, 212 32" fill="none" stroke="rgba(56,189,248,0.7)" strokeWidth="2" strokeDasharray="6 4" />
+          <path d="M120 56 C158 56, 168 80, 212 80" fill="none" stroke="rgba(52,211,153,0.55)" strokeWidth="2" />
+
+          <circle cx="28" cy="22" r="9" fill="#131722" stroke="#38BDF8" strokeWidth="1.5" />
+          <circle cx="28" cy="56" r="9" fill="#131722" stroke="#34D399" strokeWidth="1.5" />
+          <circle cx="28" cy="90" r="9" fill="#131722" stroke="#A78BFA" strokeWidth="1.5" />
+
+          <circle cx="120" cy="56" r="18" fill="#0F172A" stroke="#38BDF8" strokeWidth="2" />
+          <circle cx="120" cy="56" r="6" fill="#34D399" className="codex-thumb-pulse" />
+
+          <circle cx="212" cy="32" r="9" fill="#131722" stroke="#38BDF8" strokeWidth="1.5" />
+          <circle cx="212" cy="80" r="9" fill="#131722" stroke="#34D399" strokeWidth="1.5" />
+        </svg>
+      </div>
+    );
+  }
+
   // Generic palette-driven fallback for future custom style folders
   const isDark = meta.colorScheme === "dark";
   return (

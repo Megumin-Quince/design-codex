@@ -42,6 +42,9 @@ Design Codex 透過雙表面架構解決此問題：
 | Slug | 名稱 | 分類 | 色彩模式 |
 | :--- | :--- | :--- | :--- |
 | `liquid-glass` | 流體液態玻璃風 | `product-app` | `light` |
+| `bento-spotlight` | 流光聚光燈 Bento 主頁 | `product-app` | `dark` |
+| `retro-desktop-os` | 復古桌面系統互動主頁 | `creative-showcase` | `light` |
+| `spatial-canvas` | 無限畫布空間白板主頁 | `creative-showcase` | `light` |
 | `prism-kinetic` | 炫彩流體炫技展演風 | `creative-showcase` | `dark` |
 | `hardware-minimal` | 旗艦硬體極簡敘事風 | `hardware` | `light` |
 | `editorial-atelier` | 典雅雜誌感品牌官網 | `brand-editorial` | `light` |
@@ -55,6 +58,10 @@ Design Codex 透過雙表面架構解決此問題：
 
 | Slug | 名稱 | 分類 | 色彩模式 |
 | :--- | :--- | :--- | :--- |
+| `spotlight-cards` | 3D 聚光燈與全息卡片集 | `interactive` | `dark` |
+| `magnetic-dock` | 磁吸浮動 Dock 與徑向選單 | `interactive` | `dark` |
+| `kinetic-typography` | 動態字效與機械翻牌文字集 | `interactive` | `dark` |
+| `command-beam` | ⌘K 指令面板與流光拓撲連線 | `interactive` | `dark` |
 | `progress-bars` | 進度條與計量器套件 | `progress` | `light` |
 | `loading-orbitals` | 載入軌道與動態套件 | `loading` | `dark` |
 | `step-indicators` | 步驟條與流水線套件 | `progress` | `dark` |

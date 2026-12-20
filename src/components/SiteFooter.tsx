@@ -4,7 +4,9 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { Globe } from "lucide-react";
 import { LOCALE_LIST, localizePath, stripLocalePrefix } from "@/i18n/config";
+import { dispatchGalleryNav } from "@/lib/gallery-nav";
 import { SITE_CONFIG } from "@/lib/site-config";
+import type { StandardKind } from "@/lib/types";
 import { persistLocaleCookie, useLocale } from "./LocaleProvider";
 import { LocalizedLink } from "./LocalizedLink";
 
@@ -12,6 +14,20 @@ export function SiteFooter({ styleSlugs }: { styleSlugs: string[] }) {
   const { locale, t } = useLocale();
   const pathname = usePathname() ?? "/";
   const { pathname: cleanPathname } = stripLocalePrefix(pathname);
+
+  const handleFooterKindClick = (
+    event: React.MouseEvent<HTMLAnchorElement>,
+    kind: StandardKind
+  ) => {
+    if (cleanPathname !== "/") return;
+    event.preventDefault();
+    dispatchGalleryNav({
+      kind,
+      category: "all",
+      scroll: true,
+      targetHref: event.currentTarget.getAttribute("href") ?? undefined,
+    });
+  };
 
   return (
     <footer className="mt-auto border-t border-neutral-200 bg-white">
@@ -63,13 +79,18 @@ export function SiteFooter({ styleSlugs }: { styleSlugs: string[] }) {
             </p>
             <ul className="mt-3 space-y-2 text-xs text-neutral-600">
               <li>
-                <LocalizedLink href="/" className="hover:text-neutral-950">
+                <LocalizedLink
+                  href="/#pages"
+                  onClick={(e) => handleFooterKindClick(e, "page")}
+                  className="hover:text-neutral-950"
+                >
                   {t.nav.pages}
                 </LocalizedLink>
               </li>
               <li>
                 <LocalizedLink
                   href="/#components"
+                  onClick={(e) => handleFooterKindClick(e, "component")}
                   className="hover:text-neutral-950"
                 >
                   {t.nav.components}

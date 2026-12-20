@@ -42,6 +42,9 @@ Design Codex répond à ce problème avec une architecture à double surface :
 | Slug | Nom | Catégorie | Mode |
 | :--- | :--- | :--- | :--- |
 | `liquid-glass` | Verre liquide spatial | `product-app` | `light` |
+| `bento-spotlight` | Vitrine Bento spotlight | `product-app` | `dark` |
+| `retro-desktop-os` | Accueil bureau OS rétro | `creative-showcase` | `light` |
+| `spatial-canvas` | Canevas spatial infini | `creative-showcase` | `light` |
 | `prism-kinetic` | Vitrine cinétique chromatique | `creative-showcase` | `dark` |
 | `hardware-minimal` | Narration matérielle minimaliste | `hardware` | `light` |
 | `editorial-atelier` | Site officiel éditorial de marque | `brand-editorial` | `light` |
@@ -55,6 +58,10 @@ Design Codex répond à ce problème avec une architecture à double surface :
 
 | Slug | Nom | Catégorie | Mode |
 | :--- | :--- | :--- | :--- |
+| `spotlight-cards` | Cartes 3D reflet & spotlight | `interactive` | `dark` |
+| `magnetic-dock` | Dock magnétique & menus radiaux | `interactive` | `dark` |
+| `kinetic-typography` | Kit texte cinétique & split-flap | `interactive` | `dark` |
+| `command-beam` | Palette de commandes ⌘K & faisceaux | `interactive` | `dark` |
 | `progress-bars` | Barres de progression et jauges | `progress` | `light` |
 | `loading-orbitals` | Orbitales et indicateurs de charge | `loading` | `dark` |
 | `step-indicators` | Indicateurs d'étapes et pipelines | `progress` | `dark` |

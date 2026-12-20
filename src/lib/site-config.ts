@@ -25,6 +25,7 @@ export const PAGE_CATEGORIES: readonly PageCategory[] = [
 ] as const;
 
 export const COMPONENT_CATEGORIES: readonly ComponentCategory[] = [
+  "interactive",
   "progress",
   "loading",
   "feedback",
@@ -37,6 +38,9 @@ export const STYLE_CATEGORIES: readonly StyleCategory[] = [
 
 export const STYLE_SORT_ORDER = [
   "liquid-glass",
+  "bento-spotlight",
+  "retro-desktop-os",
+  "spatial-canvas",
   "prism-kinetic",
   "hardware-minimal",
   "editorial-atelier",
@@ -45,6 +49,10 @@ export const STYLE_SORT_ORDER = [
   "neo-brutalist",
   "corporate-trust",
   "dark-precision-saas",
+  "spotlight-cards",
+  "magnetic-dock",
+  "kinetic-typography",
+  "command-beam",
   "progress-bars",
   "loading-orbitals",
   "step-indicators",

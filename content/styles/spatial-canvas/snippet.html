@@ -1,0 +1,115 @@
+<!-- Baseline Reference: Spatial Blueprint Canvas -->
+<div class="sc-shell">
+  <header class="sc-toolbar">
+    <span class="sc-brand">KOSMOS BOARD</span>
+    <div class="sc-tools">
+      <button type="button" class="sc-tool sc-tool-active">Select</button>
+      <button type="button" class="sc-tool">Connect</button>
+      <button type="button" class="sc-btn">+ Add Sticky</button>
+    </div>
+  </header>
+
+  <main class="sc-canvas">
+    <article class="sc-node sc-node-active">
+      <div class="sc-node-meta">x:44 y:46</div>
+      <h1 class="sc-node-title">System</h1>
+    </article>
+    <div class="sc-sticky">Check token contrast</div>
+  </main>
+</div>
+
+<style>
+  .sc-shell {
+    min-height: 100vh;
+    background: var(--color-bg, #f6f7f9);
+    color: var(--color-text, #111827);
+    font-family: var(--font-body, system-ui, sans-serif);
+  }
+  .sc-toolbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.7rem 1.25rem;
+    background: var(--color-surface, #ffffff);
+    border-bottom: 1px solid var(--color-border, #e2e8f0);
+  }
+  .sc-brand {
+    font-family: var(--font-display, system-ui, sans-serif);
+    font-weight: 700;
+    font-size: 0.9rem;
+    letter-spacing: -0.02em;
+  }
+  .sc-tools {
+    display: flex;
+    gap: 0.5rem;
+    align-items: center;
+  }
+  .sc-tool {
+    border: 1px solid var(--color-border, #e2e8f0);
+    border-radius: var(--radius-tool, 8px);
+    background: var(--color-surface, #ffffff);
+    padding: 0.35rem 0.7rem;
+    font-size: 0.78rem;
+    font-weight: 600;
+  }
+  .sc-tool-active {
+    background: var(--color-text, #111827);
+    color: #ffffff;
+    border-color: var(--color-text, #111827);
+  }
+  .sc-btn {
+    border: none;
+    border-radius: var(--radius-tool, 8px);
+    background: var(--color-blueprint, #2563eb);
+    color: var(--color-on-blueprint, #ffffff);
+    padding: 0.4rem 0.8rem;
+    font-size: 0.78rem;
+    font-weight: 700;
+  }
+  .sc-canvas {
+    position: relative;
+    max-width: 960px;
+    min-height: 360px;
+    margin: 2rem auto;
+    padding: 2.5rem;
+    border: 1px solid var(--color-border, #e2e8f0);
+    border-radius: var(--radius-frame, 16px);
+    background-image: radial-gradient(var(--color-dot, #cbd5e1) 1.25px, transparent 1.25px);
+    background-size: var(--grid-step, 20px) var(--grid-step, 20px);
+  }
+  .sc-node {
+    width: 220px;
+    background: var(--color-surface, #ffffff);
+    border: 1px solid var(--color-border, #e2e8f0);
+    border-radius: var(--radius-node, 12px);
+    padding: 1rem;
+    box-shadow: var(--shadow-node);
+  }
+  .sc-node-active {
+    box-shadow: var(--shadow-node-active, 0 0 0 2px #2563eb);
+  }
+  .sc-node-meta {
+    font-family: var(--font-mono, monospace);
+    font-size: 0.7rem;
+    color: var(--color-text-subtle, #6b7280);
+  }
+  .sc-node-title {
+    font-family: var(--font-display, system-ui, sans-serif);
+    font-size: 1.1rem;
+    margin: 0.35rem 0 0;
+  }
+  .sc-sticky {
+    position: absolute;
+    right: 2.5rem;
+    top: 3.5rem;
+    width: 170px;
+    padding: 0.9rem;
+    background: var(--color-sticky-yellow, #fef08a);
+    color: var(--color-sticky-ink, #1f2937);
+    border-radius: var(--radius-sticky, 6px);
+    box-shadow: var(--shadow-sticky);
+    transform: rotate(-2deg);
+    font-size: 0.85rem;
+    font-weight: 600;
+  }
+</style>

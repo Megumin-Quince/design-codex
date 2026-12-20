@@ -1,0 +1,107 @@
+{
+  "slug": "command-beam",
+  "version": "1.0.0",
+  "kind": "component",
+  "name": {
+    "en": "Command Palette & Signal Beams",
+    "zh-CN": "⌘K 命令面板与流光拓扑连线",
+    "zh-TW": "⌘K 命令面板與流光拓撲連線",
+    "ja": "⌘K コマンド＆シグナルビーム",
+    "ko": "⌘K 커맨드 팔레트 & 시그널 빔",
+    "es": "Paleta de Comandos y Haces de Señal",
+    "fr": "Palette de Commandes & Faisceaux",
+    "de": "Befehlspalette & Signalstrahlen"
+  },
+  "tagline": {
+    "en": "Four interactive AI-era command and topology primitives: animated Bezier signal beams, live ⌘K fuzzy command launcher, opposing orbiting constellation, and morphing inline AI prompt bar.",
+    "zh-CN": "四款面向 AI 交互时代的命令与拓扑原语：贝塞尔流光连线枢纽、可交互 ⌘K 模糊命令面板、反向双轨旋转星群以及发光变形 AI 输入栏。",
+    "zh-TW": "四款面向 AI 互動時代的命令與拓撲原語：貝茲流光連線樞紐、可互動 ⌘K 模糊命令面板、反向雙軌旋轉星群以及發光變形 AI 輸入欄。",
+    "ja": "アニメーションベジェシグナルビーム、ライブ⌘Kファジーコマンドランチャー、逆回転オービット星座、変形AIプロンプトバーの4種を収録。",
+    "ko": "애니메이션 베지어 시그널 빔, 라이브 ⌘K 퍼지 커맨드 런처, 역회전 궤도 별자리, 모핑 인라인 AI 프롬프트 바 등 4종의 인터랙티브 키트.",
+    "es": "Cuatro primitivas interactivas de comando y topología: haces Bézier animados, lanzador difuso ⌘K en vivo, constelación orbital opuesta y barra IA morfológica.",
+    "fr": "Quatre primitives de commande et topologie : faisceaux Bézier animés, lanceur flou ⌘K en direct, constellation orbitale opposée et barre IA morphing.",
+    "de": "Vier interaktive Befehls- und Topologie-Bausteine: animierte Bézier-Signalstrahlen, Live-⌘K-Launcher, gegenläufige Umlaufbahn und morphende KI-Eingabeleiste."
+  },
+  "description": {
+    "en": "A dark-mode developer UI component kit tailored for AI tools, agent dashboards, and keyboard-first apps. Built with crisp SVG signal rails, full keyboard navigation, pure CSS counter-rotating orbits, and standalone copyable HTML/CSS snippets.",
+    "zh-CN": "专为 AI 工具、智能体控制台与键盘优先应用打造的暗色 UI 组件套件。包含精密 SVG 流光连线、完整键盘方向键交互、纯 CSS 反向公转轨道以及即拷即用的独立 HTML/CSS 代码。",
+    "zh-TW": "專為 AI 工具、智慧體控制台與鍵盤優先應用打造的暗色 UI 元件套件。包含精密 SVG 流光連線、完整鍵盤方向鍵互動、純 CSS 反向公轉軌道以及即拷即用的獨立 HTML/CSS 程式碼。",
+    "ja": "AIツール・エージェント画面・キーボード優先アプリ向けのダークUIキット。精密SVGビーム、完全なキーボード操作、純CSS逆回転軌道、単体HTML/CSSスニペットを備えます。",
+    "ko": "AI 도구, 에이전트 대시보드, 키보드 중심 앱을 위한 다크 모드 UI 키트입니다. 정밀 SVG 시그널 레일, 완전한 키보드 내비게이션, 순수 CSS 역회전 궤도, 복사 가능한 HTML/CSS 스니펫을 제공합니다.",
+    "es": "Kit de componentes oscuros diseñado para herramientas IA, paneles de agentes y apps centradas en teclado. Incluye curvas SVG luminosas, navegación completa por teclado, órbitas CSS puras y snippets HTML/CSS.",
+    "fr": "Kit UI sombre pensé pour les outils IA, tableaux de bord d'agents et applications clavier. Faisceaux SVG nets, navigation clavier complète, orbites CSS pures et extraits HTML/CSS.",
+    "de": "Ein Dark-Mode-Komponentenkit für KI-Tools, Agenten-Dashboards und tastaturorientierte Apps. Mit präzisen SVG-Strahlen, vollständiger Tastatursteuerung, reinen CSS-Orbits und kopierbaren HTML/CSS-Snippets."
+  },
+  "category": "interactive",
+  "colorScheme": "dark",
+  "palette": [
+    { "name": "Deep Obsidian", "hex": "#07080D" },
+    { "name": "Graphite Panel", "hex": "#10121A" },
+    { "name": "Elevated Chrome", "hex": "#171A25" },
+    { "name": "Pure Light", "hex": "#F8FAFC" },
+    { "name": "Signal Sky", "hex": "#38BDF8" },
+    { "name": "Circuit Emerald", "hex": "#34D399" },
+    { "name": "Core Violet", "hex": "#A78BFA" }
+  ],
+  "typography": {
+    "display": "Inter / SF Pro Display",
+    "body": "Inter / SF Pro Text",
+    "mono": "JetBrains Mono"
+  },
+  "tags": ["interactive", "command-palette", "beams", "orbit", "ai-prompt", "svg", "component"],
+  "bestFor": {
+    "en": [
+      "AI Workflow Hubs & Node Integrations",
+      "Keyboard-First ⌘K Command Launchers",
+      "Ecosystem Integration Orbital Diagrams",
+      "Inline AI Prompt & Assistant Input Bars"
+    ],
+    "zh-CN": [
+      "AI 工作流枢纽与多端节点集成图",
+      "键盘优先 ⌘K 全局命令启动器",
+      "生态集成反向双轨环绕示意",
+      "内嵌式发光 AI 对话与指令输入栏"
+    ],
+    "zh-TW": [
+      "AI 工作流樞紐與多端節點整合圖",
+      "鍵盤優先 ⌘K 全域命令啟動器",
+      "生態整合反向雙軌環繞示意",
+      "內嵌式發光 AI 對話與指令輸入欄"
+    ],
+    "ja": [
+      "AIワークフロー接続ハブ・ノード図",
+      "キーボード優先 ⌘K コマンドランチャー",
+      "エコシステム統合オービット図",
+      "インラインAIプロンプト入力バー"
+    ],
+    "ko": [
+      "AI 워크플로 허브 및 노드 통합 다이어그램",
+      "키보드 중심 ⌘K 커맨드 런처",
+      "생태계 연동 궤도 다이어그램",
+      "인라인 AI 프롬프트 입력 바"
+    ],
+    "es": [
+      "Hubs de flujo IA y grafos de nodos",
+      "Lanzadores de comandos ⌘K",
+      "Diagramas orbitales de ecosistema",
+      "Barras de prompt IA integradas"
+    ],
+    "fr": [
+      "Hubs IA et schémas de nœuds connectés",
+      "Lanceurs de commandes clavier ⌘K",
+      "Diagrammes orbitaux d'écosystème",
+      "Barres de prompt IA intégrées"
+    ],
+    "de": [
+      "KI-Workflow-Hubs & Knoten-Diagramme",
+      "Tastatur-first ⌘K-Befehlsstarter",
+      "Ökosystem-Orbitaldiagramme",
+      "Inline-KI-Eingabeleisten"
+    ]
+  },
+  "verifiedWith": ["Claude", "Gemini", "GPT"],
+  "author": {
+    "name": "Design Codex Core",
+    "github": "Megumin-Quince"
+  }
+}

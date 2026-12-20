@@ -1,0 +1,56 @@
+:root {
+  /* Architectural Paper & Dot Grid */
+  --color-bg: #f6f7f9;
+  --color-canvas: #f6f7f9;
+  --color-surface: #ffffff;
+  --color-surface-subtle: #f1f5f9;
+  --color-dot: #cbd5e1;
+
+  /* Ink & Blueprint Hairlines */
+  --color-text: #111827;
+  --color-text-muted: #4b5563;
+  --color-text-subtle: #6b7280;
+  --color-border: #e2e8f0;
+  --color-border-strong: #cbd5e1;
+
+  /* Blueprint & Collaborator Accents */
+  --color-blueprint: #2563eb;
+  --color-blueprint-soft: #dbeafe;
+  --color-collab-maya: #2563eb;
+  --color-collab-kenji: #059669;
+  --color-on-blueprint: #ffffff;
+
+  /* Tactile Sticky Note Pastels */
+  --color-sticky-yellow: #fef08a;
+  --color-sticky-mint: #bbf7d0;
+  --color-sticky-coral: #fecaca;
+  --color-sticky-ink: #1f2937;
+
+  /* Typography */
+  --font-display: var(--font-space-grotesk), "Space Grotesk", "Inter", sans-serif;
+  --font-body: var(--font-inter), "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: var(--font-jetbrains-mono), "JetBrains Mono", ui-monospace, monospace;
+
+  --text-hero: clamp(1.9rem, 3.6vw, 2.75rem);
+  --text-section: clamp(1.4rem, 2.4vw, 2rem);
+  --text-node-title: 0.92rem;
+  --text-mono-xs: 0.7rem;
+
+  --tracking-tight: -0.03em;
+  --leading-tight: 1.08;
+  --leading-body: 1.45;
+
+  /* Blueprint Geometry & Elevation */
+  --radius-frame: 16px;
+  --radius-node: 12px;
+  --radius-sticky: 6px;
+  --radius-tool: 8px;
+  --radius-pill: 9999px;
+
+  --grid-step: 20px;
+  --container-max: 1280px;
+
+  --shadow-node: 0 2px 6px rgba(15, 23, 42, 0.04), 0 12px 24px -16px rgba(15, 23, 42, 0.14);
+  --shadow-node-active: 0 0 0 2px #2563eb, 0 16px 32px -16px rgba(37, 99, 235, 0.28);
+  --shadow-sticky: 0 6px 14px -8px rgba(15, 23, 42, 0.22);
+}

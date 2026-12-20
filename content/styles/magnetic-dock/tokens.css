@@ -1,0 +1,48 @@
+:root {
+  /* Obsidian Glass Surfaces */
+  --md-bg: #08090c;
+  --md-surface: #101218;
+  --md-surface-card: #141720;
+  --md-surface-elevated: #1c202c;
+  --md-surface-dock: rgba(20, 23, 32, 0.72);
+  --md-surface-island: #050507;
+
+  /* Ink & Borders */
+  --md-text: #f5f7fa;
+  --md-text-muted: #9aa3b2;
+  --md-text-subtle: #646e80;
+  --md-border: rgba(255, 255, 255, 0.1);
+  --md-border-strong: rgba(255, 255, 255, 0.2);
+  --md-specular-rim: rgba(255, 255, 255, 0.16);
+
+  /* Calibrated Accent Swatches */
+  --md-accent: #38bdf8;
+  --md-accent-cyan: #38bdf8;
+  --md-accent-violet: #a78bfa;
+  --md-accent-volt: #ccff00;
+  --md-accent-amber: #fbbf24;
+
+  /* Physics Presets */
+  --md-spring-curve: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --md-spring-duration: 420ms;
+  --md-spring-crisp: cubic-bezier(0.2, 0.9, 0.25, 1);
+  --md-spring-bouncy: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --md-spring-viscous: cubic-bezier(0.22, 1, 0.36, 1);
+
+  /* Dock & Radial Geometry */
+  --md-dock-icon: 46px;
+  --md-dock-gap: 10px;
+  --md-radial-radius: 92px;
+  --md-container-max: 1200px;
+  --md-radius-card: 18px;
+  --md-radius-dock: 22px;
+  --md-radius-pill: 9999px;
+
+  /* Typography */
+  --md-font-display: "Inter", -apple-system, BlinkMacSystemFont, "SF Pro Display", sans-serif;
+  --md-font-body: "Inter", -apple-system, BlinkMacSystemFont, "SF Pro Text", sans-serif;
+  --md-font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  --md-text-title: clamp(1.85rem, 3.8vw, 2.8rem);
+  --md-text-index: 0.72rem;
+  --md-shadow-float: 0 22px 54px -22px rgba(0, 0, 0, 0.85);
+}

@@ -1,0 +1,93 @@
+<!-- Baseline Reference: Obsidian Bento Spotlight -->
+<section class="bs-shell">
+  <div class="bs-hero">
+    <h1 class="bs-title">RAYFORGE</h1>
+    <div class="bs-actions">
+      <a href="#grid" class="bs-cta">Explore Grid</a>
+      <button type="button" class="bs-ghost">Copy Tokens</button>
+    </div>
+  </div>
+
+  <div id="grid" class="bs-grid">
+    <article class="bs-tile bs-wide">
+      <h2 class="bs-tile-title">Bi-Directional Signal Beams</h2>
+    </article>
+    <article class="bs-tile">
+      <h2 class="bs-tile-title">3D Holographic Pass</h2>
+    </article>
+    <article class="bs-tile">
+      <h2 class="bs-tile-title">Keycap Tester</h2>
+    </article>
+  </div>
+</section>
+
+<style>
+  .bs-shell {
+    min-height: 100vh;
+    background: var(--color-bg, #07080b);
+    color: var(--color-text, #f8fafc);
+    font-family: var(--font-body, system-ui, sans-serif);
+    padding: 4rem 1.25rem;
+  }
+  .bs-hero {
+    max-width: 720px;
+    margin: 0 auto 3rem;
+    text-align: center;
+  }
+  .bs-title {
+    font-family: var(--font-display, system-ui, sans-serif);
+    font-size: var(--text-hero, clamp(2.6rem, 6.2vw, 4.9rem));
+    letter-spacing: var(--tracking-tight, -0.04em);
+    line-height: var(--leading-hero, 0.98);
+    margin: 0 0 1.5rem;
+  }
+  .bs-actions {
+    display: flex;
+    justify-content: center;
+    gap: 0.75rem;
+  }
+  .bs-cta {
+    background: var(--color-aura, #38bdf8);
+    color: var(--color-on-aura, #07080b);
+    border-radius: var(--radius-pill, 9999px);
+    padding: 0.65rem 1.35rem;
+    font-size: 0.875rem;
+    font-weight: 700;
+    text-decoration: none;
+  }
+  .bs-ghost {
+    background: var(--color-surface, #101218);
+    color: var(--color-text, #f8fafc);
+    border: 1px solid var(--color-border-strong, rgba(248, 250, 252, 0.16));
+    border-radius: var(--radius-pill, 9999px);
+    padding: 0.65rem 1.35rem;
+    font-size: 0.875rem;
+    font-weight: 600;
+  }
+  .bs-grid {
+    max-width: var(--container-max, 1240px);
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: var(--grid-gap, 14px);
+  }
+  .bs-tile {
+    background: var(--color-surface, #101218);
+    border: 1px solid var(--color-border, rgba(248, 250, 252, 0.08));
+    border-radius: var(--radius-tile, 18px);
+    padding: 1.5rem;
+    min-height: 180px;
+  }
+  .bs-wide {
+    grid-column: span 2;
+  }
+  .bs-tile-title {
+    font-family: var(--font-display, system-ui, sans-serif);
+    font-size: var(--text-tile-title, 1.05rem);
+    margin: 0;
+  }
+  @media (max-width: 900px) {
+    .bs-grid { grid-template-columns: 1fr; }
+    .bs-wide { grid-column: span 1; }
+  }
+</style>

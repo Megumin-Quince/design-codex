@@ -42,6 +42,9 @@ Design Codex löst dieses Problem mit einer Dual-Surface-Architektur:
 | Slug | Name | Kategorie | Modus |
 | :--- | :--- | :--- | :--- |
 | `liquid-glass` | Räumliches Liquid Glass | `product-app` | `light` |
+| `bento-spotlight` | Spotlight-Bento-Showcase | `product-app` | `dark` |
+| `retro-desktop-os` | Retro-Desktop-OS-Startseite | `creative-showcase` | `light` |
+| `spatial-canvas` | Unendliches Spatial-Canvas | `creative-showcase` | `light` |
 | `prism-kinetic` | Chromatischer Kinetik-Showcase | `creative-showcase` | `dark` |
 | `hardware-minimal` | Flaggschiff-Hardware-Narrativ | `hardware` | `light` |
 | `editorial-atelier` | Editorial-Marken-Flaggschiff | `brand-editorial` | `light` |
@@ -55,6 +58,10 @@ Design Codex löst dieses Problem mit einer Dual-Surface-Architektur:
 
 | Slug | Name | Kategorie | Modus |
 | :--- | :--- | :--- | :--- |
+| `spotlight-cards` | 3D-Glare- & Spotlight-Karten | `interactive` | `dark` |
+| `magnetic-dock` | Magnetisches Dock & Radialmenüs | `interactive` | `dark` |
+| `kinetic-typography` | Kinetischer Text & Split-Flap-Kit | `interactive` | `dark` |
+| `command-beam` | ⌘K-Befehlspalette & Signal-Beams | `interactive` | `dark` |
 | `progress-bars` | Fortschrittsbalken & Messanzeigen | `progress` | `light` |
 | `loading-orbitals` | Lade-Orbitale & Spinner | `loading` | `dark` |
 | `step-indicators` | Schrittanzeigen & Pipelines | `progress` | `dark` |

@@ -1,0 +1,106 @@
+{
+  "slug": "spotlight-cards",
+  "version": "1.0.0",
+  "kind": "component",
+  "name": {
+    "en": "3D Glare & Spotlight Cards",
+    "zh-CN": "3D 聚光灯与全息卡片集",
+    "zh-TW": "3D 聚光燈與全息卡片集",
+    "ja": "3D グレア＆スポットライトカード",
+    "ko": "3D 글레어 & 스포트라이트 카드",
+    "es": "Tarjetas 3D Spotlight y Brillo",
+    "fr": "Cartes 3D Spotlight et Reflet",
+    "de": "3D-Glare- & Spotlight-Karten"
+  },
+  "tagline": {
+    "en": "Four pointer-reactive dark card systems: cross-card proximity glow borders, 3D holographic tilt foil with flip back, rotating conic laser beams, and an optical X-ray blueprint lens.",
+    "zh-CN": "四款指针响应式暗黑卡片组件：跨卡片相邻聚光边框、3D 视差全息彩虹反光翻转卡、旋转激光描边卡片以及光学 X 光蓝图透视镜。",
+    "zh-TW": "四款指標響應式暗黑卡片元件：跨卡片相鄰聚光邊框、3D 視差全息虹光翻轉卡、旋轉雷射描邊卡片以及光學 X 光藍圖透視鏡。",
+    "ja": "隣接カードへ光が滲むプロキシミティ発光、3Dホログラフィック反転カード、回転レーザーボーダービーム、光学X線ブループリントレンズの4種インタラクティブカード。",
+    "ko": "인접 카드로 번지는 근접 스포트라이트 테두리, 3D 홀로그래픽 틸트·플립 카드, 회전 레이저 보더 빔, 광학 X-레이 블루프린트 렌즈로 구성된 4종 다크 카드 키트.",
+    "es": "Cuatro tarjetas oscuras reactivas al puntero: halo de proximidad compartido, lámina holográfica 3D con reverso, haz láser giratorio y lente óptica de plano X-ray.",
+    "fr": "Quatre cartes sombres réactives au curseur : halo de proximité partagé, carte holographique 3D retournable, faisceau laser orbital et loupe blueprint X-ray.",
+    "de": "Vier zeigerreaktive Dark-Karten: kartenübergreifender Proximity-Glow, 3D-Holografie-Tilt-Karte mit Rückseite, rotierender Laser-Border-Beam und optische X-Ray-Blueprint-Lupe."
+  },
+  "description": {
+    "en": "An exhibition-grade dark UI card kit engineered around GPU-composited pointer light mechanics. Controls include shared container coordinate tracking, perspective(900px) specular glare with preserve-3d flip summaries, zero-repaint conic border beams, and clip-path wireframe inspection lenses with standalone HTML/CSS drawers.",
+    "zh-CN": "面向展陈级暗黑界面的指针光效卡片组件套件。内置共享容器坐标的跨卡边界聚光、perspective(900px) 全息高光倾斜与 3D 背面翻转、零重绘 conic-gradient 旋转激光边框，以及基于 clip-path 的蓝图线框透视镜，每张卡片均提供独立 HTML/CSS 复制代码。",
+    "zh-TW": "面向展陳級暗黑介面的指標光效卡片元件套件。內建共享容器座標的跨卡邊界聚光、perspective(900px) 全息高光傾斜與 3D 背面翻轉、零重繪 conic-gradient 旋轉雷射邊框，以及基於 clip-path 的藍圖線框透視鏡，每張卡片皆提供獨立 HTML/CSS 複製程式碼。",
+    "ja": "GPUコンポジットによる光学ポインタ表現に特化したダークカードキット。コンテナ共有座標によるボーダー発光、perspective(900px)のホログラフィック傾斜と3Dフリップ裏面、ゼロリペイントの回転コニックレーザー枠、clip-pathワイヤーフレーム透視レンズを単体HTML/CSS付きで収録。",
+    "ko": "GPU 가속 포인터 광학 연출에 집중한 다크 UI 카드 키트입니다. 공유 좌표 기반 인접 테두리 발광, perspective(900px) 홀로그래픽 틸트·양면 플립, 리페인트 없는 회전 코닉 레이저 테두리, clip-path 와이어프레임 X-레이 렌즈를 단독 HTML/CSS 스니펫과 함께 제공합니다.",
+    "es": "Un kit de tarjetas oscuras basado en iluminación GPU reactiva al puntero. Incluye coordenadas compartidas entre tarjetas adyacentes, inclinación 3D con reverso, bordes láser cónicos sin repintado y lupa clip-path para inspeccionar el plano wireframe con HTML/CSS autónomo.",
+    "fr": "Un kit de cartes sombres conçu autour d'effets lumineux accélérés par GPU. Suivi de coordonnées partagé, inclinaison perspective(900px) avec verso 3D, faisceaux laser coniques sans repaint et lentille d'inspection wireframe clip-path accompagnés de code HTML/CSS autonome.",
+    "de": "Ein Dark-UI-Kartenkit rund um GPU-beschleunigte Zeigerlicht-Effekte: geteilte Container-Koordinaten, perspective(900px)-Holografie mit 3D-Flip, rotierende Conic-Laserrahmen und eine clip-path-Wireframe-Lupe inklusive eigenständiger HTML/CSS-Snippets."
+  },
+  "category": "interactive",
+  "colorScheme": "dark",
+  "palette": [
+    { "name": "Void Obsidian", "hex": "#07070B" },
+    { "name": "Graphite Well", "hex": "#0E0E14" },
+    { "name": "Card Slate", "hex": "#13131C" },
+    { "name": "Telemetry Cyan", "hex": "#38BDF8" },
+    { "name": "Prism Violet", "hex": "#A78BFA" },
+    { "name": "Volt Lime", "hex": "#CCFF00" }
+  ],
+  "typography": {
+    "display": "Inter / SF Pro Display",
+    "body": "Inter / SF Pro Text",
+    "mono": "JetBrains Mono"
+  },
+  "tags": ["interactive", "spotlight", "3d-tilt", "border-beam", "xray", "dark", "component"],
+  "bestFor": {
+    "en": [
+      "Developer SaaS Bento Grids & Feature Showcases",
+      "Pricing Tiers & Membership Pass Cards",
+      "Live Telemetry & Precision Metric Modules",
+      "Design-System Token & Blueprint Inspectors"
+    ],
+    "zh-CN": [
+      "开发者 SaaS Bento 网格与特性展示区",
+      "定价方案卡片与全息会员通行证",
+      "实时遥测与高精度指标卡片",
+      "设计系统 Token 与线框透视展示"
+    ],
+    "zh-TW": [
+      "開發者 SaaS Bento 網格與特性展示區",
+      "定價方案卡片與全息會員通行證",
+      "即時遙測與高精度指標卡片",
+      "設計系統 Token 與線框透視展示"
+    ],
+    "ja": [
+      "開発者向けSaaSのBentoグリッドと機能紹介",
+      "料金プランやホログラム会員カードUI",
+      "リアルタイム計測・精度メトリクスカード",
+      "デザインシステムのトークン＆設計図ビュー"
+    ],
+    "ko": [
+      "개발자 SaaS 벤토 그리드 및 기능 쇼케이스",
+      "요금제 카드 및 홀로그래픽 멤버십 패스",
+      "실시간 텔레메트리 및 정밀 지표 모듈",
+      "디자인 시스템 토큰 및 와이어프레임 인스펙터"
+    ],
+    "es": [
+      "Rejillas Bento SaaS y secciones de producto",
+      "Tarjetas de precios y pases holográficos",
+      "Módulos de telemetría y métricas en vivo",
+      "Inspectores de tokens y planos wireframe"
+    ],
+    "fr": [
+      "Grilles Bento SaaS et vitrines produit",
+      "Cartes tarifaires et pass holographiques",
+      "Modules de télémétrie et métriques clés",
+      "Inspecteurs de tokens et maquettes wireframe"
+    ],
+    "de": [
+      "Entwickler-SaaS-Bento-Grids & Feature-Sektionen",
+      "Preiskarten und holografische Mitgliedspässe",
+      "Echtzeit-Telemetrie & Präzisions-Kennzahlen",
+      "Design-System-Token- & Blueprint-Inspektoren"
+    ]
+  },
+  "verifiedWith": ["Claude", "Gemini", "GPT"],
+  "author": {
+    "name": "Design Codex Core",
+    "github": "Megumin-Quince"
+  }
+}

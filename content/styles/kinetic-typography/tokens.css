@@ -1,0 +1,48 @@
+:root {
+  /* Obsidian Surfaces & Borders */
+  --color-bg: #08090c;
+  --color-surface: #111319;
+  --color-surface-elevated: #181b24;
+  --color-surface-plate: #151821;
+  --color-surface-plate-top: #1c202c;
+  --color-surface-plate-bottom: #101219;
+  --color-text: #f8fafc;
+  --color-text-muted: #9ca3af;
+  --color-text-ghost: rgba(248, 250, 252, 0.14);
+  --color-border: rgba(255, 255, 255, 0.08);
+  --color-border-strong: rgba(255, 255, 255, 0.16);
+  --color-seam: rgba(0, 0, 0, 0.78);
+
+  /* Electric Accent Presets */
+  --color-accent: #38bdf8;
+  --color-accent-cyan: #38bdf8;
+  --color-accent-amber: #fbbf24;
+  --color-accent-volt: #ccff00;
+  --color-accent-contrast: #071018;
+  --color-accent-glow: rgba(56, 189, 248, 0.24);
+
+  /* Typography */
+  --font-display: "Inter", -apple-system, BlinkMacSystemFont, "SF Pro Display", sans-serif;
+  --font-body: "Inter", -apple-system, BlinkMacSystemFont, "SF Pro Text", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  --text-title: clamp(1.75rem, 3.6vw, 2.65rem);
+  --text-flap: clamp(1.45rem, 3.4vw, 2.15rem);
+  --text-wordmark: clamp(2.4rem, 6.2vw, 4.1rem);
+  --text-label: 0.72rem;
+
+  /* Geometry & Radii */
+  --container-max: 1200px;
+  --radius-card: 18px;
+  --radius-plate: 8px;
+  --radius-pill: 9999px;
+
+  /* Motion Timing & Physics */
+  --speed-scale: 1;
+  --duration-scramble: 44ms;
+  --duration-flap: 420ms;
+  --duration-odometer: 520ms;
+  --duration-slot: 460ms;
+  --ease-flap: cubic-bezier(0.22, 0.85, 0.36, 1);
+  --ease-spring: cubic-bezier(0.22, 1.32, 0.36, 1);
+  --shadow-plate: 0 10px 24px -14px rgba(0, 0, 0, 0.9), inset 0 1px 0 rgba(255, 255, 255, 0.08);
+}

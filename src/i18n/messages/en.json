@@ -18,7 +18,12 @@
     "mainNavAria": "Main navigation",
     "switchLangAria": "Switch interface language",
     "pages": "Pages",
-    "components": "Components"
+    "components": "Components",
+    "allPages": "All Full-Page Styles",
+    "allComponents": "All UI Components",
+    "categoriesHeading": "Categories",
+    "featuredHeading": "Featured",
+    "menuAria": "Toggle navigation menu"
   },
   "categories": {
     "hardware": "Hardware & Product",
@@ -29,7 +34,8 @@
     "developer-saas": "Developer SaaS",
     "progress": "Progress & Steppers",
     "loading": "Loading & Waiting",
-    "feedback": "Feedback & Controls"
+    "feedback": "Feedback & Controls",
+    "interactive": "Creative & Motion"
   },
   "hero": {
     "badge": "CURATED OPEN-SOURCE DESIGN STANDARDS FOR AI",
@@ -37,7 +43,11 @@
     "subtitle": "Browse live interactive benchmark pages for humans, and copy machine-readable DESIGN.md specs + CSS tokens that any AI coding agent can execute with zero aesthetic drift.",
     "primaryCta": "Browse Standards",
     "secondaryCta": "Read /llms.txt",
-    "aiReadyNote": "Works with Cursor, Claude Code, Antigravity, Gemini & GPT"
+    "aiReadyNote": "Works with Cursor, Claude Code, Antigravity, Gemini & GPT",
+    "surfaceHuman": "Human · Live UI",
+    "surfaceAi": "AI Agent · /specs",
+    "openStandard": "Open Standard",
+    "statsSummary": "{pages} Page Styles · {components} Component Kits · {locales} Languages"
   },
   "workflow": {
     "step1Title": "1. Pick a live visual standard",

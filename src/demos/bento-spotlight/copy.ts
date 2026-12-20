@@ -1,0 +1,938 @@
+import type { LocalizedRecord } from "@/i18n/config";
+
+export type AuraId = "cyan" | "volt" | "rose";
+export type ScaleId = "10x" | "100x" | "1k";
+export type PreviewModeId = "obsidian" | "graphite" | "paper";
+export type LowerTabId = "architecture" | "pricing";
+export type KeyId = "k" | "g" | "r" | "s";
+
+export interface BeamNode {
+  id: string;
+  label: string;
+  latency: string;
+  spec: string;
+}
+
+export interface KeyCapItem {
+  id: KeyId;
+  cap: string;
+  action: string;
+}
+
+export interface ArchColumn {
+  code: string;
+  title: string;
+  metric: string;
+  pct: number;
+  tags: [string, string, string];
+}
+
+export interface PricingTier {
+  id: string;
+  name: string;
+  monthly: string;
+  annual: string;
+  badge?: string;
+  features: [string, string, string, string];
+  cta: string;
+  featured?: boolean;
+}
+
+export interface BentoSpotlightCopy {
+  navAria: string;
+  brand: string;
+  navLinks: [string, string, string];
+  navCta: string;
+  auraLabel: string;
+  auras: Record<AuraId, string>;
+  heroHeadline: string;
+  heroCtaPrimary: string;
+  heroCtaSecondary: string;
+  heroCopied: string;
+  gridHeading: string;
+  tiles: {
+    beamsTitle: string;
+    beamsNodes: [BeamNode, BeamNode, BeamNode, BeamNode];
+    passTitle: string;
+    passBrand: string;
+    passTier: string;
+    passSerial: string;
+    passTiltLabel: string;
+    keysTitle: string;
+    keysHint: string;
+    keys: [KeyCapItem, KeyCapItem, KeyCapItem, KeyCapItem];
+    odometerTitle: string;
+    odometerUnit: string;
+    odometerDelta: Record<ScaleId, string>;
+    refractionTitle: string;
+    refractionLabel: string;
+    parityTitle: string;
+    parityModes: Record<PreviewModeId, string>;
+    paritySampleStatus: string;
+    paritySampleTitle: string;
+    paritySampleBtn: string;
+    paritySampleToggle: string;
+  };
+  lowerHeading: string;
+  lowerTabs: Record<LowerTabId, string>;
+  archColumns: [ArchColumn, ArchColumn, ArchColumn];
+  billingMonthly: string;
+  billingAnnual: string;
+  perMonth: string;
+  tiers: [PricingTier, PricingTier, PricingTier];
+  closingHeading: string;
+  closingCtaPrimary: string;
+  closingCtaSecondary: string;
+  footer: string;
+}
+
+export const BENTO_SPOTLIGHT_COPY: LocalizedRecord<BentoSpotlightCopy> = {
+  en: {
+    navAria: "Primary navigation",
+    brand: "RAYFORGE",
+    navLinks: ["Spotlight", "Architecture", "Pricing"],
+    navCta: "Launch",
+    auraLabel: "Aura",
+    auras: { cyan: "Cyan", volt: "Volt", rose: "Rose" },
+    heroHeadline: "BUILD AT LIGHT SPEED.",
+    heroCtaPrimary: "Explore Grid",
+    heroCtaSecondary: "Copy Token Spec",
+    heroCopied: "Copied CSS Vars",
+    gridHeading: "Interactive Spotlight Matrix",
+    tiles: {
+      beamsTitle: "Signal Pipeline",
+      beamsNodes: [
+        { id: "prompt", label: "Prompt", latency: "12 ms", spec: "AST parse" },
+        { id: "tokens", label: "Tokens", latency: "4 ms", spec: "CSS vars" },
+        { id: "ui", label: "UI", latency: "8 ms", spec: "RSC tree" },
+        { id: "ship", label: "Ship", latency: "2 ms", spec: "Edge push" },
+      ],
+      passTitle: "Holographic Pass",
+      passBrand: "RAYFORGE",
+      passTier: "PRO",
+      passSerial: "RF-0942",
+      passTiltLabel: "TILT",
+      keysTitle: "Shortcut Tester",
+      keysHint: "Click or press key",
+      keys: [
+        { id: "k", cap: "⌘K", action: "Command" },
+        { id: "g", cap: "G", action: "Grid" },
+        { id: "r", cap: "R", action: "Refract" },
+        { id: "s", cap: "S", action: "Ship" },
+      ],
+      odometerTitle: "Throughput Counter",
+      odometerUnit: "req / sec",
+      odometerDelta: { "10x": "+18%", "100x": "+142%", "1k": "+980%" },
+      refractionTitle: "Aura Refraction",
+      refractionLabel: "Intensity",
+      parityTitle: "Mode Parity Strip",
+      parityModes: { obsidian: "Obsidian", graphite: "Graphite", paper: "Paper" },
+      paritySampleStatus: "LIVE",
+      paritySampleTitle: "Edge Runtime",
+      paritySampleBtn: "Deploy",
+      paritySampleToggle: "Auto-sync",
+    },
+    lowerHeading: "Engine & Plans",
+    lowerTabs: { architecture: "Architecture", pricing: "Pricing" },
+    archColumns: [
+      {
+        code: "01",
+        title: "Edge Compute",
+        metric: "2.4 ms",
+        pct: 88,
+        tags: ["Anycast", "Zero Cold", "Isolates"],
+      },
+      {
+        code: "02",
+        title: "Token Engine",
+        metric: "42 vars",
+        pct: 76,
+        tags: ["Aura CSS", "Zero JS", "WCAG AA"],
+      },
+      {
+        code: "03",
+        title: "Motion Runtime",
+        metric: "120 Hz",
+        pct: 95,
+        tags: ["DOM Refs", "No Reflow", "Reduced OK"],
+      },
+    ],
+    billingMonthly: "Monthly",
+    billingAnnual: "Annual -18%",
+    perMonth: "/mo",
+    tiers: [
+      {
+        id: "starter",
+        name: "Starter",
+        monthly: "$0",
+        annual: "$0",
+        features: ["1 Workspace", "Spotlight Core", "3 Aura Themes", "Community Docs"],
+        cta: "Start Free",
+      },
+      {
+        id: "pro",
+        name: "Pro",
+        monthly: "$29",
+        annual: "$24",
+        badge: "Popular",
+        features: ["Unlimited Tiles", "Custom Shaders", "Edge Analytics", "Priority Support"],
+        cta: "Upgrade Pro",
+        featured: true,
+      },
+      {
+        id: "enterprise",
+        name: "Enterprise",
+        monthly: "$99",
+        annual: "$79",
+        features: ["SSO / SAML", "Private CDN", "SLA 99.99%", "Design Audit"],
+        cta: "Contact Sales",
+      },
+    ],
+    closingHeading: "SHIP THE LIGHT.",
+    closingCtaPrimary: "Start Building",
+    closingCtaSecondary: "Copy Token Spec",
+    footer: "RAYFORGE — Design Codex (bento-spotlight)",
+  },
+  "zh-CN": {
+    navAria: "主导航",
+    brand: "RAYFORGE",
+    navLinks: ["聚光网格", "系统架构", "定价方案"],
+    navCta: "启动",
+    auraLabel: "光晕",
+    auras: { cyan: "冰青", volt: "荧光", rose: "玫红" },
+    heroHeadline: "以光速构建界面。",
+    heroCtaPrimary: "探索网格",
+    heroCtaSecondary: "复制令牌",
+    heroCopied: "已复制 CSS 变量",
+    gridHeading: "交互式聚光矩阵",
+    tiles: {
+      beamsTitle: "双向信号管线",
+      beamsNodes: [
+        { id: "prompt", label: "提示词", latency: "12 ms", spec: "AST 解析" },
+        { id: "tokens", label: "令牌", latency: "4 ms", spec: "CSS 变量" },
+        { id: "ui", label: "界面", latency: "8 ms", spec: "RSC 树" },
+        { id: "ship", label: "发布", latency: "2 ms", spec: "边缘推送" },
+      ],
+      passTitle: "全息通行证",
+      passBrand: "RAYFORGE",
+      passTier: "PRO",
+      passSerial: "RF-0942",
+      passTiltLabel: "倾角",
+      keysTitle: "快捷键实测",
+      keysHint: "点击或按下键盘",
+      keys: [
+        { id: "k", cap: "⌘K", action: "命令" },
+        { id: "g", cap: "G", action: "网格" },
+        { id: "r", cap: "R", action: "折射" },
+        { id: "s", cap: "S", action: "发布" },
+      ],
+      odometerTitle: "吞吐里程表",
+      odometerUnit: "req / 秒",
+      odometerDelta: { "10x": "+18%", "100x": "+142%", "1k": "+980%" },
+      refractionTitle: "光晕折射强度",
+      refractionLabel: "强度",
+      parityTitle: "多模式一致性预览",
+      parityModes: { obsidian: "曜黑", graphite: "石墨", paper: "纸白" },
+      paritySampleStatus: "运行中",
+      paritySampleTitle: "边缘运行时",
+      paritySampleBtn: "部署",
+      paritySampleToggle: "自动同步",
+    },
+    lowerHeading: "引擎与方案",
+    lowerTabs: { architecture: "系统架构", pricing: "定价方案" },
+    archColumns: [
+      {
+        code: "01",
+        title: "边缘计算",
+        metric: "2.4 ms",
+        pct: 88,
+        tags: ["任播网络", "零冷启动", "隔离实例"],
+      },
+      {
+        code: "02",
+        title: "令牌引擎",
+        metric: "42 变量",
+        pct: 76,
+        tags: ["动态光晕", "零 JS 切换", "AA 对比度"],
+      },
+      {
+        code: "03",
+        title: "动效运行时",
+        metric: "120 Hz",
+        pct: 95,
+        tags: ["DOM 直写", "零重排", "减弱动态"],
+      },
+    ],
+    billingMonthly: "按月付费",
+    billingAnnual: "年付 82 折",
+    perMonth: "/月",
+    tiers: [
+      {
+        id: "starter",
+        name: "入门版",
+        monthly: "$0",
+        annual: "$0",
+        features: ["1 个工作区", "聚光核心组件", "3 套光晕主题", "社区文档"],
+        cta: "免费开始",
+      },
+      {
+        id: "pro",
+        name: "专业版",
+        monthly: "$29",
+        annual: "$24",
+        badge: "推荐",
+        features: ["无限网格模块", "定制着色器", "边缘遥测面板", "优先支持"],
+        cta: "升级专业版",
+        featured: true,
+      },
+      {
+        id: "enterprise",
+        name: "企业版",
+        monthly: "$99",
+        annual: "$79",
+        features: ["SSO / SAML", "专属 CDN", "SLA 99.99%", "设计审查"],
+        cta: "联系销售",
+      },
+    ],
+    closingHeading: "即刻点亮发布。",
+    closingCtaPrimary: "开始构建",
+    closingCtaSecondary: "复制令牌",
+    footer: "RAYFORGE — Design Codex (bento-spotlight)",
+  },
+  "zh-TW": {
+    navAria: "主導覽",
+    brand: "RAYFORGE",
+    navLinks: ["聚光網格", "系統架構", "定價方案"],
+    navCta: "啟動",
+    auraLabel: "光暈",
+    auras: { cyan: "冰青", volt: "螢光", rose: "玫紅" },
+    heroHeadline: "以光速建構介面。",
+    heroCtaPrimary: "探索網格",
+    heroCtaSecondary: "複製權杖",
+    heroCopied: "已複製 CSS 變數",
+    gridHeading: "互動式聚光矩陣",
+    tiles: {
+      beamsTitle: "雙向訊號管線",
+      beamsNodes: [
+        { id: "prompt", label: "提示詞", latency: "12 ms", spec: "AST 解析" },
+        { id: "tokens", label: "權杖", latency: "4 ms", spec: "CSS 變數" },
+        { id: "ui", label: "介面", latency: "8 ms", spec: "RSC 樹" },
+        { id: "ship", label: "發布", latency: "2 ms", spec: "邊緣推送" },
+      ],
+      passTitle: "全息通行證",
+      passBrand: "RAYFORGE",
+      passTier: "PRO",
+      passSerial: "RF-0942",
+      passTiltLabel: "傾角",
+      keysTitle: "快捷鍵實測",
+      keysHint: "點擊或按下鍵盤",
+      keys: [
+        { id: "k", cap: "⌘K", action: "指令" },
+        { id: "g", cap: "G", action: "網格" },
+        { id: "r", cap: "R", action: "折射" },
+        { id: "s", cap: "S", action: "發布" },
+      ],
+      odometerTitle: "吞吐里程表",
+      odometerUnit: "req / 秒",
+      odometerDelta: { "10x": "+18%", "100x": "+142%", "1k": "+980%" },
+      refractionTitle: "光暈折射強度",
+      refractionLabel: "強度",
+      parityTitle: "多模式一致性預覽",
+      parityModes: { obsidian: "曜黑", graphite: "石墨", paper: "紙白" },
+      paritySampleStatus: "運行中",
+      paritySampleTitle: "邊緣執行期",
+      paritySampleBtn: "部署",
+      paritySampleToggle: "自動同步",
+    },
+    lowerHeading: "引擎與方案",
+    lowerTabs: { architecture: "系統架構", pricing: "定價方案" },
+    archColumns: [
+      {
+        code: "01",
+        title: "邊緣運算",
+        metric: "2.4 ms",
+        pct: 88,
+        tags: ["任播網路", "零冷啟動", "隔離實例"],
+      },
+      {
+        code: "02",
+        title: "權杖引擎",
+        metric: "42 變數",
+        pct: 76,
+        tags: ["動態光暈", "零 JS 切換", "AA 對比度"],
+      },
+      {
+        code: "03",
+        title: "動效執行期",
+        metric: "120 Hz",
+        pct: 95,
+        tags: ["DOM 直寫", "零重排", "減少動態"],
+      },
+    ],
+    billingMonthly: "按月計費",
+    billingAnnual: "年付 82 折",
+    perMonth: "/月",
+    tiers: [
+      {
+        id: "starter",
+        name: "入門版",
+        monthly: "$0",
+        annual: "$0",
+        features: ["1 個工作區", "聚光核心元件", "3 套光暈主題", "社群文件"],
+        cta: "免費開始",
+      },
+      {
+        id: "pro",
+        name: "專業版",
+        monthly: "$29",
+        annual: "$24",
+        badge: "推薦",
+        features: ["無限網格模組", "客製著色器", "邊緣遙測面板", "優先支援"],
+        cta: "升級專業版",
+        featured: true,
+      },
+      {
+        id: "enterprise",
+        name: "企業版",
+        monthly: "$99",
+        annual: "$79",
+        features: ["SSO / SAML", "專屬 CDN", "SLA 99.99%", "設計審查"],
+        cta: "聯絡銷售",
+      },
+    ],
+    closingHeading: "即刻點亮發布。",
+    closingCtaPrimary: "開始建置",
+    closingCtaSecondary: "複製權杖",
+    footer: "RAYFORGE — Design Codex (bento-spotlight)",
+  },
+  ja: {
+    navAria: "メインナビゲーション",
+    brand: "RAYFORGE",
+    navLinks: ["スポットライト", "アーキテクチャ", "料金プラン"],
+    navCta: "開始",
+    auraLabel: "オーラ",
+    auras: { cyan: "シアン", volt: "ボルト", rose: "ローズ" },
+    heroHeadline: "光速で UI を構築する。",
+    heroCtaPrimary: "グリッドを見る",
+    heroCtaSecondary: "トークンをコピー",
+    heroCopied: "CSS 変数をコピー済",
+    gridHeading: "インタラクティブ・マトリクス",
+    tiles: {
+      beamsTitle: "双方向シグナル経路",
+      beamsNodes: [
+        { id: "prompt", label: "プロンプト", latency: "12 ms", spec: "AST 解析" },
+        { id: "tokens", label: "トークン", latency: "4 ms", spec: "CSS 変数" },
+        { id: "ui", label: "UI", latency: "8 ms", spec: "RSC ツリー" },
+        { id: "ship", label: "公開", latency: "2 ms", spec: "エッジ配信" },
+      ],
+      passTitle: "ホログラフィックパス",
+      passBrand: "RAYFORGE",
+      passTier: "PRO",
+      passSerial: "RF-0942",
+      passTiltLabel: "傾き",
+      keysTitle: "ショートカット検証",
+      keysHint: "クリックまたはキー入力",
+      keys: [
+        { id: "k", cap: "⌘K", action: "コマンド" },
+        { id: "g", cap: "G", action: "グリッド" },
+        { id: "r", cap: "R", action: "屈折" },
+        { id: "s", cap: "S", action: "配信" },
+      ],
+      odometerTitle: "スループット計",
+      odometerUnit: "req / 秒",
+      odometerDelta: { "10x": "+18%", "100x": "+142%", "1k": "+980%" },
+      refractionTitle: "オーラ屈折強度",
+      refractionLabel: "強度",
+      parityTitle: "モード整合プレビュー",
+      parityModes: { obsidian: "黒曜石", graphite: "黒鉛", paper: "ペーパー" },
+      paritySampleStatus: "稼働中",
+      paritySampleTitle: "エッジ実行環境",
+      paritySampleBtn: "デプロイ",
+      paritySampleToggle: "自動同期",
+    },
+    lowerHeading: "エンジンとプラン",
+    lowerTabs: { architecture: "構成", pricing: "料金" },
+    archColumns: [
+      {
+        code: "01",
+        title: "エッジ計算",
+        metric: "2.4 ms",
+        pct: 88,
+        tags: ["エニーキャスト", "コールドゼロ", "隔離実行"],
+      },
+      {
+        code: "02",
+        title: "トークンエンジン",
+        metric: "42 変数",
+        pct: 76,
+        tags: ["オーラ CSS", "JS ゼロ", "AA 準拠"],
+      },
+      {
+        code: "03",
+        title: "モーション基盤",
+        metric: "120 Hz",
+        pct: 95,
+        tags: ["DOM 直結", "リフロー無", "視差軽減"],
+      },
+    ],
+    billingMonthly: "月払い",
+    billingAnnual: "年払い -18%",
+    perMonth: "/月",
+    tiers: [
+      {
+        id: "starter",
+        name: "スターター",
+        monthly: "$0",
+        annual: "$0",
+        features: ["1 ワークスペース", "コアグリッド", "3 オーラ色", "ドキュメント"],
+        cta: "無料で開始",
+      },
+      {
+        id: "pro",
+        name: "プロ",
+        monthly: "$29",
+        annual: "$24",
+        badge: "人気",
+        features: ["無制限タイル", "カスタムシェーダー", "エッジ計測", "優先サポート"],
+        cta: "プロへアップグレード",
+        featured: true,
+      },
+      {
+        id: "enterprise",
+        name: "エンタープライズ",
+        monthly: "$99",
+        annual: "$79",
+        features: ["SSO / SAML", "専用 CDN", "SLA 99.99%", "デザイン監査"],
+        cta: "問い合わせ",
+      },
+    ],
+    closingHeading: "光を解き放とう。",
+    closingCtaPrimary: "ビルド開始",
+    closingCtaSecondary: "トークンをコピー",
+    footer: "RAYFORGE — Design Codex (bento-spotlight)",
+  },
+  ko: {
+    navAria: "주요 내비게이션",
+    brand: "RAYFORGE",
+    navLinks: ["스포트라이트", "아키텍처", "요금제"],
+    navCta: "시작",
+    auraLabel: "오라",
+    auras: { cyan: "시안", volt: "볼트", rose: "로즈" },
+    heroHeadline: "빛의 속도로 구축하세요.",
+    heroCtaPrimary: "그리드 탐색",
+    heroCtaSecondary: "토큰 복사",
+    heroCopied: "CSS 변수 복사됨",
+    gridHeading: "인터랙티브 스포트라이트 매트릭스",
+    tiles: {
+      beamsTitle: "양방향 시그널 파이프",
+      beamsNodes: [
+        { id: "prompt", label: "프롬프트", latency: "12 ms", spec: "AST 파싱" },
+        { id: "tokens", label: "토큰", latency: "4 ms", spec: "CSS 변수" },
+        { id: "ui", label: "UI", latency: "8 ms", spec: "RSC 트리" },
+        { id: "ship", label: "배포", latency: "2 ms", spec: "엣지 푸시" },
+      ],
+      passTitle: "홀로그램 패스",
+      passBrand: "RAYFORGE",
+      passTier: "PRO",
+      passSerial: "RF-0942",
+      passTiltLabel: "기울기",
+      keysTitle: "단축키 테스터",
+      keysHint: "클릭 또는 키 입력",
+      keys: [
+        { id: "k", cap: "⌘K", action: "명령" },
+        { id: "g", cap: "G", action: "그리드" },
+        { id: "r", cap: "R", action: "굴절" },
+        { id: "s", cap: "S", action: "배포" },
+      ],
+      odometerTitle: "처리량 카운터",
+      odometerUnit: "req / 초",
+      odometerDelta: { "10x": "+18%", "100x": "+142%", "1k": "+980%" },
+      refractionTitle: "오라 굴절 강도",
+      refractionLabel: "강도",
+      parityTitle: "모드 일관성 프리뷰",
+      parityModes: { obsidian: "옵시디언", graphite: "그래파이트", paper: "페이퍼" },
+      paritySampleStatus: "라이브",
+      paritySampleTitle: "엣지 런타임",
+      paritySampleBtn: "배포",
+      paritySampleToggle: "자동 동기화",
+    },
+    lowerHeading: "엔진 및 플랜",
+    lowerTabs: { architecture: "아키텍처", pricing: "요금제" },
+    archColumns: [
+      {
+        code: "01",
+        title: "엣지 컴퓨트",
+        metric: "2.4 ms",
+        pct: 88,
+        tags: ["애니캐스트", "콜드 제로", "격리 실행"],
+      },
+      {
+        code: "02",
+        title: "토큰 엔진",
+        metric: "42 변수",
+        pct: 76,
+        tags: ["오라 CSS", "JS 제로", "AA 대비"],
+      },
+      {
+        code: "03",
+        title: "모션 런타임",
+        metric: "120 Hz",
+        pct: 95,
+        tags: ["DOM 직접", "리플로우 없음", "모션 축소"],
+      },
+    ],
+    billingMonthly: "월간",
+    billingAnnual: "연간 -18%",
+    perMonth: "/월",
+    tiers: [
+      {
+        id: "starter",
+        name: "스타터",
+        monthly: "$0",
+        annual: "$0",
+        features: ["1 워크스페이스", "코어 스포트라이트", "3 오라 테마", "문서"],
+        cta: "무료 시작",
+      },
+      {
+        id: "pro",
+        name: "프로",
+        monthly: "$29",
+        annual: "$24",
+        badge: "인기",
+        features: ["무제한 타일", "커스텀 셰이더", "엣지 분석", "우선 지원"],
+        cta: "프로 업그레이드",
+        featured: true,
+      },
+      {
+        id: "enterprise",
+        name: "엔터프라이즈",
+        monthly: "$99",
+        annual: "$79",
+        features: ["SSO / SAML", "전용 CDN", "SLA 99.99%", "디자인 감사"],
+        cta: "영업 문의",
+      },
+    ],
+    closingHeading: "빛을 배포하세요.",
+    closingCtaPrimary: "빌드 시작",
+    closingCtaSecondary: "토큰 복사",
+    footer: "RAYFORGE — Design Codex (bento-spotlight)",
+  },
+  es: {
+    navAria: "Navegación principal",
+    brand: "RAYFORGE",
+    navLinks: ["Spotlight", "Arquitectura", "Precios"],
+    navCta: "Lanzar",
+    auraLabel: "Aura",
+    auras: { cyan: "Cian", volt: "Volt", rose: "Rosa" },
+    heroHeadline: "CONSTRUYE A LA VELOCIDAD DE LA LUZ.",
+    heroCtaPrimary: "Explorar grid",
+    heroCtaSecondary: "Copiar tokens",
+    heroCopied: "Variables copiadas",
+    gridHeading: "Matriz Spotlight Interactiva",
+    tiles: {
+      beamsTitle: "Pipeline de señal",
+      beamsNodes: [
+        { id: "prompt", label: "Prompt", latency: "12 ms", spec: "Parseo AST" },
+        { id: "tokens", label: "Tokens", latency: "4 ms", spec: "Vars CSS" },
+        { id: "ui", label: "UI", latency: "8 ms", spec: "Árbol RSC" },
+        { id: "ship", label: "Ship", latency: "2 ms", spec: "Push Edge" },
+      ],
+      passTitle: "Pase holográfico",
+      passBrand: "RAYFORGE",
+      passTier: "PRO",
+      passSerial: "RF-0942",
+      passTiltLabel: "GIRO",
+      keysTitle: "Prueba de atajos",
+      keysHint: "Pulsa clic o tecla",
+      keys: [
+        { id: "k", cap: "⌘K", action: "Comando" },
+        { id: "g", cap: "G", action: "Grid" },
+        { id: "r", cap: "R", action: "Refracción" },
+        { id: "s", cap: "S", action: "Publicar" },
+      ],
+      odometerTitle: "Odómetro de carga",
+      odometerUnit: "req / seg",
+      odometerDelta: { "10x": "+18%", "100x": "+142%", "1k": "+980%" },
+      refractionTitle: "Refracción Aura",
+      refractionLabel: "Intensidad",
+      parityTitle: "Vista de paridad de modo",
+      parityModes: { obsidian: "Obsidiana", graphite: "Grafito", paper: "Papel" },
+      paritySampleStatus: "ACTIVO",
+      paritySampleTitle: "Runtime Edge",
+      paritySampleBtn: "Desplegar",
+      paritySampleToggle: "Auto-sync",
+    },
+    lowerHeading: "Motor y planes",
+    lowerTabs: { architecture: "Arquitectura", pricing: "Precios" },
+    archColumns: [
+      {
+        code: "01",
+        title: "Cómputo Edge",
+        metric: "2.4 ms",
+        pct: 88,
+        tags: ["Anycast", "Cero frío", "Aislado"],
+      },
+      {
+        code: "02",
+        title: "Motor de tokens",
+        metric: "42 vars",
+        pct: 76,
+        tags: ["Aura CSS", "Cero JS", "WCAG AA"],
+      },
+      {
+        code: "03",
+        title: "Motor Motion",
+        metric: "120 Hz",
+        pct: 95,
+        tags: ["DOM Refs", "Sin reflow", "Accesible"],
+      },
+    ],
+    billingMonthly: "Mensual",
+    billingAnnual: "Anual -18%",
+    perMonth: "/mes",
+    tiers: [
+      {
+        id: "starter",
+        name: "Starter",
+        monthly: "$0",
+        annual: "$0",
+        features: ["1 Espacio", "Núcleo Spotlight", "3 Auras", "Docs"],
+        cta: "Empezar gratis",
+      },
+      {
+        id: "pro",
+        name: "Pro",
+        monthly: "$29",
+        annual: "$24",
+        badge: "Popular",
+        features: ["Tiles ilimitados", "Shaders propios", "Métricas Edge", "Soporte"],
+        cta: "Subir a Pro",
+        featured: true,
+      },
+      {
+        id: "enterprise",
+        name: "Enterprise",
+        monthly: "$99",
+        annual: "$79",
+        features: ["SSO / SAML", "CDN privada", "SLA 99.99%", "Auditoría UI"],
+        cta: "Contactar",
+      },
+    ],
+    closingHeading: "PUBLICA LA LUZ.",
+    closingCtaPrimary: "Empezar",
+    closingCtaSecondary: "Copiar tokens",
+    footer: "RAYFORGE — Design Codex (bento-spotlight)",
+  },
+  fr: {
+    navAria: "Navigation principale",
+    brand: "RAYFORGE",
+    navLinks: ["Spotlight", "Architecture", "Tarifs"],
+    navCta: "Lancer",
+    auraLabel: "Aura",
+    auras: { cyan: "Cyan", volt: "Volt", rose: "Rose" },
+    heroHeadline: "CONCEVEZ À LA VITESSE DE LA LUMIÈRE.",
+    heroCtaPrimary: "Explorer la grille",
+    heroCtaSecondary: "Copier les tokens",
+    heroCopied: "Variables copiées",
+    gridHeading: "Matrice Spotlight Interactive",
+    tiles: {
+      beamsTitle: "Flux de signal",
+      beamsNodes: [
+        { id: "prompt", label: "Prompt", latency: "12 ms", spec: "Parse AST" },
+        { id: "tokens", label: "Tokens", latency: "4 ms", spec: "Vars CSS" },
+        { id: "ui", label: "UI", latency: "8 ms", spec: "Arbre RSC" },
+        { id: "ship", label: "Ship", latency: "2 ms", spec: "Push Edge" },
+      ],
+      passTitle: "Pass holographique",
+      passBrand: "RAYFORGE",
+      passTier: "PRO",
+      passSerial: "RF-0942",
+      passTiltLabel: "ANGLE",
+      keysTitle: "Testeur de raccourcis",
+      keysHint: "Cliquez ou tapez",
+      keys: [
+        { id: "k", cap: "⌘K", action: "Commande" },
+        { id: "g", cap: "G", action: "Grille" },
+        { id: "r", cap: "R", action: "Réfraction" },
+        { id: "s", cap: "S", action: "Livrer" },
+      ],
+      odometerTitle: "Odomètre débit",
+      odometerUnit: "req / sec",
+      odometerDelta: { "10x": "+18%", "100x": "+142%", "1k": "+980%" },
+      refractionTitle: "Réfraction Aura",
+      refractionLabel: "Intensité",
+      parityTitle: "Parité multi-thèmes",
+      parityModes: { obsidian: "Obsidienne", graphite: "Graphite", paper: "Papier" },
+      paritySampleStatus: "ACTIF",
+      paritySampleTitle: "Runtime Edge",
+      paritySampleBtn: "Déployer",
+      paritySampleToggle: "Auto-sync",
+    },
+    lowerHeading: "Moteur et offres",
+    lowerTabs: { architecture: "Architecture", pricing: "Tarifs" },
+    archColumns: [
+      {
+        code: "01",
+        title: "Calcul Edge",
+        metric: "2.4 ms",
+        pct: 88,
+        tags: ["Anycast", "Zéro froid", "Isolats"],
+      },
+      {
+        code: "02",
+        title: "Moteur Tokens",
+        metric: "42 vars",
+        pct: 76,
+        tags: ["Aura CSS", "Zéro JS", "WCAG AA"],
+      },
+      {
+        code: "03",
+        title: "Moteur Motion",
+        metric: "120 Hz",
+        pct: 95,
+        tags: ["DOM Refs", "Sans reflow", "Réduit OK"],
+      },
+    ],
+    billingMonthly: "Mensuel",
+    billingAnnual: "Annuel -18%",
+    perMonth: "/mois",
+    tiers: [
+      {
+        id: "starter",
+        name: "Starter",
+        monthly: "$0",
+        annual: "$0",
+        features: ["1 Espace", "Cœur Spotlight", "3 Auras", "Documentation"],
+        cta: "Essai gratuit",
+      },
+      {
+        id: "pro",
+        name: "Pro",
+        monthly: "$29",
+        annual: "$24",
+        badge: "Populaire",
+        features: ["Tuiles illimitées", "Shaders dédiés", "Suivi Edge", "Support"],
+        cta: "Passer Pro",
+        featured: true,
+      },
+      {
+        id: "enterprise",
+        name: "Entreprise",
+        monthly: "$99",
+        annual: "$79",
+        features: ["SSO / SAML", "CDN privé", "SLA 99.99%", "Audit UI"],
+        cta: "Nous contacter",
+      },
+    ],
+    closingHeading: "DIFFUSEZ LA LUMIÈRE.",
+    closingCtaPrimary: "Démarrer",
+    closingCtaSecondary: "Copier les tokens",
+    footer: "RAYFORGE — Design Codex (bento-spotlight)",
+  },
+  de: {
+    navAria: "Hauptnavigation",
+    brand: "RAYFORGE",
+    navLinks: ["Spotlight", "Architektur", "Preise"],
+    navCta: "Starten",
+    auraLabel: "Aura",
+    auras: { cyan: "Cyan", volt: "Volt", rose: "Rose" },
+    heroHeadline: "BAUE MIT LICHTGESCHWINDIGKEIT.",
+    heroCtaPrimary: "Grid entdecken",
+    heroCtaSecondary: "Tokens kopieren",
+    heroCopied: "CSS-Vars kopiert",
+    gridHeading: "Interaktive Spotlight-Matrix",
+    tiles: {
+      beamsTitle: "Signal-Pipeline",
+      beamsNodes: [
+        { id: "prompt", label: "Prompt", latency: "12 ms", spec: "AST-Parse" },
+        { id: "tokens", label: "Tokens", latency: "4 ms", spec: "CSS-Vars" },
+        { id: "ui", label: "UI", latency: "8 ms", spec: "RSC-Baum" },
+        { id: "ship", label: "Ship", latency: "2 ms", spec: "Edge-Push" },
+      ],
+      passTitle: "Holografie-Pass",
+      passBrand: "RAYFORGE",
+      passTier: "PRO",
+      passSerial: "RF-0942",
+      passTiltLabel: "NEIGUNG",
+      keysTitle: "Shortcut-Tester",
+      keysHint: "Klicken oder tippen",
+      keys: [
+        { id: "k", cap: "⌘K", action: "Befehl" },
+        { id: "g", cap: "G", action: "Raster" },
+        { id: "r", cap: "R", action: "Brechung" },
+        { id: "s", cap: "S", action: "Deploy" },
+      ],
+      odometerTitle: "Durchsatz-Zähler",
+      odometerUnit: "req / sek",
+      odometerDelta: { "10x": "+18%", "100x": "+142%", "1k": "+980%" },
+      refractionTitle: "Aura-Brechung",
+      refractionLabel: "Intensität",
+      parityTitle: "Modus-Paritätsleiste",
+      parityModes: { obsidian: "Obsidian", graphite: "Graphit", paper: "Papier" },
+      paritySampleStatus: "LIVE",
+      paritySampleTitle: "Edge-Runtime",
+      paritySampleBtn: "Deploy",
+      paritySampleToggle: "Auto-Sync",
+    },
+    lowerHeading: "Engine & Pläne",
+    lowerTabs: { architecture: "Architektur", pricing: "Preise" },
+    archColumns: [
+      {
+        code: "01",
+        title: "Edge Compute",
+        metric: "2.4 ms",
+        pct: 88,
+        tags: ["Anycast", "Kein Cold", "Isoliert"],
+      },
+      {
+        code: "02",
+        title: "Token Engine",
+        metric: "42 Vars",
+        pct: 76,
+        tags: ["Aura CSS", "Kein JS", "WCAG AA"],
+      },
+      {
+        code: "03",
+        title: "Motion Runtime",
+        metric: "120 Hz",
+        pct: 95,
+        tags: ["DOM-Refs", "Kein Reflow", "Barrierefrei"],
+      },
+    ],
+    billingMonthly: "Monatlich",
+    billingAnnual: "Jährlich -18%",
+    perMonth: "/Mt",
+    tiers: [
+      {
+        id: "starter",
+        name: "Starter",
+        monthly: "$0",
+        annual: "$0",
+        features: ["1 Workspace", "Spotlight-Kern", "3 Auren", "Dokumentation"],
+        cta: "Gratis starten",
+      },
+      {
+        id: "pro",
+        name: "Pro",
+        monthly: "$29",
+        annual: "$24",
+        badge: "Beliebt",
+        features: ["Unbegrenzt", "Eigene Shader", "Edge-Daten", "Support"],
+        cta: "Pro wählen",
+        featured: true,
+      },
+      {
+        id: "enterprise",
+        name: "Enterprise",
+        monthly: "$99",
+        annual: "$79",
+        features: ["SSO / SAML", "Privates CDN", "SLA 99.99%", "Design-Audit"],
+        cta: "Vertrieb",
+      },
+    ],
+    closingHeading: "VERÖFFENTLICHE DAS LICHT.",
+    closingCtaPrimary: "Jetzt bauen",
+    closingCtaSecondary: "Tokens kopieren",
+    footer: "RAYFORGE — Design Codex (bento-spotlight)",
+  },
+};

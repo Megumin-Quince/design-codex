@@ -11,7 +11,7 @@ import {
 } from "@/i18n/config";
 import { getDictionary } from "@/i18n/dictionaries";
 import { SITE_CONFIG } from "@/lib/site-config";
-import { getAllStyleSlugs } from "@/lib/styles";
+import { getAllStyles } from "@/lib/styles";
 import {
   inter,
   jetbrainsMono,
@@ -68,7 +68,15 @@ export default async function LocaleRootLayout({
 
   const messages = await getDictionary(locale);
   const config = getLocaleConfig(locale);
-  const styleSlugs = getAllStyleSlugs();
+  const allStyles = getAllStyles();
+  const styleSlugs = allStyles.map((s) => s.meta.slug);
+  const navItems = allStyles.map((s) => ({
+    slug: s.meta.slug,
+    kind: s.meta.kind,
+    category: s.meta.category,
+    colorScheme: s.meta.colorScheme,
+    name: s.meta.name,
+  }));
 
   return (
     <html
@@ -79,7 +87,7 @@ export default async function LocaleRootLayout({
       <body className="min-h-full flex flex-col">
         <LocaleProvider locale={locale} messages={messages}>
           <div className="flex min-h-screen flex-col">
-            <SiteHeader />
+            <SiteHeader navItems={navItems} />
             <main className="flex-1">{children}</main>
             <SiteFooter styleSlugs={styleSlugs} />
           </div>

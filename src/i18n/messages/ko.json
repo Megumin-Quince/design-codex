@@ -18,7 +18,12 @@
     "mainNavAria": "주요 내비게이션",
     "switchLangAria": "인터페이스 언어 전환",
     "pages": "페이지",
-    "components": "컴포넌트"
+    "components": "컴포넌트",
+    "allPages": "전체 페이지 스타일",
+    "allComponents": "전체 UI 컴포넌트",
+    "categoriesHeading": "카테고리",
+    "featuredHeading": "추천 바로가기",
+    "menuAria": "내비게이션 메뉴 열기/닫기"
   },
   "categories": {
     "hardware": "하드웨어 및 제품",
@@ -29,7 +34,8 @@
     "developer-saas": "개발자 SaaS",
     "progress": "진행률 및 스텝",
     "loading": "로딩 및 대기",
-    "feedback": "피드백 및 컨트롤"
+    "feedback": "피드백 및 컨트롤",
+    "interactive": "크리에이티브 & 모션"
   },
   "hero": {
     "badge": "AI를 위한 엄선된 오픈소스 디자인 표준",
@@ -37,7 +43,11 @@
     "subtitle": "사람을 위한 인터랙티브 벤치마크 페이지를 탐색하고, 어떤 AI 코딩 에이전트든 디자인 일탈 없이 실행할 수 있는 기계 판독형 DESIGN.md 명세와 CSS 토큰을 복사하세요.",
     "primaryCta": "표준 둘러보기",
     "secondaryCta": "/llms.txt 읽기",
-    "aiReadyNote": "Cursor, Claude Code, Antigravity, Gemini 및 GPT 지원"
+    "aiReadyNote": "Cursor, Claude Code, Antigravity, Gemini 및 GPT 지원",
+    "surfaceHuman": "사람용 · 라이브 UI",
+    "surfaceAi": "AI용 · /specs",
+    "openStandard": "워크벤치 열기",
+    "statsSummary": "{pages}개 페이지 · {components}개 키트 · {locales}개 언어"
   },
   "workflow": {
     "step1Title": "1. 라이브 시각 표준 선택",

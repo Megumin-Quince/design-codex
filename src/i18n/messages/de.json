@@ -18,7 +18,12 @@
     "mainNavAria": "Hauptnavigation",
     "switchLangAria": "Oberflächensprache wechseln",
     "pages": "Seiten",
-    "components": "Komponenten"
+    "components": "Komponenten",
+    "allPages": "Alle Seitenstile",
+    "allComponents": "Alle UI-Komponenten",
+    "categoriesHeading": "Kategorien",
+    "featuredHeading": "Highlights",
+    "menuAria": "Navigationsmenü umschalten"
   },
   "categories": {
     "hardware": "Hardware & Produkt",
@@ -29,7 +34,8 @@
     "developer-saas": "Entwickler-SaaS",
     "progress": "Fortschritt & Schritte",
     "loading": "Laden & Warten",
-    "feedback": "Feedback & Steuerelemente"
+    "feedback": "Feedback & Steuerelemente",
+    "interactive": "Kreativ & Motion"
   },
   "hero": {
     "badge": "KURATIERTE OPEN-SOURCE-DESIGNSTANDARDS FÜR KI",
@@ -37,7 +43,11 @@
     "subtitle": "Entdecken Sie interaktive Live-Referenzseiten für Menschen und kopieren Sie maschinenlesbare DESIGN.md-Spezifikationen + CSS-Tokens, die jeder KI-Coding-Agent ohne ästhetische Abweichung umsetzen kann.",
     "primaryCta": "Standards entdecken",
     "secondaryCta": "/llms.txt lesen",
-    "aiReadyNote": "Funktioniert mit Cursor, Claude Code, Antigravity, Gemini & GPT"
+    "aiReadyNote": "Funktioniert mit Cursor, Claude Code, Antigravity, Gemini & GPT",
+    "surfaceHuman": "Mensch · Live-UI",
+    "surfaceAi": "KI-Agent · /specs",
+    "openStandard": "Standard öffnen",
+    "statsSummary": "{pages} Seitenstile · {components} Kits · {locales} Sprachen"
   },
   "workflow": {
     "step1Title": "1. Live-Standard auswählen",

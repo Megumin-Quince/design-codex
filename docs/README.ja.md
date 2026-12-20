@@ -42,6 +42,9 @@ Design Codex はデュアルサーフェス構造でこの課題を解決しま�
 | Slug | 名称 | カテゴリ | モード |
 | :--- | :--- | :--- | :--- |
 | `liquid-glass` | 空間リキッドグラス | `product-app` | `light` |
+| `bento-spotlight` | スポットライト Bento ショーケース | `product-app` | `dark` |
+| `retro-desktop-os` | レトロデスクトップ OS ホーム | `creative-showcase` | `light` |
+| `spatial-canvas` | 無限空間キャンバス | `creative-showcase` | `light` |
 | `prism-kinetic` | クロマティック・キネティック演出 | `creative-showcase` | `dark` |
 | `hardware-minimal` | フラッグシップ・ハードウェア・ナラティブ | `hardware` | `light` |
 | `editorial-atelier` | エディトリアル・ブランド公式 | `brand-editorial` | `light` |
@@ -55,6 +58,10 @@ Design Codex はデュアルサーフェス構造でこの課題を解決しま�
 
 | Slug | 名称 | カテゴリ | モード |
 | :--- | :--- | :--- | :--- |
+| `spotlight-cards` | 3D グレア＆スポットライトカード | `interactive` | `dark` |
+| `magnetic-dock` | マグネティックドック＆ラジアルメニュー | `interactive` | `dark` |
+| `kinetic-typography` | キネティックテキスト＆スプリットフラップ | `interactive` | `dark` |
+| `command-beam` | ⌘K コマンドパレット＆シグナルビーム | `interactive` | `dark` |
 | `progress-bars` | プログレスバー＆メーター | `progress` | `light` |
 | `loading-orbitals` | ローディングオービタル＆スピナー | `loading` | `dark` |
 | `step-indicators` | ステップインジケーター＆パイプライン | `progress` | `dark` |

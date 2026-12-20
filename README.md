@@ -42,6 +42,9 @@ Design Codex solves this with a dual-surface architecture:
 | Slug | Name | Category | Mode |
 | :--- | :--- | :--- | :--- |
 | `liquid-glass` | Spatial Liquid Glass | `product-app` | `light` |
+| `bento-spotlight` | Spotlight Bento Showcase | `product-app` | `dark` |
+| `retro-desktop-os` | Retro Desktop OS Homepage | `creative-showcase` | `light` |
+| `spatial-canvas` | Infinite Spatial Canvas | `creative-showcase` | `light` |
 | `prism-kinetic` | Chromatic Kinetic Showcase | `creative-showcase` | `dark` |
 | `hardware-minimal` | Flagship Hardware Narrative | `hardware` | `light` |
 | `editorial-atelier` | Editorial Brand Flagship | `brand-editorial` | `light` |
@@ -55,6 +58,10 @@ Design Codex solves this with a dual-surface architecture:
 
 | Slug | Name | Category | Mode |
 | :--- | :--- | :--- | :--- |
+| `spotlight-cards` | 3D Glare & Spotlight Cards | `interactive` | `dark` |
+| `magnetic-dock` | Magnetic Dock & Radial Menus | `interactive` | `dark` |
+| `kinetic-typography` | Kinetic Text & Split-Flap Kit | `interactive` | `dark` |
+| `command-beam` | Command Palette & Signal Beams | `interactive` | `dark` |
 | `progress-bars` | Progress Bars & Meters | `progress` | `light` |
 | `loading-orbitals` | Loading Orbitals & Spinners | `loading` | `dark` |
 | `step-indicators` | Step Indicators & Pipelines | `progress` | `dark` |

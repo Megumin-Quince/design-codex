@@ -1,0 +1,106 @@
+{
+  "slug": "bento-spotlight",
+  "version": "1.0.0",
+  "kind": "page",
+  "name": {
+    "en": "Obsidian Bento Spotlight",
+    "zh-CN": "曜黑聚光 Bento 网格",
+    "zh-TW": "曜黑聚光 Bento 網格",
+    "ja": "オブシディアン・ベントースポットライト",
+    "ko": "옵시디언 벤토 스포트라이트",
+    "es": "Bento Spotlight Obsidiana",
+    "fr": "Bento Spotlight Obsidienne",
+    "de": "Obsidian Bento Spotlight"
+  },
+  "tagline": {
+    "en": "Converging light-beam hero and cursor-proximity spotlight bento grid with switchable aura accents, bi-directional beams, 3D pass tilt, and live keycap testing.",
+    "zh-CN": "聚焦光束首屏与光标邻近感应 Bento 网格，支持光晕色板切换、双向信号光束、3D 倾斜通行证与键盘快捷键实测。",
+    "zh-TW": "聚焦光束首屏與游標鄰近感應 Bento 網格，支援光暈色板切換、雙向訊號光束、3D 傾斜通行證與鍵盤快捷鍵實測。",
+    "ja": "収束ライトビームヒーローとカーソル近接スポットライトのベントーグリッド。切替式オーラ、双方向ビーム、3D パスチルト、キーキャップテストを搭載。",
+    "ko": "수렴하는 광선 히어로와 커서 근접 스포트라이트 벤토 그리드. 전환 가능한 오라 액센트, 양방향 신호 빔, 3D 패스 틸트 및 키캡 테스터를 제공합니다.",
+    "es": "Hero de haces de luz convergentes y cuadrícula bento reactiva al puntero con auras intercambiables, haces bidireccionales, tarjeta 3D y prueba de teclas.",
+    "fr": "Hero à faisceaux convergents et grille bento réactive au curseur avec halos interchangeables, flux bidirectionnels, carte 3D et testeur de raccourcis.",
+    "de": "Konvergierender Lichtstrahl-Hero und Cursor-Proximity-Bento-Raster mit wechselbaren Aura-Akzenten, bidirektionalen Strahlen, 3D-Pass und Tastentester."
+  },
+  "description": {
+    "en": "A dark flagship product-app design standard inspired by modern spotlight bento showcases, pairing deep obsidian surfaces and razor-thin hairline frames with pointer-tracked radial luminance and interactive engineering tiles.",
+    "zh-CN": "面向现代开发与产品应用的曜黑旗舰设计规范：极细发丝边框与深邃黑曜石基底之上，叠加随光标跨卡片漫反射的径向聚光与高完成度交互模块。",
+    "zh-TW": "面向現代開發與產品應用的曜黑旗艦設計規範：極細髮絲邊框與深邃黑曜石基底之上，疊加隨游標跨卡片漫反射的徑向聚光與高完成度互動模組。",
+    "ja": "モダンなスポットライトベントーに着想を得たダークプロダクト標準。深黒オブシディアン面と極細ヘアライン枠に、ポインター追従ラジアル発光と対話型タイルを融合。",
+    "ko": "모던 스포트라이트 벤토 쇼케이스에서 영감을 받은 다크 플래그십 제품 디자인 표준. 깊은 옵시디언 표면과 미세한 헤어라인 보더에 포인터 추적 발광 효과를 결합했습니다.",
+    "es": "Estándar oscuro de producto inspirado en bentos spotlight modernos, combinando obsidiana profunda, bordes ultrafinos, luminancia radial guiada por puntero y módulos interactivos.",
+    "fr": "Standard produit sombre inspiré des vitrines bento spotlight modernes, associant obsidienne profonde, bordures ultrafines, halo radial réactif au curseur et tuiles interactives.",
+    "de": "Ein dunkler Flaggschiff-Produktstandard im Stil moderner Bento-Spotlights: tiefes Obsidian, hauchdünne Hairline-Rahmen, zeigergeführte Lichtkegel und interaktive Kacheln."
+  },
+  "category": "product-app",
+  "colorScheme": "dark",
+  "palette": [
+    { "name": "Deep Obsidian", "hex": "#07080B" },
+    { "name": "Elevated Surface", "hex": "#101218" },
+    { "name": "Pure Ice Ink", "hex": "#F8FAFC" },
+    { "name": "Aura Cyan", "hex": "#38BDF8" },
+    { "name": "Aura Volt", "hex": "#B4FF39" },
+    { "name": "Aura Rose", "hex": "#FB7185" }
+  ],
+  "typography": {
+    "display": "Space Grotesk / Inter",
+    "body": "Inter",
+    "mono": "JetBrains Mono"
+  },
+  "tags": ["bento-grid", "spotlight", "dark-mode", "svg-beams", "interactive", "product-app"],
+  "bestFor": {
+    "en": [
+      "Developer Platform Flagships",
+      "Modern SaaS & AI Product Launches",
+      "Interactive Component Library Showcases",
+      "High-Craft Dark-Mode Tooling"
+    ],
+    "zh-CN": [
+      "开发者平台旗舰官网",
+      "现代 SaaS 与 AI 产品发布页",
+      "交互式组件库展演站",
+      "高质感暗黑模式工具"
+    ],
+    "zh-TW": [
+      "開發者平台旗艦官網",
+      "現代 SaaS 與 AI 產品發布頁",
+      "互動式元件庫展演站",
+      "高質感暗黑模式工具"
+    ],
+    "ja": [
+      "開発者向けフラグシップサイト",
+      "モダン SaaS / AI プロダクト発表",
+      "UI コンポーネントライブラリ展示",
+      "高品位ダークモードツール"
+    ],
+    "ko": [
+      "개발자 플랫폼 플래그십",
+      "모던 SaaS 및 AI 제품 런칭",
+      "인터랙티브 컴포넌트 라이브러리",
+      "고완성도 다크모드 툴링"
+    ],
+    "es": [
+      "Sitios insignia de plataformas dev",
+      "Lanzamientos SaaS e IA modernos",
+      "Catálogos interactivos de componentes",
+      "Herramientas de alto acabado en modo oscuro"
+    ],
+    "fr": [
+      "Plateformes développeurs phares",
+      "Lancements SaaS & IA modernes",
+      "Vitrines de bibliothèques UI interactives",
+      "Outils haut de gamme en mode sombre"
+    ],
+    "de": [
+      "Flaggschiff-Entwicklerplattformen",
+      "Moderne SaaS- & KI-Produktlaunches",
+      "Interaktive Komponenten-Bibliotheken",
+      "Hochwertige Dark-Mode-Tools"
+    ]
+  },
+  "verifiedWith": ["Claude", "Gemini", "GPT"],
+  "author": {
+    "name": "Design Codex Core",
+    "github": "Megumin-Quince"
+  }
+}

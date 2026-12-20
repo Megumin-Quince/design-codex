@@ -1,0 +1,48 @@
+:root {
+  /* Obsidian Dark Surfaces */
+  --sc-bg: #07070b;
+  --sc-surface: #0e0e14;
+  --sc-surface-card: #13131c;
+  --sc-surface-elevated: #1b1b27;
+  --sc-surface-glass: rgba(14, 14, 20, 0.82);
+
+  /* Ink & Borders */
+  --sc-text: #f4f4f8;
+  --sc-text-muted: #9898aa;
+  --sc-text-subtle: #646478;
+  --sc-border: rgba(255, 255, 255, 0.08);
+  --sc-border-strong: rgba(255, 255, 255, 0.16);
+  --sc-border-hairline: 1px;
+
+  /* Calibrated Accent Presets */
+  --sc-accent: #38bdf8;
+  --sc-accent-cyan: #38bdf8;
+  --sc-accent-violet: #a78bfa;
+  --sc-accent-volt: #ccff00;
+  --sc-accent-rose: #fb7185;
+
+  /* Optical Glow Controls */
+  --sc-glow-intensity: 0.72;
+  --sc-spot-radius: 300px;
+  --sc-foil-opacity: 0.42;
+  --sc-beam-opacity: 0.92;
+  --sc-lens-radius: 92px;
+
+  /* Typography */
+  --sc-font-display: "Inter", -apple-system, BlinkMacSystemFont, "SF Pro Display", sans-serif;
+  --sc-font-body: "Inter", -apple-system, BlinkMacSystemFont, "SF Pro Text", sans-serif;
+  --sc-font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  --sc-text-title: clamp(1.85rem, 3.8vw, 2.8rem);
+  --sc-text-metric: clamp(1.65rem, 3vw, 2.3rem);
+  --sc-text-index: 0.72rem;
+
+  /* Geometry & Motion */
+  --sc-container-max: 1200px;
+  --sc-radius-card: 18px;
+  --sc-radius-inner: 14px;
+  --sc-radius-pill: 9999px;
+  --sc-perspective: 900px;
+  --sc-beam-duration: 3600ms;
+  --sc-ease-spring: cubic-bezier(0.22, 1, 0.36, 1);
+  --sc-shadow-card: 0 24px 60px -30px rgba(0, 0, 0, 0.78);
+}

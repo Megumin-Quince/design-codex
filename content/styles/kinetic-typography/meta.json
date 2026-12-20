@@ -1,0 +1,107 @@
+{
+  "slug": "kinetic-typography",
+  "version": "1.0.0",
+  "kind": "component",
+  "name": {
+    "en": "Kinetic Text & Split-Flap Kit",
+    "zh-CN": "动态字效与机械翻牌文字集",
+    "zh-TW": "動態字效與機械翻牌文字集",
+    "ja": "キネティック文字＆フラップキット",
+    "ko": "키네틱 텍스트 & 플립보드 키트",
+    "es": "Texto Cinético y Solapa Dividida",
+    "fr": "Typographie Cinétique & Volets",
+    "de": "Kinetische Typo & Fallblatt-Kit"
+  },
+  "tagline": {
+    "en": "Four interactive dark-stage text motion primitives: cipher scramble decode, Solari split-flap board with rolling odometer, spring word-slot cycler, and cursor torch chromatic reveal.",
+    "zh-CN": "四款暗色舞台高反馈动态字效原语：密文乱码解码、机场机械翻牌与滚动里程表、弹性词槽轮播以及光标聚光灯色散揭示。",
+    "zh-TW": "四款暗色舞台高回饋動態字效原語：密文亂碼解碼、機場機械翻牌與滾動里程表、彈性詞槽輪播以及游標聚光燈色散揭示。",
+    "ja": "暗号スクランブル復号、ソラーリ式フラップ表示＋オドメーター、バネ式ワードスロット切替、カーソルトーチ色収差リビールの4種を収録。",
+    "ko": "암호 스크램블 디코드, 솔라리 플립보드와 오도미터, 스프링 단어 슬롯 순환, 커서 토치 크로마틱 리빌 등 4종의 인터랙티브 텍스트 모션 키트.",
+    "es": "Cuatro primitivas tipográficas interactivas sobre fondo oscuro: decodificación cifrada, panel Solari con odómetro, selector elástico de palabras y reflector cromático.",
+    "fr": "Quatre primitives typographiques interactives sur scène sombre : déchiffrement, panneau Solari avec odomètre, carrousel lexical à ressort et faisceau chromatique.",
+    "de": "Vier interaktive Text-Motion-Bausteine für dunkle Bühnen: Cipher-Scramble, Solari-Fallblattanzeige mit Odometer, Feder-Wortwechsler und Cursor-Lichtkegel."
+  },
+  "description": {
+    "en": "A dark obsidian component kit engineered for expressive display typography and mechanical telemetry readouts. Every primitive runs deterministically on first paint, scales smoothly across three motion speeds, switches between electric accents, and ships with standalone HTML/CSS snippets.",
+    "zh-CN": "面向高表现力标题排版与机械遥测读数的暗黑组件套件。每项原语首帧确定性渲染，支持三档动效速度与电光强调色实时切换，并附带独立可拷贝 HTML/CSS 代码。",
+    "zh-TW": "面向高表現力標題排版與機械遙測讀數的暗黑元件套件。每項原語首幀確定性渲染，支援三檔動態速度與電光強調色即時切換，並附帶獨立可複製 HTML/CSS 程式碼。",
+    "ja": "表現力豊かなディスプレイ書体と機械式テレメトリ表示のためのダークオブシディアンキット。初回描画は決定論的で、3段階の速度・アクセント切替と単体HTML/CSSスニペットに対応します。",
+    "ko": "강렬한 디스플레이 타이포그래피와 기계식 텔레메트리 판독을 위한 다크 옵시디언 키트입니다. 첫 프레임 결정론적 렌더링, 3단계 속도·강조색 전환, 복사 가능한 HTML/CSS 스니펫을 제공합니다.",
+    "es": "Kit en obsidiana oscura para tipografía expresiva y lecturas mecánicas. Renderizado inicial determinista, tres velocidades de movimiento, acentos eléctricos y código HTML/CSS independiente.",
+    "fr": "Kit obsidienne sombre conçu pour la typographie expressive et l'affichage mécanique. Premier rendu déterministe, trois vitesses, accents électriques et extraits HTML/CSS autonomes.",
+    "de": "Ein dunkles Obsidian-Kit für ausdrucksstarke Display-Typografie und mechanische Anzeigen. Deterministischer Erstaufbau, drei Tempi, elektrische Akzente und eigenständige HTML/CSS-Snippets."
+  },
+  "category": "interactive",
+  "colorScheme": "dark",
+  "palette": [
+    { "name": "Void Obsidian", "hex": "#08090C" },
+    { "name": "Graphite Stage", "hex": "#111319" },
+    { "name": "Plate Charcoal", "hex": "#181B24" },
+    { "name": "Pure Light", "hex": "#F8FAFC" },
+    { "name": "Telemetry Cyan", "hex": "#38BDF8" },
+    { "name": "Signal Amber", "hex": "#FBBF24" },
+    { "name": "Volt Lime", "hex": "#CCFF00" }
+  ],
+  "typography": {
+    "display": "Inter / SF Pro Display",
+    "body": "Inter / SF Pro Text",
+    "mono": "JetBrains Mono"
+  },
+  "tags": ["interactive", "typography", "split-flap", "scramble", "odometer", "kinetic", "component"],
+  "bestFor": {
+    "en": [
+      "Hero Headlines & Launch Countdowns",
+      "Airport-Style Status & Telemetry Boards",
+      "Animated Feature Slot Rotating Copy",
+      "Interactive Wordmarks & Spotlight Reveals"
+    ],
+    "zh-CN": [
+      "首屏主视觉标题与发布倒计时",
+      "机场翻牌风格状态板与遥测读数",
+      "核心卖点动态词槽轮播文案",
+      "交互式品牌字标与聚光灯揭示效果"
+    ],
+    "zh-TW": [
+      "首屏主視覺標題與發佈倒數",
+      "機場翻牌風格狀態板與遙測讀數",
+      "核心賣點動態詞槽輪播文案",
+      "互動式品牌字標與聚光燈揭示效果"
+    ],
+    "ja": [
+      "ヒーロー見出しとローンチカウントダウン",
+      "空港式ステータス表示とテレメトリ盤",
+      "機能紹介ワードスロット切替見出し",
+      "インタラクティブワードマーク演出"
+    ],
+    "ko": [
+      "히어로 헤드라인 및 런칭 카운트다운",
+      "공항 스타일 상태 보드 및 텔레메트리",
+      "기능 강조 단어 슬롯 순환 카피",
+      "인터랙티브 워드마크 & 스포트라이트"
+    ],
+    "es": [
+      "Titulares hero y cuentas regresivas",
+      "Paneles de estado estilo aeropuerto",
+      "Frases dinámicas con ranura animada",
+      "Marcas tipográficas con reflector táctil"
+    ],
+    "fr": [
+      "Titres hero et comptes à rebours",
+      "Tableaux d'état façon panneau d'aéroport",
+      "Accroches dynamiques à mot rotatif",
+      "Logotypes interactifs à faisceau lumineux"
+    ],
+    "de": [
+      "Hero-Headlines & Launch-Countdowns",
+      "Status-Tafeln im Flughafen-Stil",
+      "Dynamische Feature-Wortwechsler",
+      "Interaktive Wortmarken mit Lichtkegel"
+    ]
+  },
+  "verifiedWith": ["Claude", "Gemini", "GPT"],
+  "author": {
+    "name": "Design Codex Core",
+    "github": "Megumin-Quince"
+  }
+}

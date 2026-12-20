@@ -42,6 +42,9 @@ Design Codex는 이중 표면(dual-surface) 아키텍처로 이를 해결합니�
 | Slug | 이름 | 카테고리 | 모드 |
 | :--- | :--- | :--- | :--- |
 | `liquid-glass` | 스페이셜 리퀴드 글래스 | `product-app` | `light` |
+| `bento-spotlight` | 스포트라이트 Bento 쇼케이스 | `product-app` | `dark` |
+| `retro-desktop-os` | 레트로 데스크톱 OS 홈 | `creative-showcase` | `light` |
+| `spatial-canvas` | 무한 공간 캔버스 | `creative-showcase` | `light` |
 | `prism-kinetic` | 크로매틱 키네틱 쇼케이스 | `creative-showcase` | `dark` |
 | `hardware-minimal` | 플래그십 하드웨어 내러티브 | `hardware` | `light` |
 | `editorial-atelier` | 에디토리얼 브랜드 플래그십 | `brand-editorial` | `light` |
@@ -55,6 +58,10 @@ Design Codex는 이중 표면(dual-surface) 아키텍처로 이를 해결합니�
 
 | Slug | 이름 | 카테고리 | 모드 |
 | :--- | :--- | :--- | :--- |
+| `spotlight-cards` | 3D 글레어 & 스포트라이트 카드 | `interactive` | `dark` |
+| `magnetic-dock` | 마그네틱 독 & 래디얼 메뉴 | `interactive` | `dark` |
+| `kinetic-typography` | 키네틱 텍스트 & 스플릿 플랩 키트 | `interactive` | `dark` |
+| `command-beam` | ⌘K 커맨드 팔레트 & 시그널 빔 | `interactive` | `dark` |
 | `progress-bars` | 프로그레스 바 & 미터 | `progress` | `light` |
 | `loading-orbitals` | 로딩 오비탈 & 스피너 | `loading` | `dark` |
 | `step-indicators` | 스텝 인디케이터 & 파이프라인 | `progress` | `dark` |

@@ -1,0 +1,106 @@
+{
+  "slug": "magnetic-dock",
+  "version": "1.0.0",
+  "kind": "component",
+  "name": {
+    "en": "Magnetic Dock & Radial Menus",
+    "zh-CN": "磁吸浮动程序坞与径向菜单",
+    "zh-TW": "磁吸浮動程式塢與徑向選單",
+    "ja": "マグネティック・ドック＆ラジアルメニュー",
+    "ko": "마그네틱 독 & 방사형 메뉴",
+    "es": "Dock Magnético y Menús Radiales",
+    "fr": "Dock Magnétique et Menus Radiaux",
+    "de": "Magnetisches Dock & Radial-Menüs"
+  },
+  "tagline": {
+    "en": "Four physics-driven floating navigation primitives: a Gaussian magnification dock, four-state morphing Dynamic Island, cursor-pull magnetic buttons, and a staggered orbital radial menu.",
+    "zh-CN": "四款物理驱动的浮动交互组件：高斯曲线放大程序坞、四态流体变形灵动岛、指针磁吸弹性按钮以及交错弹出的轨道径向快捷菜单。",
+    "zh-TW": "四款物理驅動的浮動互動元件：高斯曲線放大程式塢、四態流體變形動態島、指標磁吸彈性按鈕以及交錯彈出的軌道徑向快捷選單。",
+    "ja": "ガウス拡大ドック、4状態に変形するダイナミックアイランド、カーソル追従のマグネティックボタン、時間差展開のオービタルラジアルメニューの4種インタラクション。",
+    "ko": "가우시안 확대 플로팅 독, 4가지 상태로 변형되는 다이내믹 아일랜드, 커서를 끌어당기는 마그네틱 버튼, 순차 전개되는 오비탈 방사형 메뉴로 구성된 키트.",
+    "es": "Cuatro primitivas flotantes con física: dock de ampliación gaussiana, Dynamic Island de cuatro estados, botones magnéticos y menú radial orbital escalonado.",
+    "fr": "Quatre primitives flottantes guidées par la physique : dock à grossissement gaussien, Dynamic Island à quatre états, boutons magnétiques et menu radial orbital.",
+    "de": "Vier physikbasierte Navigations-Primitives: Gauß-Vergrößerungsdock, vierstufige Dynamic Island, magnetische Pull-Buttons und gestaffeltes Orbital-Radialmenü."
+  },
+  "description": {
+    "en": "An obsidian glass micro-interaction kit inspired by precision desktop docks and mobile fluid capsules. Shared Crisp, Bouncy, and Viscous spring presets govern magnification recovery, pill morphing, dual-layer magnetic button pull, and staggered radial arc fan-outs with standalone HTML/CSS snippets.",
+    "zh-CN": "灵感源自精密桌面程序坞与流体胶囊的暗黑玻璃微交互套件。全局 Crisp、Bouncy 与 Viscous 物理预设同步控制高斯放大回弹、灵动岛变形、双层磁吸按钮偏移以及径向菜单交错展开，每张卡片均提供独立 HTML/CSS 复制代码。",
+    "zh-TW": "靈感源自精密桌面程式塢與流體膠囊的暗黑玻璃微互動套件。全域 Crisp、Bouncy 與 Viscous 物理預設同步控制高斯放大回彈、動態島變形、雙層磁吸按鈕偏移以及徑向選單交錯展開，每張卡片皆提供獨立 HTML/CSS 複製程式碼。",
+    "ja": "デスクトップの拡大ドックや流体カプセルに着想を得たオブシディアンガラスのマイクロインタラクションキット。Crisp・Bouncy・Viscousのスプリング設定が拡大復帰、ピル変形、二重マグネット追従、ラジアル展開を一括制御し、単体HTML/CSSスニペットを提供します。",
+    "ko": "정밀 데스크톱 독과 모바일 플루이드 캡슐에서 영감을 얻은 옵시디언 글래스 인터랙션 키트입니다. Crisp·Bouncy·Viscous 프리셋이 확대 복원, 캡슐 모핑, 이중 레이어 자석 당김, 방사형 펼침을 통합 제어하며 단독 HTML/CSS 스니펫을 제공합니다.",
+    "es": "Un kit de microinteracciones en vidrio obsidiana inspirado en docks de escritorio y cápsulas fluidas. Los perfiles Crisp, Bouncy y Viscous sincronizan el aumento gaussiano, la morfología de la isla, el arrastre magnético y el despliegue radial con código HTML/CSS independiente.",
+    "fr": "Un kit de micro-interactions en verre obsidienne inspiré des docks de bureau et capsules fluides. Les profils Crisp, Bouncy et Viscous pilotent le grossissement gaussien, le morphing, l'attraction magnétique et le déploiement orbital avec code HTML/CSS autonome.",
+    "de": "Ein Obsidian-Glass-Kit inspiriert von Desktop-Docks und fluiden Systemkapseln. Gemeinsame Crisp-, Bouncy- und Viscous-Presets steuern Vergrößerung, Morphing, zweischichtigen Magnetzug und gestaffelte Radial-Fächer inklusive eigenständiger HTML/CSS-Snippets."
+  },
+  "category": "interactive",
+  "colorScheme": "dark",
+  "palette": [
+    { "name": "Deep Obsidian", "hex": "#08090C" },
+    { "name": "Glass Well", "hex": "#101218" },
+    { "name": "Card Graphite", "hex": "#141720" },
+    { "name": "Telemetry Cyan", "hex": "#38BDF8" },
+    { "name": "Prism Violet", "hex": "#A78BFA" },
+    { "name": "Volt Lime", "hex": "#CCFF00" }
+  ],
+  "typography": {
+    "display": "Inter / SF Pro Display",
+    "body": "Inter / SF Pro Text",
+    "mono": "JetBrains Mono"
+  },
+  "tags": ["interactive", "dock", "dynamic-island", "magnetic", "radial-menu", "dark", "component"],
+  "bestFor": {
+    "en": [
+      "Creative Workspaces & Floating Toolbars",
+      "Live Media, Timer & Background Sync Capsules",
+      "High-Intent Marketing CTAs & Icon Actions",
+      "Canvas Quick-Action Radial Launchers"
+    ],
+    "zh-CN": [
+      "创意工作台与悬浮快捷工具栏",
+      "媒体播放、计时器与同步状态胶囊",
+      "高意图营销主按钮与磁吸图标控件",
+      "画布类应用径向快捷操作菜单"
+    ],
+    "zh-TW": [
+      "創意工作台與懸浮快捷工具列",
+      "媒體播放、計時器與同步狀態膠囊",
+      "高意圖行銷主按鈕與磁吸圖示控制項",
+      "畫布類應用徑向快捷操作選單"
+    ],
+    "ja": [
+      "クリエイティブツールとフローティングツールバー",
+      "再生・タイマー・同期ステータス用カプセルUI",
+      "高コンバージョンCTAとマグネティックアイコン",
+      "キャンバス系アプリのラジアルクイックメニュー"
+    ],
+    "ko": [
+      "크리에이티브 워크스페이스 및 플로팅 툴바",
+      "미디어·타이머·동기화 상태 라이브 캡슐",
+      "전환 중심 CTA 및 마그네틱 아이콘 액션",
+      "캔버스 앱용 방사형 퀵 액션 런처"
+    ],
+    "es": [
+      "Espacios creativos y barras flotantes",
+      "Cápsulas de audio, temporizador y sincronización",
+      "CTAs principales y botones de icono magnéticos",
+      "Menús radiales de acceso rápido para lienzos"
+    ],
+    "fr": [
+      "Espaces créatifs et barres d'outils flottantes",
+      "Capsules audio, minuteur et synchronisation",
+      "CTA marketing et icônes magnétiques",
+      "Lanceurs radiaux rapides pour canevas"
+    ],
+    "de": [
+      "Kreativ-Workspaces & schwebende Toolbars",
+      "Medien-, Timer- und Sync-Statuskapseln",
+      "Konversionsstarke CTAs & magnetische Icon-Buttons",
+      "Radiale Schnellstart-Menüs für Canvas-Apps"
+    ]
+  },
+  "verifiedWith": ["Claude", "Gemini", "GPT"],
+  "author": {
+    "name": "Design Codex Core",
+    "github": "Megumin-Quince"
+  }
+}

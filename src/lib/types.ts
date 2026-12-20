@@ -18,7 +18,11 @@ export type PageCategory =
   | "enterprise"
   | "developer-saas";
 
-export type ComponentCategory = "progress" | "loading" | "feedback";
+export type ComponentCategory =
+  | "interactive"
+  | "progress"
+  | "loading"
+  | "feedback";
 
 export type StyleCategory = PageCategory | ComponentCategory;
 

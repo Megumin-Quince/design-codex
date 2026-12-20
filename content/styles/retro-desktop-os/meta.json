@@ -1,0 +1,106 @@
+{
+  "slug": "retro-desktop-os",
+  "version": "1.0.0",
+  "kind": "page",
+  "name": {
+    "en": "Retro Studio Desktop OS",
+    "zh-CN": "复古工作室桌面 OS",
+    "zh-TW": "復古工作室桌面 OS",
+    "ja": "レトロスタジオ・デスクトップ OS",
+    "ko": "레트로 스튜디오 데스크톱 OS",
+    "es": "Escritorio OS de estudio retro",
+    "fr": "Bureau OS de studio rétro",
+    "de": "Retro-Studio-Desktop-OS"
+  },
+  "tagline": {
+    "en": "Interactive System 9-inspired studio desktop with focusable windows, a live pixel editor, spinning cassette synth, and command terminal.",
+    "zh-CN": "致敬经典 System 9 的可交互工作室桌面，内置可聚焦窗口、像素画板、旋转磁带合成器与复古命令行。",
+    "zh-TW": "致敬經典 System 9 的可互動工作室桌面，內建可聚焦視窗、像素畫板、旋轉卡帶合成器與復古命令列。",
+    "ja": "クラシックな System 9 に着想を得たスタジオデスクトップ。フォーカス可能なウィンドウ、ピクセルエディタ、回転カセットシンセ、ターミナルを完備。",
+    "ko": "클래식 System 9에서 영감을 받은 인터랙티브 스튜디오 데스크톱. 포커스 가능한 창, 픽셀 에디터, 회전 카세트 신스, 터미널을 제공합니다.",
+    "es": "Escritorio de estudio interactivo inspirado en System 9 con ventanas apilables, editor de píxeles, sintetizador de casete y terminal retro.",
+    "fr": "Bureau de studio interactif inspiré de System 9 avec fenêtres empilables, éditeur pixel, synthé cassette animé et terminal rétro.",
+    "de": "Interaktiver Studio-Desktop im System-9-Stil mit fokussierbaren Fenstern, Pixel-Editor, rotierendem Kassetten-Synth und Retro-Terminal."
+  },
+  "description": {
+    "en": "A warm, playful desktop OS design standard combining sand-toned wallpaper themes, crisp 2px ink-framed windows, hard 4px retro shadows, and joyful interactive micro-apps built for creative studios and indie makers.",
+    "zh-CN": "专为创意工作室与独立创作者打造的温暖趣味桌面 OS 设计规范：暖沙壁纸切换、2px 硬朗墨线窗框、4px 无模糊偏移阴影与真实可玩的像素、磁带和终端微应用。",
+    "zh-TW": "專為創意工作室與獨立創作者打造的溫暖趣味桌面 OS 設計規範：暖沙桌布切換、2px 硬朗墨線窗框、4px 無模糊偏移陰影與真實可玩的像素、卡帶與終端微應用。",
+    "ja": "クリエイティブスタジオや個人開発者向けの温かみあるデスクトップ OS デザイン標準。サンド調の壁紙切替、2px インク枠ウィンドウ、4px ハードシャドウと遊べるミニアプリを統合。",
+    "ko": "크리에이티브 스튜디오와 인디 메이커를 위한 따뜻하고 유쾌한 데스크톱 OS 디자인 표준. 샌드 톤 배경화면 전환, 2px 잉크 프레임 창, 4px 하드 섀도우와 인터랙티브 미니 앱을 담았습니다.",
+    "es": "Estándar de diseño OS cálido y lúdico para estudios creativos y creadores independientes, con fondos intercambiables, marcos de tinta de 2px, sombras duras de 4px y microaplicaciones reales.",
+    "fr": "Standard de design OS chaleureux et ludique pour studios créatifs et créateurs indépendants, mêlant fonds d'écran interchangeables, bordures de 2px, ombres franches de 4px et mini-applications interactives.",
+    "de": "Ein warmes, verspieltes Desktop-OS-Designsystem für Kreativstudios und Indie-Maker mit umschaltbaren Hintergrundthemen, 2px-Tintenrahmen, harten 4px-Schatten und interaktiven Mini-Apps."
+  },
+  "category": "creative-showcase",
+  "colorScheme": "light",
+  "palette": [
+    { "name": "Warm Sand", "hex": "#EFE9DC" },
+    { "name": "Window Paper", "hex": "#FAF7F0" },
+    { "name": "Studio Ink", "hex": "#1A1715" },
+    { "name": "Sunset Coral", "hex": "#FF5A36" },
+    { "name": "Lagoon Teal", "hex": "#00A896" },
+    { "name": "Cobalt Ink", "hex": "#2563EB" }
+  ],
+  "typography": {
+    "display": "Space Grotesk / Inter",
+    "body": "Inter",
+    "mono": "JetBrains Mono"
+  },
+  "tags": ["retro-os", "interactive-windows", "pixel-art", "creative", "playful", "light"],
+  "bestFor": {
+    "en": [
+      "Interactive Creative Studio Homepages",
+      "Indie Maker Portfolios & Sandboxes",
+      "Retro-Modern Product Launches",
+      "Playful Micro-App Showcases"
+    ],
+    "zh-CN": [
+      "互动型创意工作室官网",
+      "独立开发者作品集与游乐场",
+      "复古现代新品发布页",
+      "趣味微应用交互展示"
+    ],
+    "zh-TW": [
+      "互動型創意工作室官網",
+      "獨立開發者作品集與遊樂場",
+      "復古現代新品發布頁",
+      "趣味微應用互動展示"
+    ],
+    "ja": [
+      "インタラクティブなクリエイティブスタジオ",
+      "インディーメイカーのポートフォリオ",
+      "レトロモダンなプロダクトローンチ",
+      "遊び心あるミニアプリ展示"
+    ],
+    "ko": [
+      "인터랙티브 크리에이티브 스튜디오 홈페이지",
+      "인디 메이커 포트폴리오 및 샌드박스",
+      "레트로 모던 제품 런칭 페이지",
+      "유쾌한 미니 앱 쇼케이스"
+    ],
+    "es": [
+      "Sitios interactivos de estudios creativos",
+      "Portafolios y sandboxes de creadores indie",
+      "Lanzamientos de productos retro-modernos",
+      "Showcases lúdicos de microaplicaciones"
+    ],
+    "fr": [
+      "Sites interactifs de studios créatifs",
+      "Portfolios et bacs à sable indépendants",
+      "Lancements de produits rétro-modernes",
+      "Vitrines ludiques de mini-applications"
+    ],
+    "de": [
+      "Interaktive Kreativstudio-Websites",
+      "Indie-Maker-Portfolios & Sandboxes",
+      "Retro-moderne Produktlaunches",
+      "Verspielte Mini-App-Showcases"
+    ]
+  },
+  "verifiedWith": ["Claude", "Gemini", "GPT"],
+  "author": {
+    "name": "Design Codex Core",
+    "github": "Megumin-Quince"
+  }
+}

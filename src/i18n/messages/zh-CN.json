@@ -18,7 +18,12 @@
     "mainNavAria": "主导航",
     "switchLangAria": "切换界面语言",
     "pages": "整页风格",
-    "components": "高频组件"
+    "components": "高频组件",
+    "allPages": "全部整页风格",
+    "allComponents": "全部高频组件",
+    "categoriesHeading": "分类筛选",
+    "featuredHeading": "精选直达",
+    "menuAria": "切换导航菜单"
   },
   "categories": {
     "hardware": "硬件发布页",
@@ -29,7 +34,8 @@
     "developer-saas": "开发者 SaaS",
     "progress": "进度条与步骤",
     "loading": "等待与加载",
-    "feedback": "反馈与微控件"
+    "feedback": "反馈与微控件",
+    "interactive": "创意与动效组件"
   },
   "hero": {
     "badge": "面向 AI 编程的开源设计标准库",
@@ -37,7 +43,11 @@
     "subtitle": "给人看的可交互标杆 Demo，给 AI 吃的结构化 DESIGN.md 规范与 CSS Tokens。一键复制标准包或直连 /specs 接口，让任何 AI 稳定还原大厂级审美。",
     "primaryCta": "浏览设计标准",
     "secondaryCta": "查看 /llms.txt",
-    "aiReadyNote": "兼容 Cursor、Claude Code、Antigravity、Gemini 与 GPT"
+    "aiReadyNote": "兼容 Cursor、Claude Code、Antigravity、Gemini 与 GPT",
+    "surfaceHuman": "人类视角 · 活网页",
+    "surfaceAi": "AI 视角 · /specs",
+    "openStandard": "打开完整工作台",
+    "statsSummary": "{pages} 套整页风格 · {components} 套组件套件 · {locales} 种语言"
   },
   "workflow": {
     "step1Title": "1. 挑选中意的活网页风格",

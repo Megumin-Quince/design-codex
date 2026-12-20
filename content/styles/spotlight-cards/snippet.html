@@ -1,0 +1,72 @@
+<!-- Baseline Reference: Rotating 1px Laser Border Beam Card -->
+<article class="sc-beam-card">
+  <div class="sc-beam-spinner" aria-hidden="true"></div>
+  <div class="sc-beam-inner">
+    <span class="sc-beam-chip">SLA · LIVE</span>
+    <strong class="sc-beam-metric">99.98%</strong>
+    <div class="sc-beam-meta">
+      <span>P99 14ms</span>
+      <span>us-west-2</span>
+    </div>
+  </div>
+</article>
+
+<style>
+  .sc-beam-card {
+    position: relative;
+    width: 300px;
+    padding: 1px;
+    border-radius: var(--sc-radius-card, 18px);
+    overflow: hidden;
+    background: var(--sc-border, rgba(255, 255, 255, 0.08));
+    font-family: var(--sc-font-body, "Inter", sans-serif);
+  }
+  .sc-beam-spinner {
+    position: absolute;
+    inset: -60%;
+    background: conic-gradient(
+      from 0deg,
+      transparent 0deg,
+      transparent 230deg,
+      var(--sc-accent, #38bdf8) 295deg,
+      #ffffff 320deg,
+      transparent 360deg
+    );
+    animation: sc-orbit var(--sc-beam-duration, 3600ms) linear infinite;
+  }
+  .sc-beam-inner {
+    position: relative;
+    border-radius: calc(var(--sc-radius-card, 18px) - 1px);
+    background: var(--sc-surface-card, #13131c);
+    color: var(--sc-text, #f4f4f8);
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+  .sc-beam-chip {
+    font-family: var(--sc-font-mono, "JetBrains Mono", monospace);
+    font-size: 0.7rem;
+    letter-spacing: 0.08em;
+    color: var(--sc-accent, #38bdf8);
+  }
+  .sc-beam-metric {
+    font-size: 2.2rem;
+    font-weight: 700;
+    letter-spacing: -0.04em;
+    font-variant-numeric: tabular-nums;
+  }
+  .sc-beam-meta {
+    display: flex;
+    justify-content: space-between;
+    font-family: var(--sc-font-mono, "JetBrains Mono", monospace);
+    font-size: 0.72rem;
+    color: var(--sc-text-muted, #9898aa);
+  }
+  @keyframes sc-orbit {
+    to { transform: rotate(360deg); }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .sc-beam-spinner { animation-play-state: paused; }
+  }
+</style>

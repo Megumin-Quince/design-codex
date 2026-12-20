@@ -1,0 +1,125 @@
+<!-- Baseline Reference: Retro Studio Desktop OS -->
+<div class="ros-desktop">
+  <header class="ros-menubar">
+    <span class="ros-brand">SUNSET OS 9.4</span>
+    <span class="ros-clock">09:42</span>
+  </header>
+
+  <main class="ros-stage">
+    <section class="ros-window ros-window-active" aria-label="Pixel Studio">
+      <div class="ros-titlebar">
+        <span class="ros-grip" aria-hidden="true"></span>
+        <span class="ros-title">Pixel Studio — 12×8</span>
+        <button type="button" class="ros-win-btn" aria-label="Minimize">−</button>
+      </div>
+      <div class="ros-body">
+        <h1 class="ros-heading">SUNSET OS 9.4</h1>
+        <div class="ros-swatches">
+          <span class="ros-swatch" style="background: #ff5a36"></span>
+          <span class="ros-swatch" style="background: #00a896"></span>
+          <span class="ros-swatch" style="background: #2563eb"></span>
+          <span class="ros-swatch" style="background: #1a1715"></span>
+        </div>
+        <button type="button" class="ros-btn">Open Terminal</button>
+      </div>
+    </section>
+  </main>
+</div>
+
+<style>
+  .ros-desktop {
+    min-height: 100vh;
+    background-color: var(--color-bg, #efe9dc);
+    background-image: radial-gradient(var(--color-dot-grid, rgba(26, 23, 21, 0.14)) 1px, transparent 1px);
+    background-size: 16px 16px;
+    color: var(--color-text, #1a1715);
+    font-family: var(--font-body, system-ui, sans-serif);
+  }
+  .ros-menubar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.6rem 1.25rem;
+    background: var(--color-surface, #faf7f0);
+    border-bottom: var(--border-width, 2px) solid var(--color-border, #1a1715);
+    font-family: var(--font-mono, monospace);
+    font-size: 0.78rem;
+    font-weight: 700;
+  }
+  .ros-stage {
+    max-width: var(--container-max, 1240px);
+    margin: 0 auto;
+    padding: 3rem 1.25rem;
+  }
+  .ros-window {
+    max-width: 480px;
+    background: var(--color-surface, #faf7f0);
+    border: var(--border-width, 2px) solid var(--color-border, #1a1715);
+    border-radius: var(--radius-window, 8px);
+    box-shadow: var(--shadow-window, 4px 4px 0 #1a1715);
+    overflow: hidden;
+  }
+  .ros-window-active {
+    box-shadow: var(--shadow-window-active, 6px 6px 0 #1a1715);
+  }
+  .ros-titlebar {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 0.45rem 0.75rem;
+    border-bottom: 2px solid var(--color-border, #1a1715);
+    background: var(--color-surface-alt, #f2ece0);
+    font-family: var(--font-mono, monospace);
+    font-size: var(--text-titlebar, 0.78rem);
+    font-weight: 700;
+  }
+  .ros-grip {
+    flex: 1;
+    height: 10px;
+    background: repeating-linear-gradient(
+      to bottom,
+      #1a1715 0 2px,
+      transparent 2px 4px
+    );
+  }
+  .ros-win-btn {
+    width: 22px;
+    height: 22px;
+    border: 2px solid var(--color-border, #1a1715);
+    border-radius: 4px;
+    background: var(--color-surface-white, #ffffff);
+    font-weight: 700;
+    line-height: 1;
+  }
+  .ros-body {
+    padding: 1.5rem;
+  }
+  .ros-heading {
+    font-family: var(--font-display, system-ui, sans-serif);
+    font-size: 2rem;
+    letter-spacing: var(--tracking-tight, -0.03em);
+    margin: 0 0 1rem;
+  }
+  .ros-swatches {
+    display: flex;
+    gap: 0.5rem;
+    margin-bottom: 1.25rem;
+  }
+  .ros-swatch {
+    width: 28px;
+    height: 28px;
+    border: 2px solid var(--color-border, #1a1715);
+    border-radius: 4px;
+  }
+  .ros-btn {
+    background: var(--color-coral, #ff5a36);
+    color: var(--color-on-accent, #faf7f0);
+    border: 2px solid var(--color-border, #1a1715);
+    border-radius: var(--radius-control, 5px);
+    box-shadow: var(--shadow-btn, 2px 2px 0 #1a1715);
+    padding: 0.5rem 1rem;
+    font-family: var(--font-mono, monospace);
+    font-size: 0.78rem;
+    font-weight: 700;
+  }
+</style>
