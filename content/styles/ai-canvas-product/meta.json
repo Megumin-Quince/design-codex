@@ -1,6 +1,7 @@
 {
   "slug": "ai-canvas-product",
   "version": "1.0.0",
+  "kind": "page",
   "name": {
     "en": "Tactile AI & Product Page",
     "zh-CN": "现代效率与 AI 产品页",

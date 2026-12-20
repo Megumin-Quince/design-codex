@@ -1,0 +1,66 @@
+<!-- Baseline Reference: Dual-Arc Precision Orbital -->
+<div class="lo-stage" role="status" aria-live="polite" aria-label="Loading">
+  <div class="lo-dual-orbital" aria-hidden="true">
+    <svg viewBox="0 0 48 48" width="40" height="40">
+      <circle class="lo-track" cx="24" cy="24" r="19" />
+      <circle class="lo-arc-outer" cx="24" cy="24" r="19" />
+      <circle class="lo-arc-inner" cx="24" cy="24" r="12" />
+    </svg>
+  </div>
+  <span class="lo-caption">SYNCING TELEMETRY</span>
+</div>
+
+<style>
+  .lo-stage {
+    display: inline-flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 1.5rem 2rem;
+    border-radius: var(--radius-card, 18px);
+    background: var(--color-surface, #13131a);
+    border: 1px solid var(--color-border, rgba(255, 255, 255, 0.09));
+    color: var(--color-text, #f8fafc);
+    font-family: var(--font-mono, "JetBrains Mono", monospace);
+  }
+  .lo-dual-orbital svg {
+    width: var(--loader-size, 40px);
+    height: var(--loader-size, 40px);
+    overflow: visible;
+  }
+  .lo-track {
+    fill: none;
+    stroke: var(--color-border-strong, rgba(255, 255, 255, 0.14));
+    stroke-width: 2.5;
+  }
+  .lo-arc-outer,
+  .lo-arc-inner {
+    fill: none;
+    stroke: var(--color-accent, #38bdf8);
+    stroke-linecap: round;
+    transform-origin: 24px 24px;
+  }
+  .lo-arc-outer {
+    stroke-width: 3;
+    stroke-dasharray: 42 78;
+    animation: lo-spin var(--duration-orbit, 1100ms) linear infinite;
+  }
+  .lo-arc-inner {
+    stroke-width: 2.2;
+    stroke-dasharray: 24 52;
+    opacity: 0.72;
+    animation: lo-spin 820ms linear infinite reverse;
+  }
+  .lo-caption {
+    font-size: var(--text-label, 0.72rem);
+    letter-spacing: 0.08em;
+    color: var(--color-text-muted, #a1a1aa);
+  }
+  @keyframes lo-spin {
+    to { transform: rotate(360deg); }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .lo-arc-outer,
+    .lo-arc-inner { animation: none; opacity: 0.8; }
+  }
+</style>

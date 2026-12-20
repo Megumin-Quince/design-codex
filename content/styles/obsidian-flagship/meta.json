@@ -1,6 +1,7 @@
 {
   "slug": "obsidian-flagship",
   "version": "1.0.0",
+  "kind": "page",
   "name": {
     "en": "Noir Luxury Flagship",
     "zh-CN": "黑金奢华品牌旗舰官网",

@@ -16,7 +16,9 @@
     "contribute": "参与贡献",
     "github": "GitHub",
     "mainNavAria": "主导航",
-    "switchLangAria": "切换界面语言"
+    "switchLangAria": "切换界面语言",
+    "pages": "整页风格",
+    "components": "高频组件"
   },
   "categories": {
     "hardware": "硬件发布页",
@@ -24,7 +26,10 @@
     "brand-editorial": "品牌官网",
     "creative-showcase": "炫技与互动视觉",
     "enterprise": "企业门户",
-    "developer-saas": "开发者 SaaS"
+    "developer-saas": "开发者 SaaS",
+    "progress": "进度条与步骤",
+    "loading": "等待与加载",
+    "feedback": "反馈与微控件"
   },
   "hero": {
     "badge": "面向 AI 编程的开源设计标准库",
@@ -56,7 +61,12 @@
     "copyPrompt": "复制 AI 规范",
     "copied": "已复制",
     "verifiedLabel": "已实测",
-    "paletteAria": "核心调色板"
+    "paletteAria": "核心调色板",
+    "kindAria": "按库类型切换",
+    "kindPages": "整页设计风格",
+    "kindComponents": "高频组件库",
+    "allItems": "全部",
+    "copyQuickAria": "复制 {name} 的 AI 规范"
   },
   "workbench": {
     "backToGallery": "返回标准库",
@@ -123,6 +133,11 @@
       "cursorTipBody": "将 /specs 链接粘贴到 Cursor、Claude Code 或 Antigravity 中，指示 AI 先读取该规范再生成页面。",
       "urlTipTitle": "方式二：粘贴完整 AI Prompt 包",
       "urlTipBody": "点击上方“一键复制 AI 规范”（推荐中文项目选“中文任务包装”），末尾补充一句你的业务需求即可。"
+    },
+    "backToComponents": "全部高频组件",
+    "kinds": {
+      "page": "整页设计风格",
+      "component": "高频组件库"
     }
   },
   "contributing": {

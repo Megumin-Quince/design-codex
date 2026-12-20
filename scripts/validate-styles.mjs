@@ -94,17 +94,24 @@ for (const slug of styleFolders) {
           }
         }
       }
-      if (
-        ![
-          "hardware",
-          "product-app",
-          "brand-editorial",
-          "creative-showcase",
-          "enterprise",
-          "developer-saas",
-        ].includes(meta.category)
+      const PAGE_CATEGORIES = [
+        "hardware",
+        "product-app",
+        "brand-editorial",
+        "creative-showcase",
+        "enterprise",
+        "developer-saas",
+      ];
+      const COMPONENT_CATEGORIES = ["progress", "loading", "feedback"];
+      if (!["page", "component"].includes(meta.kind)) {
+        errors.push(`[${slug}] meta.json "kind" must be "page" or "component" (got ${meta.kind})`);
+      } else if (meta.kind === "page" && !PAGE_CATEGORIES.includes(meta.category)) {
+        errors.push(`[${slug}] meta.json invalid page "category": ${meta.category}`);
+      } else if (
+        meta.kind === "component" &&
+        !COMPONENT_CATEGORIES.includes(meta.category)
       ) {
-        errors.push(`[${slug}] meta.json invalid "category": ${meta.category}`);
+        errors.push(`[${slug}] meta.json invalid component "category": ${meta.category}`);
       }
       if (!["light", "dark"].includes(meta.colorScheme)) {
         errors.push(`[${slug}] meta.json "colorScheme" must be "light" or "dark"`);

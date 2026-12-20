@@ -1,0 +1,105 @@
+<!-- Baseline Reference: Horizontal Checkout Stepper -->
+<nav class="si-stepper" aria-label="Checkout progress">
+  <ol class="si-list">
+    <li class="si-step is-done">
+      <span class="si-node" aria-hidden="true">✓</span>
+      <span class="si-label">Account</span>
+    </li>
+    <li class="si-step is-active" aria-current="step">
+      <span class="si-node" aria-hidden="true">2</span>
+      <span class="si-label">Billing</span>
+    </li>
+    <li class="si-step">
+      <span class="si-node" aria-hidden="true">3</span>
+      <span class="si-label">Review</span>
+    </li>
+    <li class="si-step">
+      <span class="si-node" aria-hidden="true">4</span>
+      <span class="si-label">Deploy</span>
+    </li>
+  </ol>
+  <div class="si-rail" aria-hidden="true">
+    <span class="si-rail-fill" style="width: 33%;"></span>
+  </div>
+</nav>
+
+<style>
+  .si-stepper {
+    position: relative;
+    max-width: 640px;
+    padding: 1.5rem;
+    border-radius: var(--radius-card, 18px);
+    background: var(--color-surface, #141821);
+    border: 1px solid var(--color-border, rgba(148, 163, 184, 0.16));
+    font-family: var(--font-body, "Inter", system-ui, sans-serif);
+    color: var(--color-text, #f8fafc);
+  }
+  .si-list {
+    position: relative;
+    z-index: 1;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 0.5rem;
+  }
+  .si-step {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+    text-align: center;
+  }
+  .si-node {
+    width: 32px;
+    height: 32px;
+    border-radius: var(--radius-node, 9999px);
+    display: grid;
+    place-items: center;
+    font-family: var(--font-mono, "JetBrains Mono", monospace);
+    font-size: 0.8rem;
+    font-weight: 700;
+    background: var(--color-bg, #0b0d12);
+    border: 2px solid var(--color-rail-idle, rgba(148, 163, 184, 0.24));
+    color: var(--color-text-muted, #94a3b8);
+    transition: all var(--duration-node, 260ms) var(--ease-step, cubic-bezier(0.22, 1, 0.36, 1));
+  }
+  .si-step.is-done .si-node {
+    background: var(--color-verified, #34d399);
+    border-color: var(--color-verified, #34d399);
+    color: #062b1f;
+  }
+  .si-step.is-active .si-node {
+    border-color: var(--color-accent, #38bdf8);
+    color: var(--color-accent, #38bdf8);
+    box-shadow: 0 0 0 5px var(--color-accent-soft, rgba(56, 189, 248, 0.14));
+  }
+  .si-label {
+    font-size: 0.78rem;
+    color: var(--color-text-muted, #94a3b8);
+  }
+  .si-step.is-active .si-label,
+  .si-step.is-done .si-label {
+    color: var(--color-text, #f8fafc);
+    font-weight: 600;
+  }
+  .si-rail {
+    position: absolute;
+    left: 14%;
+    right: 14%;
+    top: calc(1.5rem + 15px);
+    height: var(--rail-thickness, 2px);
+    background: var(--color-rail-idle, rgba(148, 163, 184, 0.24));
+  }
+  .si-rail-fill {
+    display: block;
+    height: 100%;
+    background: linear-gradient(90deg, var(--color-verified, #34d399), var(--color-accent, #38bdf8));
+    transition: width var(--duration-rail, 420ms) var(--ease-step, cubic-bezier(0.22, 1, 0.36, 1));
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .si-node,
+    .si-rail-fill { transition-duration: 0.01ms; }
+  }
+</style>

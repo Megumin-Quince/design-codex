@@ -16,7 +16,9 @@
     "contribute": "기여하기",
     "github": "GitHub",
     "mainNavAria": "주요 내비게이션",
-    "switchLangAria": "인터페이스 언어 전환"
+    "switchLangAria": "인터페이스 언어 전환",
+    "pages": "페이지",
+    "components": "컴포넌트"
   },
   "categories": {
     "hardware": "하드웨어 및 제품",
@@ -24,7 +26,10 @@
     "brand-editorial": "브랜드 공식 사이트",
     "creative-showcase": "키네틱 & 쇼케이스",
     "enterprise": "엔터프라이즈 및 B2B",
-    "developer-saas": "개발자 SaaS"
+    "developer-saas": "개발자 SaaS",
+    "progress": "진행률 및 스텝",
+    "loading": "로딩 및 대기",
+    "feedback": "피드백 및 컨트롤"
   },
   "hero": {
     "badge": "AI를 위한 엄선된 오픈소스 디자인 표준",
@@ -56,7 +61,12 @@
     "copyPrompt": "AI 프롬프트 복사",
     "copied": "복사됨",
     "verifiedLabel": "검증됨",
-    "paletteAria": "색상 팔레트"
+    "paletteAria": "색상 팔레트",
+    "kindAria": "라이브러리 유형 선택",
+    "kindPages": "풀페이지 스타일",
+    "kindComponents": "UI 컴포넌트",
+    "allItems": "전체",
+    "copyQuickAria": "{name} AI 명세 복사"
   },
   "workbench": {
     "backToGallery": "전체 표준",
@@ -123,6 +133,11 @@
       "cursorTipBody": "Cursor, Claude Code 또는 Antigravity에 /specs URL을 붙여넣고 UI를 구성하기 전에 먼저 읽어오도록 요청하세요.",
       "urlTipTitle": "프롬프트 번들 복사",
       "urlTipBody": "위의 'AI 프롬프트 복사'를 클릭한 뒤, 마지막에 자신의 제품이나 비즈니스 도메인을 한 문장으로 덧붙이세요."
+    },
+    "backToComponents": "모든 컴포넌트",
+    "kinds": {
+      "page": "풀페이지 스타일",
+      "component": "UI 컴포넌트"
     }
   },
   "contributing": {

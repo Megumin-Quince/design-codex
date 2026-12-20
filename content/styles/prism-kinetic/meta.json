@@ -1,6 +1,7 @@
 {
   "slug": "prism-kinetic",
   "version": "1.0.0",
+  "kind": "page",
   "name": {
     "en": "Chromatic Kinetic Showcase",
     "zh-CN": "炫彩流体炫技展演风",

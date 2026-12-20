@@ -37,6 +37,8 @@ Design Codex はデュアルサーフェス構造でこの課題を解決しま�
 
 ## 収録されているベンチマーク標準
 
+### フルページ・デザイン標準
+
 | Slug | 名称 | カテゴリ | モード |
 | :--- | :--- | :--- | :--- |
 | `liquid-glass` | 空間リキッドグラス | `product-app` | `light` |
@@ -48,6 +50,17 @@ Design Codex はデュアルサーフェス構造でこの課題を解決しま�
 | `neo-brutalist` | スイス・ネオブルータリズム | `creative-showcase` | `light` |
 | `corporate-trust` | モダン・エンタープライズ・トラスト | `enterprise` | `light` |
 | `dark-precision-saas` | プレシジョン・ダーク開発者 SaaS | `developer-saas` | `dark` |
+
+### 高頻度 UI コンポーネントキット
+
+| Slug | 名称 | カテゴリ | モード |
+| :--- | :--- | :--- | :--- |
+| `progress-bars` | プログレスバー＆メーター | `progress` | `light` |
+| `loading-orbitals` | ローディングオービタル＆スピナー | `loading` | `dark` |
+| `step-indicators` | ステップインジケーター＆パイプライン | `progress` | `dark` |
+| `skeleton-shimmer` | スケルトンシマーキット | `loading` | `light` |
+| `toast-notifications` | トースト＆フィードバックキット | `feedback` | `light` |
+| `tactile-controls` | タクタイル・マイクロコントロール | `feedback` | `light` |
 
 ---
 

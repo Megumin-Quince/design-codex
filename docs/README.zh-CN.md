@@ -37,6 +37,8 @@ Design Codex 通过双表面架构解决这一问题：
 
 ## 已收录的标杆设计标准
 
+### 整页设计风格标准
+
 | Slug | 名称 | 分类 | 色彩模式 |
 | :--- | :--- | :--- | :--- |
 | `liquid-glass` | 流体液态玻璃风 | `product-app` | `light` |
@@ -48,6 +50,17 @@ Design Codex 通过双表面架构解决这一问题：
 | `neo-brutalist` | 新野兽派高对比潮流风 | `creative-showcase` | `light` |
 | `corporate-trust` | 现代科技企业信任官网 | `enterprise` | `light` |
 | `dark-precision-saas` | 精密暗黑开发者 SaaS 风 | `developer-saas` | `dark` |
+
+### 高频 UI 组件库
+
+| Slug | 名称 | 分类 | 色彩模式 |
+| :--- | :--- | :--- | :--- |
+| `progress-bars` | 进度条与计量器套件 | `progress` | `light` |
+| `loading-orbitals` | 加载轨道与动效套件 | `loading` | `dark` |
+| `step-indicators` | 步骤条与流水线套件 | `progress` | `dark` |
+| `skeleton-shimmer` | 骨架屏扫光套件 | `loading` | `light` |
+| `toast-notifications` | 轻提示与反馈套件 | `feedback` | `light` |
+| `tactile-controls` | 触控微交互控件集 | `feedback` | `light` |
 
 ---
 

@@ -1,0 +1,105 @@
+{
+  "slug": "progress-bars",
+  "version": "1.0.0",
+  "kind": "component",
+  "name": {
+    "en": "Progress Bars & Meters",
+    "zh-CN": "进度条与计量器套件",
+    "zh-TW": "進度條與計量器套件",
+    "ja": "プログレスバー＆メーター",
+    "ko": "프로그레스 바 & 미터",
+    "es": "Barras de progreso y medidores",
+    "fr": "Barres de progression et jauges",
+    "de": "Fortschrittsbalken & Messanzeigen"
+  },
+  "tagline": {
+    "en": "Six calibrated linear, radial, buffered, indeterminate, stepped, and telemetry progress meters built for crisp state communication.",
+    "zh-CN": "涵盖液态玻璃流体、精密圆环、双轨缓冲、流光不定态、瑞士新粗野分格与暗色遥测带宽的 6 款高精进度组件。",
+    "zh-TW": "涵蓋液態玻璃流體、精密圓環、雙軌緩衝、流光不定態、瑞士新粗野分格與暗色遙測頻寬的 6 款高精進度元件。",
+    "ja": "リキッドグラス、精密リング、デュアルバッファ、不定形シマー、スイス・ブルータリスト分割、ダークテレメトリの6種の高精度プログレス表現。",
+    "ko": "리퀴드 글래스, 정밀 원형 게이지, 이중 버퍼 트랙, 불확정 시머, 스위스 브루탈리스트 블록, 다크 텔레메트리 등 6종의 정밀 진행 표시 컴포넌트.",
+    "es": "Seis medidores calibrados —cristal líquido, anillo radial, doble pista de búfer, indeterminado, escalonado y telemetría— para comunicar cada estado.",
+    "fr": "Six indicateurs calibrés — verre liquide, anneau radial, double piste tampon, indéterminé, cranté et télémétrie — pour des états parfaitement lisibles.",
+    "de": "Sechs kalibrierte Fortschritts- und Messanzeigen — Liquid Glass, Kreisring, Dual-Puffer, unbestimmt, gerastert und Telemetrie — für klare Zustände."
+  },
+  "description": {
+    "en": "A light-mode alabaster component kit uniting optical frosted bars, SVG stroke-dashoffset gauges, deterministic upload buffers, ARIA-correct indeterminate shimmers, brutalist stepped blocks, and dark telemetry rulers with live interactive controls and copyable HTML/CSS snippets.",
+    "zh-CN": "亮色雪花石实验室风格进度组件套件，融合磨砂玻璃流体条、SVG 圆环仪表、双轨上传缓冲、符合 ARIA 规范的不定态流光、新粗野 10 格计量器与暗色微刻度带宽条，配备实时控制台与一键复制 HTML/CSS 源码。",
+    "zh-TW": "亮色雪花石實驗室風格進度元件套件，融合霧面玻璃流體條、SVG 圓環儀表、雙軌上傳緩衝、符合 ARIA 規範的不定態流光、新粗野 10 格計量器與暗色微刻度頻寬條，配備即時控制台與一鍵複製 HTML/CSS 原始碼。",
+    "ja": "明るいアラバスター基調のラボ上で、光学フロストバー、SVGストロークゲージ、決定論的バッファ表示、ARIA準拠の不確定シマー、ブルータリスト分割ブロック、ダーク微細目盛りバーをリアルタイム操作・HTML/CSSコピーできるコンポーネントキット。",
+    "ko": "밝은 알라바스터 랩 배경 위에서 프로스트 유리 바, SVG 원형 게이지, 결정론적 버퍼 트랙, ARIA 표준 불확정 시머, 브루탈리스트 10블록 미터, 다크 눈금 대역폭 바를 실시간 제어하고 HTML/CSS 코드로 복사할 수 있는 키트입니다.",
+    "es": "Kit de componentes en tono alabastro claro que reúne barras esmeriladas, anillos SVG, búfer de carga determinista, destellos indeterminados accesibles, bloques brutalistas y regletas oscuras de telemetría con controles en vivo y código HTML/CSS copiable.",
+    "fr": "Kit de composants sur fond albâtre clair réunissant barres en verre dépoli, jauges SVG, doubles pistes tampon déterministes, scintillements indéterminés conformes ARIA, blocs brutalistes et règles de télémétrie sombres avec code HTML/CSS copiable.",
+    "de": "Helles Alabaster-Komponenten-Kit mit Milchglas-Balken, SVG-Ringanzeigen, deterministischen Upload-Puffern, ARIA-konformem Shimmer, brutalistischen 10-Block-Metern und dunklen Telemetrie-Skalen inklusive Live-Steuerung und kopierbarem HTML/CSS."
+  },
+  "category": "progress",
+  "colorScheme": "light",
+  "palette": [
+    { "name": "Alabaster Lab", "hex": "#F8FAFC" },
+    { "name": "Pure Sheet", "hex": "#FFFFFF" },
+    { "name": "Deep Ink", "hex": "#0F172A" },
+    { "name": "Refraction Blue", "hex": "#0066FF" },
+    { "name": "Success Emerald", "hex": "#10B981" }
+  ],
+  "typography": {
+    "display": "Inter / SF Pro Display",
+    "body": "Inter / SF Pro Text",
+    "mono": "JetBrains Mono"
+  },
+  "tags": ["progress", "meters", "gauges", "upload", "telemetry", "component-kit"],
+  "bestFor": {
+    "en": [
+      "Cloud Uploads & Media Transcoding",
+      "SaaS Quota & Storage Gauges",
+      "System Telemetry & Bandwidth Panels",
+      "Onboarding & Task Completion Feedback"
+    ],
+    "zh-CN": [
+      "云端文件上传与媒体转码",
+      "SaaS 配额与存储容量仪表",
+      "系统遥测与网络带宽面板",
+      "新手引导与异步任务进度反馈"
+    ],
+    "zh-TW": [
+      "雲端檔案上傳與媒體轉碼",
+      "SaaS 配額與儲存容量儀表",
+      "系統遙測與網路頻寬面板",
+      "新手引導與非同步任務進度回饋"
+    ],
+    "ja": [
+      "クラウドアップロード・メディア変換",
+      "SaaS利用枠・ストレージ残量ゲージ",
+      "システム計測・帯域モニタリング",
+      "オンボーディング・処理完了フィードバック"
+    ],
+    "ko": [
+      "클라우드 업로드 및 미디어 트랜스코딩",
+      "SaaS 할당량 및 스토리지 게이지",
+      "시스템 텔레메트리 및 대역폭 패널",
+      "온보딩 및 비동기 작업 완료 피드백"
+    ],
+    "es": [
+      "Subidas en la nube y transcodificación",
+      "Medidores de cuota y almacenamiento SaaS",
+      "Paneles de telemetría y ancho de banda",
+      "Feedback de tareas e incorporación"
+    ],
+    "fr": [
+      "Téléversements cloud et transcodage",
+      "Jauges de quota et de stockage SaaS",
+      "Panneaux de télémétrie et bande passante",
+      "Suivi de tâches et parcours d'accueil"
+    ],
+    "de": [
+      "Cloud-Uploads & Medientranskodierung",
+      "SaaS-Kontingent- & Speicheranzeigen",
+      "Systemtelemetrie- & Bandbreitenpanels",
+      "Onboarding- & Aufgaben-Fortschrittsfeedback"
+    ]
+  },
+  "verifiedWith": ["Claude", "Gemini", "GPT"],
+  "author": {
+    "name": "Design Codex Core",
+    "github": "Megumin-Quince"
+  }
+}

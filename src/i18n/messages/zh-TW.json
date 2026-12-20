@@ -16,7 +16,9 @@
     "contribute": "參與貢獻",
     "github": "GitHub",
     "mainNavAria": "主導覽",
-    "switchLangAria": "切換介面語言"
+    "switchLangAria": "切換介面語言",
+    "pages": "整頁風格",
+    "components": "高頻元件"
   },
   "categories": {
     "hardware": "硬體發表頁",
@@ -24,7 +26,10 @@
     "brand-editorial": "品牌官網",
     "creative-showcase": "炫技與互動視覺",
     "enterprise": "企業門戶",
-    "developer-saas": "開發者 SaaS"
+    "developer-saas": "開發者 SaaS",
+    "progress": "進度條與步驟",
+    "loading": "等待與載入",
+    "feedback": "回饋與微控制項"
   },
   "hero": {
     "badge": "面向 AI 開發的開源設計標準庫",
@@ -56,7 +61,12 @@
     "copyPrompt": "複製 AI 規範",
     "copied": "已複製",
     "verifiedLabel": "已實測",
-    "paletteAria": "核心調色盤"
+    "paletteAria": "核心調色盤",
+    "kindAria": "依類型切換",
+    "kindPages": "整頁設計風格",
+    "kindComponents": "高頻元件庫",
+    "allItems": "全部",
+    "copyQuickAria": "複製 {name} 的 AI 規範"
   },
   "workbench": {
     "backToGallery": "返回標準庫",
@@ -123,6 +133,11 @@
       "cursorTipBody": "將 /specs 連結貼到 Cursor、Claude Code 或 Antigravity 中，指示 AI 先讀取該規範再生成介面。",
       "urlTipTitle": "方式二：貼上完整 AI Prompt 包",
       "urlTipBody": "點擊上方「一鍵複製 AI 規範」（繁中專案建議選擇「繁中任務包裝」），在結尾補上一句您的產品需求即可。"
+    },
+    "backToComponents": "全部高頻元件",
+    "kinds": {
+      "page": "整頁設計風格",
+      "component": "高頻元件庫"
     }
   },
   "contributing": {

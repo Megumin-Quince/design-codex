@@ -9,6 +9,12 @@ import EditorialAtelierDemo from "./editorial-atelier/Page";
 import AiCanvasProductDemo from "./ai-canvas-product/Page";
 import ObsidianFlagshipDemo from "./obsidian-flagship/Page";
 import NeoBrutalistDemo from "./neo-brutalist/Page";
+import ProgressBarsDemo from "./progress-bars/Page";
+import LoadingOrbitalsDemo from "./loading-orbitals/Page";
+import StepIndicatorsDemo from "./step-indicators/Page";
+import SkeletonShimmerDemo from "./skeleton-shimmer/Page";
+import ToastNotificationsDemo from "./toast-notifications/Page";
+import TactileControlsDemo from "./tactile-controls/Page";
 
 export type DemoComponent = ComponentType<{ lang?: Locale }>;
 
@@ -22,6 +28,12 @@ export const DEMO_REGISTRY: Record<string, DemoComponent> = {
   "neo-brutalist": NeoBrutalistDemo,
   "corporate-trust": CorporateTrustDemo,
   "dark-precision-saas": DarkPrecisionSaasDemo,
+  "progress-bars": ProgressBarsDemo,
+  "loading-orbitals": LoadingOrbitalsDemo,
+  "step-indicators": StepIndicatorsDemo,
+  "skeleton-shimmer": SkeletonShimmerDemo,
+  "toast-notifications": ToastNotificationsDemo,
+  "tactile-controls": TactileControlsDemo,
 };
 
 export const REGISTERED_DEMO_SLUGS = Object.keys(DEMO_REGISTRY);

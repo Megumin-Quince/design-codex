@@ -37,6 +37,8 @@ Design Codex 透過雙表面架構解決此問題：
 
 ## 已收錄的標竿設計標準
 
+### 整頁設計風格標準
+
 | Slug | 名稱 | 分類 | 色彩模式 |
 | :--- | :--- | :--- | :--- |
 | `liquid-glass` | 流體液態玻璃風 | `product-app` | `light` |
@@ -48,6 +50,17 @@ Design Codex 透過雙表面架構解決此問題：
 | `neo-brutalist` | 新野獸派高對比潮流風 | `creative-showcase` | `light` |
 | `corporate-trust` | 現代科技企業信任官網 | `enterprise` | `light` |
 | `dark-precision-saas` | 精密暗黑開發者 SaaS 風 | `developer-saas` | `dark` |
+
+### 高頻 UI 元件庫
+
+| Slug | 名稱 | 分類 | 色彩模式 |
+| :--- | :--- | :--- | :--- |
+| `progress-bars` | 進度條與計量器套件 | `progress` | `light` |
+| `loading-orbitals` | 載入軌道與動態套件 | `loading` | `dark` |
+| `step-indicators` | 步驟條與流水線套件 | `progress` | `dark` |
+| `skeleton-shimmer` | 骨架屏掃光套件 | `loading` | `light` |
+| `toast-notifications` | 輕提示與回饋套件 | `feedback` | `light` |
+| `tactile-controls` | 觸控微互動控制集 | `feedback` | `light` |
 
 ---
 

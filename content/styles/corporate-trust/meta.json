@@ -1,6 +1,7 @@
 {
   "slug": "corporate-trust",
   "version": "1.0.0",
+  "kind": "page",
   "name": {
     "en": "Modern Enterprise Trust",
     "zh-CN": "现代科技企业信任官网",

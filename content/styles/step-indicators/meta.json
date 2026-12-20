@@ -1,0 +1,105 @@
+{
+  "slug": "step-indicators",
+  "version": "1.0.0",
+  "kind": "component",
+  "name": {
+    "en": "Step Indicators & Pipelines",
+    "zh-CN": "步骤条与流水线套件",
+    "zh-TW": "步驟條與流水線套件",
+    "ja": "ステップインジケーター＆パイプライン",
+    "ko": "스텝 인디케이터 & 파이프라인",
+    "es": "Indicadores de pasos y pipelines",
+    "fr": "Indicateurs d'étapes et pipelines",
+    "de": "Schrittanzeigen & Pipelines"
+  },
+  "tagline": {
+    "en": "Four interactive multi-step workflow patterns — checkout stepper, CI/CD pipeline with logs, compact segmented wizard, and Roman-numeral milestone rail.",
+    "zh-CN": "涵盖横向引导步骤条、可展开日志的纵向 CI/CD 流水线、紧凑分段胶囊向导与罗马数字编辑里程碑导轨的 4 款交互式流程组件。",
+    "zh-TW": "涵蓋橫向引導步驟條、可展開日誌的縱向 CI/CD 流水線、緊湊分段膠囊精靈與羅馬數字編輯里程碑導軌的 4 款互動式流程元件。",
+    "ja": "水平ステッパー、ログ展開付き縦型CI/CDパイプライン、コンパクト分割ウィザード、ローマ数字マイルストーンレールの4種を収録。",
+    "ko": "가로형 체크아웃 스텝퍼, 로그 확장형 CI/CD 파이프라인, 컴팩트 세그먼트 위저드, 로마 숫자 마일스톤 레일 등 4종의 워크플로 컴포넌트.",
+    "es": "Cuatro flujos interactivos: stepper horizontal de pago, pipeline CI/CD vertical con logs, asistente segmentado compacto y carril editorial con números romanos.",
+    "fr": "Quatre parcours interactifs : stepper horizontal, pipeline CI/CD vertical avec journaux, assistant segmenté compact et rail éditorial en chiffres romains.",
+    "de": "Vier interaktive Workflow-Muster: horizontaler Stepper, vertikale CI/CD-Pipeline mit Logs, kompakter Segment-Wizard und römische Meilenstein-Leiste."
+  },
+  "description": {
+    "en": "An obsidian carbon component kit engineered for checkout flows, onboarding wizards, CI/CD deployments, and editorial launch milestones. Includes clickable step nodes, Auto-Run playback, error state simulation, and standalone HTML/CSS snippets.",
+    "zh-CN": "曜石炭黑风格的多步骤流程组件套件，专为结账流程、新手引导、CI/CD 部署监控与编辑发布里程碑打造。支持节点直接点击、自动运行演练、步骤错误模拟与独立 HTML/CSS 源码复制。",
+    "zh-TW": "曜石炭黑風格的多步驟流程元件套件，專為結帳流程、新手引導、CI/CD 部署監控與編輯發布里程碑打造。支援節點直接點擊、自動執行演練、步驟錯誤模擬與獨立 HTML/CSS 原始碼複製。",
+    "ja": "チェックアウト、オンボーディング、CI/CDデプロイ、公開マイルストーン向けのオブシディアン・コンポーネントキット。クリック操作、自動実行、エラー状態シミュレーション、HTML/CSSコピーを完備。",
+    "ko": "결제 플로우, 온보딩 위저드, CI/CD 배포 모니터링, 에디토리얼 마일스톤을 위한 옵시디언 카본 키트입니다. 단계별 클릭 이동, 자동 실행, 오류 시뮬레이션 및 HTML/CSS 복사를 지원합니다.",
+    "es": "Kit en carbono obsidiana diseñado para pagos, incorporación, despliegues CI/CD e hitos editoriales. Incluye nodos interactivos, ejecución automática, simulación de errores y fragmentos HTML/CSS.",
+    "fr": "Kit en carbone obsidienne pensé pour les tunnels d'achat, l'onboarding, les déploiements CI/CD et les jalons éditoriaux, avec nœuds cliquables, exécution auto, simulation d'erreur et code HTML/CSS.",
+    "de": "Obsidian-Carbon-Kit für Checkout-Strecken, Onboarding-Wizards, CI/CD-Deployments und redaktionelle Meilensteine mit klickbaren Stufen, Auto-Run, Fehlersimulation und HTML/CSS-Code."
+  },
+  "category": "progress",
+  "colorScheme": "dark",
+  "palette": [
+    { "name": "Obsidian Carbon", "hex": "#0B0D12" },
+    { "name": "Panel Slate", "hex": "#141821" },
+    { "name": "Crisp White", "hex": "#F8FAFC" },
+    { "name": "Signal Sky", "hex": "#38BDF8" },
+    { "name": "Verified Mint", "hex": "#34D399" }
+  ],
+  "typography": {
+    "display": "Inter / Newsreader",
+    "body": "Inter / SF Pro Text",
+    "mono": "JetBrains Mono"
+  },
+  "tags": ["steps", "stepper", "pipeline", "wizard", "cicd", "component-kit"],
+  "bestFor": {
+    "en": [
+      "Checkout & Account Onboarding Flows",
+      "CI/CD Build & Deployment Consoles",
+      "Mobile Modals & Multi-Step Wizards",
+      "Editorial Release & Roadmap Timelines"
+    ],
+    "zh-CN": [
+      "结账支付与账号引导流程",
+      "CI/CD 构建与部署控制台",
+      "移动端弹窗与多步骤向导",
+      "编辑风格发布与路线图时间轴"
+    ],
+    "zh-TW": [
+      "結帳付款與帳號引導流程",
+      "CI/CD 建置與部署控制台",
+      "行動端彈窗與多步驟精靈",
+      "編輯風格發布與路線圖時間軸"
+    ],
+    "ja": [
+      "チェックアウト・アカウント登録フロー",
+      "CI/CD ビルド・デプロイ管理画面",
+      "モバイルモーダル・分割ウィザード",
+      "公開スケジュール・マイルストーン表示"
+    ],
+    "ko": [
+      "결제 및 계정 온보딩 플로우",
+      "CI/CD 빌드 및 배포 콘솔",
+      "모바일 모달 및 다단계 위저드",
+      "에디토리얼 릴리스 및 로드맵 타임라인"
+    ],
+    "es": [
+      "Flujos de pago e incorporación",
+      "Consolas de build y despliegue CI/CD",
+      "Modales móviles y asistentes por pasos",
+      "Líneas de tiempo editoriales y lanzamientos"
+    ],
+    "fr": [
+      "Parcours de paiement et d'inscription",
+      "Consoles de build et déploiement CI/CD",
+      "Modales mobiles et assistants multi-étapes",
+      "Frises éditoriales et feuilles de route"
+    ],
+    "de": [
+      "Checkout- & Onboarding-Strecken",
+      "CI/CD-Build- & Deployment-Konsolen",
+      "Mobile Modale & Mehrstufen-Wizards",
+      "Redaktionelle Release- & Roadmap-Leisten"
+    ]
+  },
+  "verifiedWith": ["Claude", "Gemini", "GPT"],
+  "author": {
+    "name": "Design Codex Core",
+    "github": "Megumin-Quince"
+  }
+}

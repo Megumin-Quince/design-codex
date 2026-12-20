@@ -68,3 +68,66 @@
   border-color: #a3a3a3;
   box-shadow: 0 12px 32px -18px rgba(10, 10, 10, 0.16);
 }
+
+@keyframes codex-thumb-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes codex-thumb-shimmer {
+  0% {
+    transform: translateX(-100%);
+  }
+  100% {
+    transform: translateX(100%);
+  }
+}
+
+@keyframes codex-thumb-progress {
+  0%,
+  100% {
+    transform: scaleX(0.42);
+  }
+  50% {
+    transform: scaleX(0.86);
+  }
+}
+
+@keyframes codex-thumb-pulse {
+  0%,
+  100% {
+    opacity: 0.45;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .codex-thumb-spin {
+    animation: codex-thumb-spin 1.8s linear infinite;
+  }
+  .codex-thumb-spin-slow {
+    animation: codex-thumb-spin 3.2s linear infinite reverse;
+  }
+  .codex-thumb-shimmer::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+      90deg,
+      transparent,
+      rgba(255, 255, 255, 0.72),
+      transparent
+    );
+    animation: codex-thumb-shimmer 1.8s ease-in-out infinite;
+  }
+  .codex-thumb-progress {
+    transform-origin: left center;
+    animation: codex-thumb-progress 2.8s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+  }
+  .codex-thumb-pulse {
+    animation: codex-thumb-pulse 1.5s ease-in-out infinite;
+  }
+}

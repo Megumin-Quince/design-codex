@@ -1,0 +1,106 @@
+{
+  "slug": "tactile-controls",
+  "version": "1.0.0",
+  "kind": "component",
+  "name": {
+    "en": "Tactile Micro-Controls",
+    "zh-CN": "触控微交互控件集",
+    "zh-TW": "觸控微互動控制集",
+    "ja": "タクタイル・マイクロコントロール",
+    "ko": "택타일 마이크로 컨트롤",
+    "es": "Controles Táctiles UI",
+    "fr": "Micro-Contrôles Tactiles",
+    "de": "Taktile Mikro-Controls"
+  },
+  "tagline": {
+    "en": "Six stateful micro-controls with spring physics, async morphing, viscous liquid glass pills, press-and-hold confirmation, mechanical keycaps, and holographic sheen.",
+    "zh-CN": "六款高反馈状态化微控件：异步提交变形按钮、液态玻璃弹性分段与开关、一键复制变形、长按破坏性确认、瑞士新粗野机械键帽与全息扫光主按钮。",
+    "zh-TW": "六款高回饋狀態化微控制：非同步提交變形按鈕、液態玻璃彈性分段與開關、一鍵複製變形、長按破壞性確認、瑞士新粗野機械鍵帽與全息掃光主按鈕。",
+    "ja": "スプリング物理、非同期モーフ、粘性リキッドグラス、長押し破壊確認、メカニカルキーキャップ、ホログラフィック光沢を備えた6種の状態遷移コントロール。",
+    "ko": "스프링 물리, 비동기 모핑, 리퀴드 글래스 슬라이딩 세그먼트, 길게 누르기 확인, 기계식 키캡, 홀로그래픽 광택 CTA 등 6종 상태형 마이크로 컨트롤.",
+    "es": "Seis microcontroles con estado: envío asíncrono, cristal líquido viscoso, botón de copiado, confirmación al mantener pulsado, tecla mecánica y brillo holográfico.",
+    "fr": "Six micro-contrôles à états : bouton asynchrone, verre liquide visqueux, copie instantanée, confirmation par appui long, touche mécanique et reflet holographique.",
+    "de": "Sechs zustandsbehaftete Mikro-Controls: Async-Submit, viskoses Liquid Glass, Copy-Morph, Press-and-Hold-Bestätigung, mechanische Keycaps und holografischer Glanz."
+  },
+  "description": {
+    "en": "A crisp archival-chalk component kit focused on physical satisfaction and unmistakable state transitions. Every button, switch, and confirmation control pairs tuned spring curves, pointer/keyboard parity, and accessible ARIA feedback with ready-to-copy HTML/CSS snippets.",
+    "zh-CN": "以档案粉白为底、强调物理按压手感与清晰状态跃迁的微交互套件。每款按钮、开关与确认控件都具备精细调校的弹性曲线、指针与键盘双模操作、无障碍 ARIA 状态回馈以及即拷即用的 HTML/CSS 代码。",
+    "zh-TW": "以檔案粉白為底、強調物理按壓手感與清晰狀態躍遷的微互動套件。每款按鈕、開關與確認控制皆具備精細調校的彈性曲線、指標與鍵盤雙模操作、無障礙 ARIA 狀態回饋以及即拷即用的 HTML/CSS 程式碼。",
+    "ja": "アーカイブチョーク基調に物理的な押し心地と明確な状態遷移を宿したマイクロインタラクションキット。全6種のコントロールがバネ曲線、ポインタ／キーボード対応、WAI-ARIA通知、単体HTML/CSSスニペットを備えます。",
+    "ko": "아카이벌 초크 팔레트 위에 물리적 조작감과 명확한 상태 전환을 구현한 컴포넌트 키트입니다. 스프링 커브, 포인터·키보드 동등 지원, ARIA 상태 피드백과 복사 가능한 HTML/CSS 스니펫을 제공합니다.",
+    "es": "Kit sobre fondo tiza archival centrado en la satisfacción física y transiciones de estado inequívocas. Cada control combina curvas de resorte, soporte de teclado/puntero y semántica ARIA accesible con código HTML/CSS listo para copiar.",
+    "fr": "Kit sur toile craie archivistique pensé pour la précision tactile et des transitions d'état limpides. Chaque contrôle associe courbes à ressort, parité pointeur/clavier et sémantique ARIA avec des extraits HTML/CSS prêts à l'emploi.",
+    "de": "Ein klares Light-Mode-Kit für spürbare Haptik und eindeutige Zustandswechsel. Jedes Control verbindet Federkurven, Maus- und Tastaturparität sowie barrierefreies ARIA-Feedback mit direkt kopierbaren HTML/CSS-Snippets."
+  },
+  "category": "feedback",
+  "colorScheme": "light",
+  "palette": [
+    { "name": "Archival Chalk", "hex": "#FCFCFA" },
+    { "name": "Crisp Surface", "hex": "#FFFFFF" },
+    { "name": "Ink", "hex": "#111111" },
+    { "name": "Refraction Blue", "hex": "#0066FF" },
+    { "name": "Sunburst Yellow", "hex": "#FFD43B" },
+    { "name": "Craft Emerald", "hex": "#10B981" }
+  ],
+  "typography": {
+    "display": "Inter / SF Pro Display",
+    "body": "Inter / SF Pro Text",
+    "mono": "JetBrains Mono"
+  },
+  "tags": ["feedback", "buttons", "tactile", "micro-interactions", "spring", "component"],
+  "bestFor": {
+    "en": [
+      "Primary Form Submissions & Async CTAs",
+      "Destructive Delete & Reset Safety Flows",
+      "Clipboard Snippets & Developer Tools",
+      "Settings Docks & Segmented Filters"
+    ],
+    "zh-CN": [
+      "表单主提交按钮与异步状态反馈",
+      "删除与重置等高危操作防误触确认",
+      "开发者工具代码片段一键复制",
+      "设置面板与分段切换控制器"
+    ],
+    "zh-TW": [
+      "表單主送出按鈕與非同步狀態回饋",
+      "刪除與重設等高風險操作防誤觸確認",
+      "開發者工具程式碼片段一鍵複製",
+      "設定面板與分段切換控制器"
+    ],
+    "ja": [
+      "フォーム送信ボタンと非同期CTA",
+      "削除・初期化などの安全確認フロー",
+      "開発者ツールのワンクリックコピーUI",
+      "設定画面とセグメント切替コントロール"
+    ],
+    "ko": [
+      "폼 제출 버튼 및 비동기 CTA",
+      "삭제·초기화 등 파괴적 작업 안전 확인",
+      "개발자 도구 원클릭 복사 버튼",
+      "설정 패널 및 세그먼트 토글 컨트롤"
+    ],
+    "es": [
+      "Envíos de formularios y CTAs asíncronos",
+      "Confirmaciones de borrado y acciones críticas",
+      "Herramientas dev y botones de copiado",
+      "Paneles de ajustes y filtros segmentados"
+    ],
+    "fr": [
+      "Soumissions de formulaires et CTA asynchrones",
+      "Confirmations d'actions destructives",
+      "Outils développeurs et boutons de copie",
+      "Panneaux de réglages et contrôles segmentés"
+    ],
+    "de": [
+      "Formular-Submits und asynchrone CTAs",
+      "Sicherheitsbestätigungen für Löschvorgänge",
+      "Entwickler-Tools und Copy-Buttons",
+      "Einstellungen und segmentierte Umschalter"
+    ]
+  },
+  "verifiedWith": ["Claude", "Gemini", "GPT"],
+  "author": {
+    "name": "Design Codex Core",
+    "github": "Megumin-Quince"
+  }
+}

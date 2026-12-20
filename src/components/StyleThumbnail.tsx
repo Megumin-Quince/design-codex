@@ -6,7 +6,7 @@ export function StyleThumbnail({ meta }: { meta: StyleMeta }) {
   if (meta.slug === "liquid-glass") {
     return (
       <div
-        className="relative flex h-44 w-full flex-col justify-between overflow-hidden p-4 select-none"
+        className="relative flex h-48 w-full flex-col justify-between overflow-hidden p-4 select-none"
         style={{
           background:
             "radial-gradient(60% 70% at 15% 20%, rgba(56, 189, 248, 0.52), transparent 70%), radial-gradient(55% 65% at 88% 82%, rgba(99, 102, 241, 0.42), transparent 70%), #EAF2FF",
@@ -75,7 +75,7 @@ export function StyleThumbnail({ meta }: { meta: StyleMeta }) {
   if (meta.slug === "prism-kinetic") {
     return (
       <div
-        className="relative flex h-44 w-full flex-col justify-between overflow-hidden p-4 select-none"
+        className="relative flex h-48 w-full flex-col justify-between overflow-hidden p-4 select-none"
         style={{
           backgroundColor: canvas || "#06070A",
           backgroundImage:
@@ -132,7 +132,7 @@ export function StyleThumbnail({ meta }: { meta: StyleMeta }) {
   if (meta.slug === "editorial-atelier") {
     return (
       <div
-        className="relative flex h-44 w-full flex-col justify-between overflow-hidden p-4 select-none"
+        className="relative flex h-48 w-full flex-col justify-between overflow-hidden p-4 select-none"
         style={{ backgroundColor: canvas || "#F7F3EC", color: ink || "#191715" }}
       >
         <div
@@ -194,7 +194,7 @@ export function StyleThumbnail({ meta }: { meta: StyleMeta }) {
   if (meta.slug === "ai-canvas-product") {
     return (
       <div
-        className="relative flex h-44 w-full flex-col justify-between overflow-hidden p-4 select-none"
+        className="relative flex h-48 w-full flex-col justify-between overflow-hidden p-4 select-none"
         style={{ backgroundColor: canvas || "#FCFCFA", color: ink || "#151513" }}
       >
         <div className="flex items-center justify-between text-[9px]">
@@ -249,7 +249,7 @@ export function StyleThumbnail({ meta }: { meta: StyleMeta }) {
   if (meta.slug === "obsidian-flagship") {
     return (
       <div
-        className="relative flex h-44 w-full flex-col justify-between overflow-hidden p-4 select-none"
+        className="relative flex h-48 w-full flex-col justify-between overflow-hidden p-4 select-none"
         style={{
           backgroundColor: canvas || "#0A0A0B",
           backgroundImage:
@@ -305,7 +305,7 @@ export function StyleThumbnail({ meta }: { meta: StyleMeta }) {
   if (meta.slug === "neo-brutalist") {
     return (
       <div
-        className="relative flex h-44 w-full flex-col justify-between overflow-hidden p-4 select-none"
+        className="relative flex h-48 w-full flex-col justify-between overflow-hidden p-4 select-none"
         style={{ backgroundColor: canvas || "#FFFDF7", color: accent || "#111111" }}
       >
         <div className="flex items-center justify-between text-[9px] font-bold">
@@ -355,7 +355,7 @@ export function StyleThumbnail({ meta }: { meta: StyleMeta }) {
   if (meta.slug === "hardware-minimal") {
     return (
       <div
-        className="relative flex h-44 w-full flex-col items-center justify-between overflow-hidden p-4 select-none"
+        className="relative flex h-48 w-full flex-col items-center justify-between overflow-hidden p-4 select-none"
         style={{ backgroundColor: canvas || "#FFFFFF", color: ink || "#1D1D1F" }}
       >
         <div className="flex w-full items-center justify-between text-[10px] font-medium opacity-70">
@@ -396,7 +396,7 @@ export function StyleThumbnail({ meta }: { meta: StyleMeta }) {
   if (meta.slug === "corporate-trust") {
     return (
       <div
-        className="relative flex h-44 w-full flex-col justify-between overflow-hidden p-4 select-none"
+        className="relative flex h-48 w-full flex-col justify-between overflow-hidden p-4 select-none"
         style={{ backgroundColor: canvas || "#FFFFFF", color: ink || "#0F172A" }}
       >
         <div className="flex items-center justify-between border-b border-slate-200 pb-2 text-[10px]">
@@ -462,7 +462,7 @@ export function StyleThumbnail({ meta }: { meta: StyleMeta }) {
   if (meta.slug === "dark-precision-saas") {
     return (
       <div
-        className="relative flex h-44 w-full flex-col justify-between overflow-hidden p-4 select-none"
+        className="relative flex h-48 w-full flex-col justify-between overflow-hidden p-4 select-none"
         style={{
           backgroundColor: canvas || "#09090B",
           backgroundImage:
@@ -506,11 +506,287 @@ export function StyleThumbnail({ meta }: { meta: StyleMeta }) {
     );
   }
 
+  if (meta.slug === "progress-bars") {
+    return (
+      <div
+        className="relative flex h-48 w-full flex-col justify-between overflow-hidden p-5 select-none"
+        style={{
+          background:
+            "radial-gradient(60% 70% at 18% 15%, rgba(0, 102, 255, 0.12), transparent 70%), #F8FAFC",
+          color: ink || "#0F172A",
+        }}
+      >
+        <div className="flex items-center justify-between text-[9px] font-mono text-slate-500">
+          <span>progress-bars</span>
+          <span className="font-semibold text-[#0066FF]">68%</span>
+        </div>
+
+        <div className="my-auto space-y-3">
+          {/* Fluid Bar */}
+          <div className="rounded-xl border border-slate-200/80 bg-white p-3 shadow-xs">
+            <div className="h-2.5 w-full overflow-hidden rounded-full bg-slate-100">
+              <div
+                className="codex-thumb-progress h-full w-full rounded-full"
+                style={{
+                  background: "linear-gradient(90deg, #0066FF, #38BDF8)",
+                }}
+              />
+            </div>
+            <div className="mt-2.5 flex items-center justify-between gap-3">
+              <div className="grid flex-1 grid-cols-10 gap-1">
+                {Array.from({ length: 10 }).map((_, i) => (
+                  <span
+                    key={i}
+                    className="h-2 rounded-[2px] border border-[#111111]"
+                    style={{
+                      backgroundColor: i < 7 ? "#FFD43B" : "#FFFFFF",
+                    }}
+                  />
+                ))}
+              </div>
+              <svg viewBox="0 0 36 36" className="h-8 w-8 shrink-0" aria-hidden="true">
+                <circle cx="18" cy="18" r="14" fill="none" stroke="#E2E8F0" strokeWidth="3.5" />
+                <circle
+                  cx="18"
+                  cy="18"
+                  r="14"
+                  fill="none"
+                  stroke="#10B981"
+                  strokeWidth="3.5"
+                  strokeLinecap="round"
+                  strokeDasharray="60 88"
+                  transform="rotate(-90 18 18)"
+                />
+              </svg>
+            </div>
+          </div>
+        </div>
+
+        <div className="flex items-center justify-between text-[8px] font-mono text-slate-400">
+          <span>6 variants</span>
+          <span>{'role="progressbar"'}</span>
+        </div>
+      </div>
+    );
+  }
+
+  if (meta.slug === "loading-orbitals") {
+    return (
+      <div
+        className="relative flex h-48 w-full flex-col justify-between overflow-hidden p-5 select-none"
+        style={{
+          backgroundColor: canvas || "#09090B",
+          backgroundImage:
+            "radial-gradient(55% 60% at 50% 45%, rgba(56, 189, 248, 0.14), transparent 70%)",
+          color: "#F8FAFC",
+        }}
+      >
+        <div className="flex items-center justify-between text-[9px] font-mono text-slate-400">
+          <span>loading-orbitals</span>
+          <span className="text-[#CCFF00]">8 loaders</span>
+        </div>
+
+        <div className="my-auto grid grid-cols-3 items-center justify-items-center gap-3">
+          {/* Dual Arc Orbital */}
+          <div className="relative flex h-12 w-12 items-center justify-center rounded-xl border border-white/10 bg-[#13131A]">
+            <svg viewBox="0 0 36 36" className="codex-thumb-spin h-7 w-7" aria-hidden="true">
+              <circle cx="18" cy="18" r="13" fill="none" stroke="rgba(56,189,248,0.2)" strokeWidth="2.5" />
+              <path d="M18 5 A13 13 0 0 1 31 18" fill="none" stroke="#38BDF8" strokeWidth="2.5" strokeLinecap="round" />
+            </svg>
+          </div>
+
+          {/* Equalizer Bars */}
+          <div className="flex h-12 w-12 items-end justify-center gap-1 rounded-xl border border-white/10 bg-[#13131A] pb-3.5">
+            <span className="codex-thumb-pulse h-3 w-1 rounded-full bg-[#38BDF8]" />
+            <span className="codex-thumb-pulse h-5 w-1 rounded-full bg-[#CCFF00]" style={{ animationDelay: "180ms" }} />
+            <span className="codex-thumb-pulse h-4 w-1 rounded-full bg-[#38BDF8]" style={{ animationDelay: "360ms" }} />
+          </div>
+
+          {/* Sonar Ping */}
+          <div className="relative flex h-12 w-12 items-center justify-center rounded-xl border border-white/10 bg-[#13131A]">
+            <span className="codex-thumb-pulse absolute h-7 w-7 rounded-full border border-[#CCFF00]/60" />
+            <span className="h-2.5 w-2.5 rounded-full bg-[#CCFF00]" />
+          </div>
+        </div>
+
+        <div className="flex items-center justify-between text-[8px] font-mono text-slate-500">
+          <span>Dark / Light stage</span>
+          <span>{'role="status"'}</span>
+        </div>
+      </div>
+    );
+  }
+
+  if (meta.slug === "step-indicators") {
+    return (
+      <div
+        className="relative flex h-48 w-full flex-col justify-between overflow-hidden p-5 select-none"
+        style={{
+          backgroundColor: canvas || "#0B0D12",
+          color: "#F8FAFC",
+        }}
+      >
+        <div className="flex items-center justify-between text-[9px] font-mono text-slate-400">
+          <span>step-indicators</span>
+          <span className="text-[#34D399]">Step 3 / 4</span>
+        </div>
+
+        <div className="my-auto space-y-3">
+          {/* Horizontal Stepper */}
+          <div className="rounded-xl border border-white/10 bg-[#141821] p-3.5">
+            <div className="flex items-center gap-1.5">
+              <span className="flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-[#34D399] text-[9px] font-bold text-[#0B0D12]">
+                ✓
+              </span>
+              <span className="h-0.5 flex-1 bg-[#34D399]" />
+              <span className="flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-[#34D399] text-[9px] font-bold text-[#0B0D12]">
+                ✓
+              </span>
+              <span className="h-0.5 flex-1 bg-[#38BDF8]" />
+              <span className="flex h-5 w-5 shrink-0 items-center justify-center rounded-full border-2 border-[#38BDF8] bg-[#38BDF8]/20 text-[9px] font-mono text-[#38BDF8]">
+                3
+              </span>
+              <span className="h-0.5 flex-1 bg-white/15" />
+              <span className="flex h-5 w-5 shrink-0 items-center justify-center rounded-full border border-white/20 text-[9px] font-mono text-slate-500">
+                4
+              </span>
+            </div>
+
+            <div className="mt-3 grid grid-cols-4 gap-1.5">
+              <span className="h-1.5 rounded-full bg-[#34D399]" />
+              <span className="h-1.5 rounded-full bg-[#34D399]" />
+              <span className="h-1.5 rounded-full bg-[#38BDF8]" />
+              <span className="h-1.5 rounded-full bg-white/15" />
+            </div>
+          </div>
+        </div>
+
+        <div className="flex items-center justify-between text-[8px] font-mono text-slate-500">
+          <span>CI/CD & Checkout</span>
+          <span>4 workflows</span>
+        </div>
+      </div>
+    );
+  }
+
+  if (meta.slug === "skeleton-shimmer") {
+    return (
+      <div
+        className="relative flex h-48 w-full flex-col justify-between overflow-hidden p-5 select-none"
+        style={{ backgroundColor: canvas || "#FAFAFA", color: "#0F172A" }}
+      >
+        <div className="flex items-center justify-between text-[9px] font-mono text-slate-500">
+          <span>skeleton-shimmer</span>
+          <span className="text-[#2563EB]">0 CLS</span>
+        </div>
+
+        <div className="my-auto rounded-xl border border-slate-200 bg-white p-3 shadow-xs">
+          <div className="flex items-center gap-3">
+            <div className="codex-thumb-shimmer relative h-10 w-10 shrink-0 overflow-hidden rounded-full bg-[#E9EDF3]" />
+            <div className="flex-1 space-y-2">
+              <div className="codex-thumb-shimmer relative h-2.5 w-3/4 overflow-hidden rounded bg-[#E9EDF3]" />
+              <div className="codex-thumb-shimmer relative h-2 w-1/2 overflow-hidden rounded bg-[#E9EDF3]" />
+            </div>
+          </div>
+          <div className="mt-3 space-y-1.5">
+            <div className="codex-thumb-shimmer relative h-2 w-full overflow-hidden rounded bg-[#E9EDF3]" />
+            <div className="codex-thumb-shimmer relative h-2 w-5/6 overflow-hidden rounded bg-[#E9EDF3]" />
+          </div>
+        </div>
+
+        <div className="flex items-center justify-between text-[8px] font-mono text-slate-400">
+          <span>Skeleton ↔ Loaded</span>
+          <span>5 patterns</span>
+        </div>
+      </div>
+    );
+  }
+
+  if (meta.slug === "toast-notifications") {
+    return (
+      <div
+        className="relative flex h-48 w-full flex-col justify-between overflow-hidden p-5 select-none"
+        style={{ backgroundColor: canvas || "#F7F8FA", color: "#0F172A" }}
+      >
+        <div className="flex items-center justify-between text-[9px] font-mono text-slate-500">
+          <span>toast-notifications</span>
+          <span>4 themes</span>
+        </div>
+
+        <div className="my-auto space-y-2">
+          <div className="flex items-center justify-between rounded-lg border border-emerald-200 bg-white px-3 py-2 shadow-xs">
+            <div className="flex items-center gap-2">
+              <span className="h-2 w-2 rounded-full bg-[#10B981]" />
+              <span className="text-[10px] font-semibold">Deployment ready</span>
+            </div>
+            <span className="font-mono text-[8px] text-slate-400">now</span>
+          </div>
+          <div className="mx-2 flex items-center justify-between rounded-lg border border-amber-200 bg-white/90 px-3 py-1.5 opacity-85">
+            <div className="flex items-center gap-2">
+              <span className="h-2 w-2 rounded-full bg-[#F59E0B]" />
+              <span className="text-[9.5px] font-medium">Retrying webhook…</span>
+            </div>
+            <span className="font-mono text-[8px] font-semibold text-slate-600">Undo</span>
+          </div>
+        </div>
+
+        <div className="flex items-center justify-between text-[8px] font-mono text-slate-400">
+          <span>{'aria-live="polite"'}</span>
+          <span>Live playground</span>
+        </div>
+      </div>
+    );
+  }
+
+  if (meta.slug === "tactile-controls") {
+    return (
+      <div
+        className="relative flex h-48 w-full flex-col justify-between overflow-hidden p-5 select-none"
+        style={{ backgroundColor: canvas || "#FCFCFA", color: "#111111" }}
+      >
+        <div className="flex items-center justify-between text-[9px] font-mono text-neutral-500">
+          <span>tactile-controls</span>
+          <span>6 controls</span>
+        </div>
+
+        <div className="my-auto flex flex-col items-center gap-2.5">
+          <div className="flex items-center gap-2.5">
+            <span
+              className="rounded-lg px-3 py-1.5 text-[10px] font-semibold text-white"
+              style={{ backgroundColor: "#0066FF" }}
+            >
+              Saved ✓
+            </span>
+            <span
+              className="rounded-lg border-2 border-[#111111] bg-[#FFD43B] px-3 py-1 text-[10px] font-bold"
+              style={{ boxShadow: "3px 3px 0 #111111" }}
+            >
+              Press me
+            </span>
+          </div>
+          <div className="flex items-center gap-2">
+            <span className="inline-flex h-5 w-9 items-center justify-end rounded-full bg-[#10B981] p-0.5">
+              <span className="h-4 w-4 rounded-full bg-white shadow-xs" />
+            </span>
+            <span className="rounded-md border border-neutral-200 bg-white px-2.5 py-1 font-mono text-[9px] text-neutral-700">
+              Hold to delete
+            </span>
+          </div>
+        </div>
+
+        <div className="flex items-center justify-between text-[8px] font-mono text-neutral-400">
+          <span>Idle → Spin → Done</span>
+          <span>Copy CSS</span>
+        </div>
+      </div>
+    );
+  }
+
   // Generic palette-driven fallback for future custom style folders
   const isDark = meta.colorScheme === "dark";
   return (
     <div
-      className="relative flex h-44 w-full flex-col justify-between overflow-hidden p-4 select-none"
+      className="relative flex h-48 w-full flex-col justify-between overflow-hidden p-4 select-none"
       style={{
         backgroundColor: canvas || (isDark ? "#0A0A0B" : "#FFFFFF"),
         color: ink || (isDark ? "#FAFAFA" : "#111111"),

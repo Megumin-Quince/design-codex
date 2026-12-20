@@ -37,6 +37,8 @@ Design Codex는 이중 표면(dual-surface) 아키텍처로 이를 해결합니�
 
 ## 포함된 벤치마크 표준
 
+### 풀페이지 디자인 표준
+
 | Slug | 이름 | 카테고리 | 모드 |
 | :--- | :--- | :--- | :--- |
 | `liquid-glass` | 스페이셜 리퀴드 글래스 | `product-app` | `light` |
@@ -48,6 +50,17 @@ Design Codex는 이중 표면(dual-surface) 아키텍처로 이를 해결합니�
 | `neo-brutalist` | 스위스 네오 브루탈리즘 팝 | `creative-showcase` | `light` |
 | `corporate-trust` | 모던 엔터프라이즈 트러스트 | `enterprise` | `light` |
 | `dark-precision-saas` | 프리시전 다크 개발자 SaaS | `developer-saas` | `dark` |
+
+### 고빈도 UI 컴포넌트 키트
+
+| Slug | 이름 | 카테고리 | 모드 |
+| :--- | :--- | :--- | :--- |
+| `progress-bars` | 프로그레스 바 & 미터 | `progress` | `light` |
+| `loading-orbitals` | 로딩 오비탈 & 스피너 | `loading` | `dark` |
+| `step-indicators` | 스텝 인디케이터 & 파이프라인 | `progress` | `dark` |
+| `skeleton-shimmer` | 스켈레톤 쉬머 키트 | `loading` | `light` |
+| `toast-notifications` | 토스트 & 피드백 키트 | `feedback` | `light` |
+| `tactile-controls` | 택타일 마이크로 컨트롤 | `feedback` | `light` |
 
 ---
 

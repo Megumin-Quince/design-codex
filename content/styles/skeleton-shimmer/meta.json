@@ -1,0 +1,106 @@
+{
+  "slug": "skeleton-shimmer",
+  "version": "1.0.0",
+  "kind": "component",
+  "name": {
+    "en": "Skeleton Shimmer Kit",
+    "zh-CN": "骨架屏扫光套件",
+    "zh-TW": "骨架屏掃光套件",
+    "ja": "スケルトンシマーキット",
+    "ko": "스켈레톤 쉬머 키트",
+    "es": "Kit Skeleton Shimmer",
+    "fr": "Kit Skeleton Shimmer",
+    "de": "Skeleton-Shimmer-Kit"
+  },
+  "tagline": {
+    "en": "Zero-layout-shift loading skeletons with tunable wave shimmer, soft pulse, and seamless crossfade transitions into live content.",
+    "zh-CN": "零布局偏移的加载骨架屏组件套件，支持可调波浪扫光、柔和呼吸与平滑淡入真实内容。",
+    "zh-TW": "零佈局偏移的載入骨架屏元件套件，支援可調波浪掃光、柔和呼吸與平滑淡入真實內容。",
+    "ja": "レイアウトシフトゼロのローディングスケルトン。波形シマーとソフトパルスを切り替え、本コンテンツへ滑らかにクロスフェードします。",
+    "ko": "레이아웃 이동 없는 로딩 스켈레톤 키트. 웨이브 쉬머·소프트 펄스 전환과 실제 콘텐츠로의 매끄러운 크로스페이드를 제공합니다.",
+    "es": "Esqueletos de carga sin desplazamiento de diseño, con brillo ondulado ajustable, pulso suave y transición fluida al contenido real.",
+    "fr": "Squelettes de chargement sans décalage de mise en page, avec reflet ondulé réglable, pulsation douce et fondu croisé fluide.",
+    "de": "Lade-Skelette ohne Layout-Verschiebung mit steuerbarem Wellen-Shimmer, sanftem Puls und nahtlosem Überblenden zum Inhalt."
+  },
+  "description": {
+    "en": "A light-mode loading state library engineered around strict geometric parity between placeholder tracks and hydrated UI. Features five production patterns—editorial card, product shelf, SaaS table, AI streaming response, and translucent liquid glass profile—paired with accessible aria-busy semantics and reduced-motion fallbacks.",
+    "zh-CN": "围绕占位几何与真实界面严格对齐打造的亮色加载态组件库。内置五大生产级模式——文章媒体卡、电商三列商品架、SaaS 数据表格、AI 流式回复骨架与液态玻璃个人资料卡，并配备完善的 aria-busy 语义与减弱动态降级。",
+    "zh-TW": "圍繞佔位幾何與真實介面嚴格對齊打造的亮色載入態元件庫。內建五大生產級模式——文章媒體卡、電商三列商品架、SaaS 資料表格、AI 串流回覆骨架與液態玻璃個人資料卡，並配備完善的 aria-busy 語意與減弱動態降級。",
+    "ja": "プレースホルダーと実UIの厳密な寸法一致を徹底したライトモードのローディング状態ライブラリ。記事カード、3列商品棚、SaaSテーブル、AIストリーミング応答、リキッドグラスプロフィールの5パターンに加え、aria-busyと視覚効果軽減に対応しています。",
+    "ko": "플레이스홀더와 실제 UI의 정밀한 기하학적 일치를 중심으로 설계된 라이트 모드 로딩 상태 라이브러리입니다. 아티클 카드, 3열 상품 선반, SaaS 테이블, AI 스트리밍 응답, 리퀴드 글래스 프로필 5종 패턴과 aria-busy 및 모션 감소 대응을 포함합니다.",
+    "es": "Biblioteca de estados de carga en modo claro diseñada con paridad geométrica estricta entre marcadores y contenido real. Incluye cinco patrones: tarjeta editorial, estantería de productos, tabla SaaS, respuesta IA en streaming y perfil de cristal líquido con accesibilidad aria-busy.",
+    "fr": "Bibliothèque d'états de chargement clairs conçue autour d'une parité géométrique stricte entre squelettes et contenu hydraté. Regroupe cinq modèles prêts à l'emploi : carte éditoriale, vitrine produit, tableau SaaS, réponse IA en flux et profil en verre liquide, accessibles avec aria-busy.",
+    "de": "Light-Mode-Bibliothek für Ladezustände mit strikter geometrischer Übereinstimmung zwischen Platzhalter und echtem Inhalt. Enthält fünf Muster: Editorial-Karte, Produktregal, SaaS-Tabelle, KI-Streaming-Antwort und Liquid-Glass-Profil inklusive aria-busy und Reduced-Motion-Fallback."
+  },
+  "category": "loading",
+  "colorScheme": "light",
+  "palette": [
+    { "name": "Crisp Canvas", "hex": "#FAFAFA" },
+    { "name": "Surface Card", "hex": "#FFFFFF" },
+    { "name": "Shimmer Base", "hex": "#E9EDF3" },
+    { "name": "Shimmer Peak", "hex": "#F8FAFC" },
+    { "name": "Slate Ink", "hex": "#0F172A" },
+    { "name": "Accent Cobalt", "hex": "#2563EB" }
+  ],
+  "typography": {
+    "display": "Inter / SF Pro Display",
+    "body": "Inter / SF Pro Text",
+    "mono": "JetBrains Mono"
+  },
+  "tags": ["loading", "skeleton", "shimmer", "pulse", "zero-cls", "component"],
+  "bestFor": {
+    "en": [
+      "Content Feeds & Editorial Grids",
+      "E-Commerce Product Shelves",
+      "SaaS Tables & Admin Workbenches",
+      "AI Streaming Chat Interfaces"
+    ],
+    "zh-CN": [
+      "资讯信息流与编辑内容网格",
+      "电商商品列表与推荐货架",
+      "SaaS 数据表格与后台工作台",
+      "AI 流式对话与推理状态界面"
+    ],
+    "zh-TW": [
+      "資訊動態牆與編輯內容網格",
+      "電商商品列表與推薦貨架",
+      "SaaS 資料表格與後台工作台",
+      "AI 串流對話與推理狀態介面"
+    ],
+    "ja": [
+      "記事フィード・エディトリアル一覧",
+      "ECサイトの商品グリッド・棚",
+      "SaaSデータテーブル・管理画面",
+      "AIストリーミングチャットUI"
+    ],
+    "ko": [
+      "콘텐츠 피드 및 에디토리얼 그리드",
+      "이커머스 상품 진열대",
+      "SaaS 데이터 테이블 및 관리자 화면",
+      "AI 스트리밍 채팅 인터페이스"
+    ],
+    "es": [
+      "Feeds editoriales y cuadrículas de artículos",
+      "Estanterías de productos e-commerce",
+      "Tablas SaaS y paneles de administración",
+      "Interfaces de chat IA en streaming"
+    ],
+    "fr": [
+      "Flux éditoriaux et grilles d'articles",
+      "Vitrines produits e-commerce",
+      "Tableaux SaaS et consoles d'administration",
+      "Interfaces de chat IA en streaming"
+    ],
+    "de": [
+      "Redaktionelle Feeds & Artikelraster",
+      "E-Commerce-Produktregale",
+      "SaaS-Tabellen & Admin-Oberflächen",
+      "KI-Streaming-Chat-Oberflächen"
+    ]
+  },
+  "verifiedWith": ["Claude", "Gemini", "GPT"],
+  "author": {
+    "name": "Design Codex Core",
+    "github": "Megumin-Quince"
+  }
+}

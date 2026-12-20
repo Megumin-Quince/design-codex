@@ -16,7 +16,9 @@
     "contribute": "Mitwirken",
     "github": "GitHub",
     "mainNavAria": "Hauptnavigation",
-    "switchLangAria": "Oberflächensprache wechseln"
+    "switchLangAria": "Oberflächensprache wechseln",
+    "pages": "Seiten",
+    "components": "Komponenten"
   },
   "categories": {
     "hardware": "Hardware & Produkt",
@@ -24,7 +26,10 @@
     "brand-editorial": "Marke & Offizielle Website",
     "creative-showcase": "Kinetik & Showcase",
     "enterprise": "Enterprise & B2B",
-    "developer-saas": "Entwickler-SaaS"
+    "developer-saas": "Entwickler-SaaS",
+    "progress": "Fortschritt & Schritte",
+    "loading": "Laden & Warten",
+    "feedback": "Feedback & Steuerelemente"
   },
   "hero": {
     "badge": "KURATIERTE OPEN-SOURCE-DESIGNSTANDARDS FÜR KI",
@@ -56,7 +61,12 @@
     "copyPrompt": "KI-Prompt kopieren",
     "copied": "Kopiert",
     "verifiedLabel": "Getestet",
-    "paletteAria": "Farbpalette"
+    "paletteAria": "Farbpalette",
+    "kindAria": "Nach Bibliothekstyp filtern",
+    "kindPages": "Seiten-Standards",
+    "kindComponents": "UI-Komponenten",
+    "allItems": "Alle",
+    "copyQuickAria": "KI-Prompt für {name} kopieren"
   },
   "workbench": {
     "backToGallery": "Alle Standards",
@@ -123,6 +133,11 @@
       "cursorTipBody": "Fügen Sie die /specs-URL in Cursor, Claude Code oder Antigravity ein und bitten Sie den Agenten, sie vor dem UI-Aufbau abzurufen.",
       "urlTipTitle": "Prompt-Paket kopieren",
       "urlTipBody": "Klicken Sie oben auf „KI-Prompt kopieren“ und hängen Sie einen Satz zu Ihrem eigenen Produkt oder Anwendungsfall an."
+    },
+    "backToComponents": "Alle Komponenten",
+    "kinds": {
+      "page": "Seiten-Standard",
+      "component": "UI-Komponenten-Kit"
     }
   },
   "contributing": {

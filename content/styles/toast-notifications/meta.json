@@ -1,0 +1,106 @@
+{
+  "slug": "toast-notifications",
+  "version": "1.0.0",
+  "kind": "component",
+  "name": {
+    "en": "Toast & Feedback Kit",
+    "zh-CN": "轻提示与反馈套件",
+    "zh-TW": "輕提示與回饋套件",
+    "ja": "トースト＆フィードバックキット",
+    "ko": "토스트 & 피드백 키트",
+    "es": "Kit de Toast y Feedback",
+    "fr": "Kit Toast & Retours UI",
+    "de": "Toast- & Feedback-Kit"
+  },
+  "tagline": {
+    "en": "Interactive toast stacks with four switchable visual grammars, decay timers, async state morphs, inline alerts, live status badges, and empty states.",
+    "zh-CN": "内置四种可切换视觉语法的交互式 Toast 通知栈，配备倒计时进度条、异步状态切换、内联警示条、实时状态徽章与空状态卡片。",
+    "zh-TW": "內建四種可切換視覺語法的互動式 Toast 通知堆疊，配備倒數進度條、非同步狀態切換、內聯警示列、即時狀態徽章與空狀態卡片。",
+    "ja": "4つのビジュアル文法を切り替えられるトーストスタック。減衰プログレスバー、非同期遷移、インラインアラート、稼働バッジ、空状態カードを収録。",
+    "ko": "4가지 시각 문법을 전환할 수 있는 토스트 스택. 감쇠 프로그레스 바, 비동기 전환, 인라인 알림 배너, 실시간 상태 배지, 빈 상태 카드를 제공합니다.",
+    "es": "Pilas de toast interactivas con cuatro gramáticas visuales, barras de progreso, transiciones asíncronas, alertas en línea, estados en vivo y vista vacía.",
+    "fr": "Piles de notifications toast avec quatre grammaires visuelles, barres de progression, états asynchrones, alertes intégrées, badges actifs et état vide.",
+    "de": "Interaktive Toast-Stacks mit vier umschaltbaren Stilgrammatiken, Ablaufbalken, Async-Statuswechseln, Inline-Alerts, Live-Badges und Empty-State-Karte."
+  },
+  "description": {
+    "en": "A calm light-mode feedback component kit unifying transient toast notifications with persistent system messaging. Explore Liquid Glass, Crisp Minimal, Obsidian Dev, and Neo-Brutalist toast grammars inside a contained viewport featuring hover-paused decay bars, Retry/Undo actions, and full WAI-ARIA live-region semantics.",
+    "zh-CN": "将瞬态轻提示与持久系统反馈统一的亮色反馈组件套件。在独立预览视口内自由切换液态玻璃、纯净极简、黑曜石开发者与新粗野主义四种风格，体验悬停暂停进度条、重试/撤销交互以及完整的 WAI-ARIA 实时区域语义。",
+    "zh-TW": "將瞬態輕提示與持久系統回饋統一的亮色回饋元件套件。在獨立預覽視口內自由切換液態玻璃、純淨極簡、黑曜石開發者與新粗野主義四種風格，體驗懸停暫停進度條、重試/復原互動以及完整的 WAI-ARIA 即時區域語意。",
+    "ja": "一時的なトースト通知と常設フィードバックを統合するライトモードのコンポーネントキット。リキッドグラス、ミニマル、オブシディアン、ネオブルータリズムの4文法を切り替え、ホバー一時停止、再試行／元に戻す操作、WAI-ARIAライブリージョンを検証できます。",
+    "ko": "일시적 토스트 알림과 상시 시스템 메시지를 통합한 라이트 모드 피드백 키트입니다. 리퀴드 글래스, 미니멀, 옵시디언 데브, 네오 브루탈리스트 4가지 문법과 호버 일시정지, 재시도/실행취소, WAI-ARIA 라이브 리전을 지원합니다.",
+    "es": "Kit de feedback en modo claro que unifica notificaciones toast transitorias con alertas persistentes. Alterna entre Cristal Líquido, Minimalista, Obsidian Dev y Neo-Brutalista con pausa al pasar el cursor, acciones de Reintentar/Deshacer y regiones vivas WAI-ARIA.",
+    "fr": "Kit de retour d'interface clair unifiant notifications toast éphémères et messages persistants. Basculez entre Verre Liquide, Minimal, Obsidian Dev et Néo-Brutaliste avec pause au survol, actions Réessayer/Annuler et régions dynamiques WAI-ARIA.",
+    "de": "Light-Mode-Feedback-Kit, das flüchtige Toasts und dauerhafte Systemhinweise vereint. Wechseln Sie zwischen Liquid Glass, Crisp Minimal, Obsidian Dev und Neo-Brutalist inklusive Hover-Pause, Retry/Undo-Aktionen und vollständigen WAI-ARIA-Live-Regionen."
+  },
+  "category": "feedback",
+  "colorScheme": "light",
+  "palette": [
+    { "name": "Clean Studio", "hex": "#F7F8FA" },
+    { "name": "Card White", "hex": "#FFFFFF" },
+    { "name": "Ink Slate", "hex": "#0F172A" },
+    { "name": "Success Emerald", "hex": "#10B981" },
+    { "name": "Warn Amber", "hex": "#F59E0B" },
+    { "name": "Error Rose", "hex": "#EF4444" }
+  ],
+  "typography": {
+    "display": "Inter / SF Pro Display",
+    "body": "Inter / SF Pro Text",
+    "mono": "JetBrains Mono"
+  },
+  "tags": ["feedback", "toast", "notifications", "alerts", "status-badge", "component"],
+  "bestFor": {
+    "en": [
+      "SaaS Workflows & Save Confirmations",
+      "Cloud Consoles & Async Job Pipelines",
+      "Design Systems & Multi-Theme Kits",
+      "Operational Status & Recovery States"
+    ],
+    "zh-CN": [
+      "SaaS 业务流程与保存成功确认",
+      "云控制台与异步任务流水线提示",
+      "设计系统与多主题组件库",
+      "系统运行状态与异常恢复页面"
+    ],
+    "zh-TW": [
+      "SaaS 業務流程與儲存成功確認",
+      "雲端控制台與非同步任務提示",
+      "設計系統與多主題元件庫",
+      "系統運作狀態與異常復原頁面"
+    ],
+    "ja": [
+      "SaaSワークフローと保存確認UI",
+      "クラウド管理画面と非同期ジョブ通知",
+      "デザインシステムとマルチテーマキット",
+      "稼働ステータスと復旧導線カード"
+    ],
+    "ko": [
+      "SaaS 워크플로 및 저장 확인 알림",
+      "클라우드 콘솔 및 비동기 파이프라인",
+      "디자인 시스템 및 멀티 테마 키트",
+      "운영 상태 배지 및 복구 빈 상태 화면"
+    ],
+    "es": [
+      "Flujos SaaS y confirmaciones de guardado",
+      "Consolas cloud y tareas asíncronas",
+      "Sistemas de diseño multitema",
+      "Estados operativos y recuperación"
+    ],
+    "fr": [
+      "Flux SaaS et confirmations de sauvegarde",
+      "Consoles cloud et tâches asynchrones",
+      "Systèmes de design multi-thèmes",
+      "États système et écrans de récupération"
+    ],
+    "de": [
+      "SaaS-Workflows & Speicherbestätigungen",
+      "Cloud-Konsolen & asynchrone Pipelines",
+      "Design-Systeme & Multi-Theme-Kits",
+      "Betriebsstatus & Wiederherstellungs-Zustände"
+    ]
+  },
+  "verifiedWith": ["Claude", "Gemini", "GPT"],
+  "author": {
+    "name": "Design Codex Core",
+    "github": "Megumin-Quince"
+  }
+}

@@ -37,6 +37,8 @@ Design Codex resuelve esto con una arquitectura de doble superficie:
 
 ## Estándares de referencia incluidos
 
+### Estándares de página completa
+
 | Slug | Nombre | Categoría | Modo |
 | :--- | :--- | :--- | :--- |
 | `liquid-glass` | Cristal líquido espacial | `product-app` | `light` |
@@ -48,6 +50,17 @@ Design Codex resuelve esto con una arquitectura de doble superficie:
 | `neo-brutalist` | Pop neobrutalista suizo | `creative-showcase` | `light` |
 | `corporate-trust` | Confianza empresarial moderna | `enterprise` | `light` |
 | `dark-precision-saas` | SaaS oscuro de precisión para devs | `developer-saas` | `dark` |
+
+### Kits de componentes UI frecuentes
+
+| Slug | Nombre | Categoría | Modo |
+| :--- | :--- | :--- | :--- |
+| `progress-bars` | Barras de progreso y medidores | `progress` | `light` |
+| `loading-orbitals` | Orbitales y spinners de carga | `loading` | `dark` |
+| `step-indicators` | Indicadores de pasos y pipelines | `progress` | `dark` |
+| `skeleton-shimmer` | Kit Skeleton Shimmer | `loading` | `light` |
+| `toast-notifications` | Kit de Toast y Feedback | `feedback` | `light` |
+| `tactile-controls` | Controles Táctiles UI | `feedback` | `light` |
 
 ---
 

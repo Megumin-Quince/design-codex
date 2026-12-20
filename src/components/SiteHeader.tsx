@@ -1,7 +1,7 @@
 "use client";
 
 import { usePathname } from "next/navigation";
-import { ArrowUpRight, FileCode2, Layers } from "lucide-react";
+import { ArrowUpRight, Blocks, FileCode2, Layout } from "lucide-react";
 import { stripLocalePrefix } from "@/i18n/config";
 import { SITE_CONFIG } from "@/lib/site-config";
 import { LanguageSwitcher } from "./LanguageSwitcher";
@@ -45,14 +45,17 @@ export function SiteHeader() {
           >
             <LocalizedLink
               href="/"
-              className={`inline-flex items-center gap-1.5 transition-colors ${
-                cleanPathname === "/"
-                  ? "font-medium text-neutral-950"
-                  : "text-neutral-600 hover:text-neutral-950"
-              }`}
+              className="inline-flex items-center gap-1.5 text-neutral-600 transition-colors hover:text-neutral-950"
             >
-              <Layers className="h-3.5 w-3.5" aria-hidden="true" />
-              {t.nav.explore}
+              <Layout className="h-3.5 w-3.5" aria-hidden="true" />
+              {t.nav.pages}
+            </LocalizedLink>
+            <LocalizedLink
+              href="/#components"
+              className="inline-flex items-center gap-1.5 text-neutral-600 transition-colors hover:text-neutral-950"
+            >
+              <Blocks className="h-3.5 w-3.5" aria-hidden="true" />
+              {t.nav.components}
             </LocalizedLink>
             <a
               href="/llms.txt"

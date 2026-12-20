@@ -1,0 +1,105 @@
+{
+  "slug": "loading-orbitals",
+  "version": "1.0.0",
+  "kind": "component",
+  "name": {
+    "en": "Loading Orbitals & Spinners",
+    "zh-CN": "加载轨道与动效套件",
+    "zh-TW": "載入軌道與動態套件",
+    "ja": "ローディングオービタル＆スピナー",
+    "ko": "로딩 오비탈 & 스피너",
+    "es": "Orbitales y spinners de carga",
+    "fr": "Orbitales et indicateurs de charge",
+    "de": "Lade-Orbitale & Spinner"
+  },
+  "tagline": {
+    "en": "Eight GPU-composited orbital, refractive, neural, acoustic, elastic, terminal, brutalist, and radar loading indicators with live speed and surface controls.",
+    "zh-CN": "8 款 GPU 合成的轨道、折射、AI 脉冲、声波、弹性圆点、终端字符、新粗野方块与雷达声纳加载动效，支持实时调速与明暗底色切换。",
+    "zh-TW": "8 款 GPU 合成的軌道、折射、AI 脈衝、聲波、彈性圓點、終端字元、新粗野方塊與雷達聲納載入動態，支援即時調速與明暗底色切換。",
+    "ja": "軌道、屈折リング、AIパルス、イコライザー、弾性ドット、端末スピナー、ブルータリスト、レーダーソナーの8種。速度・サイズ・背景切替に対応。",
+    "ko": "오비탈, 굴절 링, AI 뉴럴 펄스, 이퀄라이저, 탄성 도트, 터미널 스피너, 브루탈리스트 블록, 레이더 소나 등 8종의 GPU 가속 로더 키트.",
+    "es": "Ocho indicadores animados en GPU —orbital, refractivo, neuronal, acústico, elástico, terminal, brutalista y radar— con control de velocidad y superficie.",
+    "fr": "Huit animations de chargement fluides — orbitale, réfractive, neuronale, acoustique, élastique, terminal, brutaliste et radar — réglables en direct.",
+    "de": "Acht GPU-optimierte Ladeanimationen — Orbital, Refraktion, KI-Puls, Equalizer, elastische Punkte, Terminal, Brutalismus und Radar — live konfigurierbar."
+  },
+  "description": {
+    "en": "A dark-stage obsidian component kit for indeterminate wait states across product UIs, AI streaming chats, CLI tools, and telemetry consoles. Test speed (0.6x–1.8x), scale (24px–56px), five calibrated accents, and Dark/Light stage contrast before copying clean HTML/CSS snippets.",
+    "zh-CN": "曜石黑舞台风格的等待态加载组件套件，适用于产品界面、AI 流式对话、命令行工具与遥测控制台。支持 0.6x–1.8x 调速、24px–56px 缩放、5 组配色与明暗舞台对比度预览，一键复制纯净 HTML/CSS。",
+    "zh-TW": "曜石黑舞台風格的等待態載入元件套件，適用於產品介面、AI 串流對話、命令列工具與遙測控制台。支援 0.6x–1.8x 調速、24px–56px 縮放、5 組配色與明暗舞台對比度預覽，一鍵複製純淨 HTML/CSS。",
+    "ja": "プロダクトUI・AIチャット・CLI・計測コンソール向けのダーク基調ローディングキット。速度（0.6x–1.8x）、サイズ（24px–56px）、5色アクセント、ダーク/ライト背景をリアルタイム検証してHTML/CSSをコピー可能。",
+    "ko": "제품 UI, AI 스트리밍 대화, CLI 도구, 텔레메트리 콘솔을 위한 옵시디언 다크 로딩 키트입니다. 속도(0.6x~1.8x), 크기(24px~56px), 5가지 강조색, 다크/라이트 배경 대비를 즉시 검증하고 HTML/CSS를 복사할 수 있습니다.",
+    "es": "Kit de espera en obsidiana oscura para interfaces de producto, chats de IA, herramientas CLI y consolas de telemetría. Ajusta velocidad (0.6x–1.8x), escala (24px–56px), cinco acentos y contraste claro/oscuro antes de copiar HTML/CSS.",
+    "fr": "Kit d'attente en obsidienne sombre pour apps produit, discussions IA, CLI et consoles de télémétrie. Testez vitesse (0.6x–1.8x), taille (24px–56px), cinq accents et contraste clair/sombre avant de copier le HTML/CSS.",
+    "de": "Dunkles Obsidian-Komponenten-Kit für Wartezustände in Produkt-UIs, KI-Chats, CLI-Tools und Telemetriekonsolen. Testen Sie Tempo (0.6x–1.8x), Größe (24px–56px), fünf Akzentfarben und Hell/Dunkel-Kontrast vor dem Kopieren."
+  },
+  "category": "loading",
+  "colorScheme": "dark",
+  "palette": [
+    { "name": "Void Obsidian", "hex": "#09090B" },
+    { "name": "Stage Graphite", "hex": "#13131A" },
+    { "name": "Pure Light", "hex": "#F8FAFC" },
+    { "name": "Telemetry Cyan", "hex": "#38BDF8" },
+    { "name": "Volt Lime", "hex": "#CCFF00" }
+  ],
+  "typography": {
+    "display": "Inter / SF Pro Display",
+    "body": "Inter / SF Pro Text",
+    "mono": "JetBrains Mono"
+  },
+  "tags": ["loading", "spinners", "orbitals", "ai-thinking", "animation", "component-kit"],
+  "bestFor": {
+    "en": [
+      "AI Streaming & Reasoning Indicators",
+      "Dashboard Async Data Fetches",
+      "Developer CLI & Build Tool Status",
+      "Audio, Radar & Real-Time Signal Apps"
+    ],
+    "zh-CN": [
+      "AI 流式对话与深度思考指示器",
+      "仪表盘异步数据加载态",
+      "开发者 CLI 与构建工具状态",
+      "音频、雷达与实时信号类应用"
+    ],
+    "zh-TW": [
+      "AI 串流對話與深度思考指示器",
+      "儀表板非同步資料載入態",
+      "開發者 CLI 與建置工具狀態",
+      "音訊、雷達與即時訊號類應用"
+    ],
+    "ja": [
+      "AIストリーミング・思考中インジケーター",
+      "ダッシュボードの非同期データ待機",
+      "開発者CLI・ビルドステータス",
+      "オーディオ・レーダー・リアルタイム信号UI"
+    ],
+    "ko": [
+      "AI 스트리밍 및 추론 상태 인디케이터",
+      "대시보드 비동기 데이터 로딩 상태",
+      "개발자 CLI 및 빌드 도구 상태 표시",
+      "오디오·레이더·실시간 신호 앱"
+    ],
+    "es": [
+      "Indicadores de razonamiento y streaming IA",
+      "Cargas asíncronas en dashboards",
+      "Estados de CLI y herramientas de build",
+      "Apps de audio, radar y señales en vivo"
+    ],
+    "fr": [
+      "Indicateurs de streaming et réflexion IA",
+      "Chargements asynchrones de tableaux de bord",
+      "Statuts CLI et outils de build",
+      "Apps audio, radar et signaux temps réel"
+    ],
+    "de": [
+      "KI-Streaming- & Denkprozess-Indikatoren",
+      "Asynchrone Dashboard-Ladezustände",
+      "Entwickler-CLI- & Build-Statusanzeigen",
+      "Audio-, Radar- & Echtzeitsignal-Apps"
+    ]
+  },
+  "verifiedWith": ["Claude", "Gemini", "GPT"],
+  "author": {
+    "name": "Design Codex Core",
+    "github": "Megumin-Quince"
+  }
+}

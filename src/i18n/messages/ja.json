@@ -16,7 +16,9 @@
     "contribute": "コントリビュート",
     "github": "GitHub",
     "mainNavAria": "メインナビゲーション",
-    "switchLangAria": "表示言語を切り替え"
+    "switchLangAria": "表示言語を切り替え",
+    "pages": "ページ",
+    "components": "コンポーネント"
   },
   "categories": {
     "hardware": "ハードウェア・製品",
@@ -24,7 +26,10 @@
     "brand-editorial": "ブランド公式サイト",
     "creative-showcase": "キネティック・ショーケース",
     "enterprise": "エンタープライズ・B2B",
-    "developer-saas": "開発者向け SaaS"
+    "developer-saas": "開発者向け SaaS",
+    "progress": "進捗・ステッパー",
+    "loading": "ローディング",
+    "feedback": "フィードバック"
   },
   "hero": {
     "badge": "AI 向け厳選オープンソースデザイン標準",
@@ -56,7 +61,12 @@
     "copyPrompt": "プロンプトをコピー",
     "copied": "コピーしました",
     "verifiedLabel": "検証済み",
-    "paletteAria": "カラーパレット"
+    "paletteAria": "カラーパレット",
+    "kindAria": "ライブラリ種別で切替",
+    "kindPages": "フルページ標準",
+    "kindComponents": "UI コンポーネント",
+    "allItems": "すべて",
+    "copyQuickAria": "{name} の AI 仕様をコピー"
   },
   "workbench": {
     "backToGallery": "標準一覧へ戻る",
@@ -123,6 +133,11 @@
       "cursorTipBody": "Cursor、Claude Code、Antigravity に /specs URL を貼り付け、UI を構築する前に仕様を取得するよう指示します。",
       "urlTipTitle": "プロンプトパックを貼り付ける",
       "urlTipBody": "上の「AI プロンプトをコピー」をクリックし、末尾に自身のプロダクトや要件を一文追加してください。"
+    },
+    "backToComponents": "すべてのコンポーネント",
+    "kinds": {
+      "page": "フルページ標準",
+      "component": "UI コンポーネント"
     }
   },
   "contributing": {

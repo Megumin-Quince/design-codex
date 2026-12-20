@@ -124,28 +124,35 @@ ${snippetHtml}
 
 export function buildLlmsTxt(styles: StyleRecord[], siteUrl: string): string {
   const cleanUrl = siteUrl.replace(/\/+$/, "");
+  const pageStyles = styles.filter((s) => s.meta.kind !== "component");
+  const componentKits = styles.filter((s) => s.meta.kind === "component");
+  const formatEntry = (s: StyleRecord) =>
+    `- [${s.meta.name.en}](${cleanUrl}/specs/${s.meta.slug}): (${s.meta.category}, ${s.meta.colorScheme}) ${s.meta.tagline.en} — Tokens: ${cleanUrl}/specs/${s.meta.slug}/tokens.css | Live Demo: ${cleanUrl}/preview/${s.meta.slug}`;
+
   const lines = [
     "# Design Codex",
     "",
-    "> Open-source library of curated, machine-readable web design standards. Each standard pairs a live interactive human demo with a strict DESIGN.md specification, CSS custom property tokens, and a baseline HTML snippet.",
+    "> Open-source library of curated, machine-readable web design standards and high-frequency UI component kits. Each standard pairs a live interactive human demo with a strict DESIGN.md specification, CSS custom property tokens, and a baseline HTML snippet.",
     "",
     "## How AI Agents Should Use This Site",
     "",
-    "- Choose the standard below that best matches the user's product category and color scheme.",
+    "- Choose the full-page standard or component kit below that best matches the user's product category, interaction need, and color scheme.",
     "- Fetch the plain-text Markdown specification bundle at `/specs/<slug>` (or raw CSS variables at `/specs/<slug>/tokens.css`).",
     "- Follow the `Strict Anti-Patterns` section and `tokens.css` variables verbatim to avoid generic AI styling drift.",
     "",
-    "## Design Standards",
+    "## Full-Page Design Standards",
     "",
-    ...styles.map(
-      (s) =>
-        `- [${s.meta.name.en}](${cleanUrl}/specs/${s.meta.slug}): (${s.meta.category}, ${s.meta.colorScheme}) ${s.meta.tagline.en} — Tokens: ${cleanUrl}/specs/${s.meta.slug}/tokens.css | Live Demo: ${cleanUrl}/preview/${s.meta.slug}`
-    ),
+    ...pageStyles.map(formatEntry),
+    "",
+    "## High-Frequency UI Component Kits",
+    "",
+    ...componentKits.map(formatEntry),
     "",
     "## Human Gallery & Documentation",
     "",
-    `- [Interactive Gallery](${cleanUrl}/): Browse and preview all design standards with viewport switching.`,
-    `- [Contributing Guide](${cleanUrl}/contributing): Schema and curation guidelines for adding new standards.`,
+    `- [Full-Page Styles Gallery](${cleanUrl}/): Browse full-page design standards with viewport switching.`,
+    `- [UI Components Gallery](${cleanUrl}/#components): Browse high-frequency loading, progress, and feedback component kits.`,
+    `- [Contributing Guide](${cleanUrl}/contributing): Schema and curation guidelines for adding new standards or component kits.`,
   ];
 
   return `${lines.join("\n")}\n`;

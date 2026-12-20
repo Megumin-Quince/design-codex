@@ -16,7 +16,9 @@
     "contribute": "Contribuer",
     "github": "GitHub",
     "mainNavAria": "Navigation principale",
-    "switchLangAria": "Changer la langue de l'interface"
+    "switchLangAria": "Changer la langue de l'interface",
+    "pages": "Pages",
+    "components": "Composants"
   },
   "categories": {
     "hardware": "Matériel et produit",
@@ -24,7 +26,10 @@
     "brand-editorial": "Marque et site officiel",
     "creative-showcase": "Cinétique et vitrine",
     "enterprise": "Entreprise et B2B",
-    "developer-saas": "SaaS développeurs"
+    "developer-saas": "SaaS développeurs",
+    "progress": "Progression et étapes",
+    "loading": "Chargement et attente",
+    "feedback": "Retours et contrôles"
   },
   "hero": {
     "badge": "STANDARDS DE DESIGN OPEN SOURCE POUR L'IA",
@@ -56,7 +61,12 @@
     "copyPrompt": "Copier le prompt IA",
     "copied": "Copié",
     "verifiedLabel": "Testé",
-    "paletteAria": "Palette de couleurs"
+    "paletteAria": "Palette de couleurs",
+    "kindAria": "Filtrer par type de bibliothèque",
+    "kindPages": "Styles de page",
+    "kindComponents": "Composants UI",
+    "allItems": "Tous",
+    "copyQuickAria": "Copier le prompt IA pour {name}"
   },
   "workbench": {
     "backToGallery": "Tous les standards",
@@ -123,6 +133,11 @@
       "cursorTipBody": "Collez l'URL /specs dans Cursor, Claude Code ou Antigravity et demandez à l'agent de la lire avant de générer votre interface.",
       "urlTipTitle": "Copie du pack de prompt",
       "urlTipBody": "Cliquez sur « Copier le prompt IA » ci-dessus, puis ajoutez une phrase décrivant votre propre produit ou domaine."
+    },
+    "backToComponents": "Tous les composants",
+    "kinds": {
+      "page": "Style de page",
+      "component": "Kit de composants UI"
     }
   },
   "contributing": {

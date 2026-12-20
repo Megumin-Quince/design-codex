@@ -1,6 +1,7 @@
 {
   "slug": "dark-precision-saas",
   "version": "1.0.0",
+  "kind": "page",
   "name": {
     "en": "Precision Dark Developer SaaS",
     "zh-CN": "精密暗黑开发者 SaaS 风",

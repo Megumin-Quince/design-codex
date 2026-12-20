@@ -8,13 +8,19 @@ export type {
 } from "@/i18n/config";
 import type { LocalizedList, LocalizedText } from "@/i18n/config";
 
-export type StyleCategory =
+export type StandardKind = "page" | "component";
+
+export type PageCategory =
   | "hardware"
   | "product-app"
   | "brand-editorial"
   | "creative-showcase"
   | "enterprise"
   | "developer-saas";
+
+export type ComponentCategory = "progress" | "loading" | "feedback";
+
+export type StyleCategory = PageCategory | ComponentCategory;
 
 export type ColorSchemeMode = "light" | "dark";
 
@@ -26,6 +32,7 @@ export interface PaletteSwatch {
 export interface StyleMeta {
   slug: string;
   version: string;
+  kind: StandardKind;
   name: LocalizedText;
   tagline: LocalizedText;
   description: LocalizedText;

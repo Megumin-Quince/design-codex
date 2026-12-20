@@ -109,17 +109,22 @@ export function StyleWorkbench({
     <div className="mx-auto max-w-6xl px-4 pb-20 pt-8 sm:px-6">
       {/* Breadcrumb */}
       <LocalizedLink
-        href="/"
+        href={meta.kind === "component" ? "/#components" : "/"}
         className="inline-flex items-center gap-1.5 text-xs font-medium text-neutral-600 transition-colors hover:text-neutral-950"
       >
         <ArrowLeft className="h-3.5 w-3.5 rtl:rotate-180" aria-hidden="true" />
-        {t.workbench.backToGallery}
+        {meta.kind === "component"
+          ? t.workbench.backToComponents
+          : t.workbench.backToGallery}
       </LocalizedLink>
 
       {/* Header + Action Strip */}
       <div className="mt-5 flex flex-col gap-6 border-b border-neutral-200 pb-7 lg:flex-row lg:items-end lg:justify-between">
         <div className="max-w-2xl">
           <div className="flex flex-wrap items-center gap-2">
+            <span className="rounded-md bg-neutral-950 px-2 py-0.5 text-[11px] font-medium text-white">
+              {t.workbench.kinds[meta.kind]}
+            </span>
             <span className="rounded-md bg-neutral-100 px-2.5 py-0.5 text-xs font-medium text-neutral-800">
               {t.categories[meta.category]}
             </span>

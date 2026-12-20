@@ -1,0 +1,93 @@
+<!-- Baseline Reference: Liquid Glass Fluid Progress Bar -->
+<div class="pb-liquid-card">
+  <div class="pb-liquid-header">
+    <span class="pb-liquid-label">Asset Bundle Sync</span>
+    <span class="pb-liquid-meta">64%</span>
+  </div>
+  <div
+    class="pb-liquid-track"
+    role="progressbar"
+    aria-label="Asset bundle sync progress"
+    aria-valuemin="0"
+    aria-valuemax="100"
+    aria-valuenow="64"
+  >
+    <div class="pb-liquid-fill" style="width: 64%;">
+      <span class="pb-liquid-sheen" aria-hidden="true"></span>
+    </div>
+    <span class="pb-liquid-pill" style="left: 64%;">64%</span>
+  </div>
+</div>
+
+<style>
+  .pb-liquid-card {
+    max-width: 480px;
+    padding: 1.5rem;
+    border-radius: var(--radius-card, 20px);
+    background: var(--color-surface, #ffffff);
+    border: 1px solid var(--color-border, #e2e8f0);
+    box-shadow: var(--shadow-sheet, 0 12px 32px -20px rgba(15, 23, 42, 0.16));
+    font-family: var(--font-body, "Inter", system-ui, sans-serif);
+    color: var(--color-text, #0f172a);
+  }
+  .pb-liquid-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1.75rem;
+    font-size: 0.875rem;
+    font-weight: 600;
+  }
+  .pb-liquid-meta {
+    font-family: var(--font-mono, "JetBrains Mono", monospace);
+    font-variant-numeric: tabular-nums;
+    color: var(--color-accent, #0066ff);
+  }
+  .pb-liquid-track {
+    position: relative;
+    height: 14px;
+    border-radius: var(--radius-pill, 9999px);
+    background: rgba(15, 23, 42, 0.07);
+    box-shadow: inset 0 1px 2px rgba(15, 23, 42, 0.1), inset 0 -1px 0 rgba(255, 255, 255, 0.8);
+    backdrop-filter: blur(12px);
+  }
+  .pb-liquid-fill {
+    position: relative;
+    height: 100%;
+    border-radius: inherit;
+    overflow: hidden;
+    background: linear-gradient(90deg, var(--color-accent, #0066ff), var(--color-accent-cyan, #38bdf8));
+    box-shadow: 0 4px 14px -4px var(--color-accent-soft, rgba(0, 102, 255, 0.45)), inset 0 1px 0 rgba(255, 255, 255, 0.55);
+    transition: width var(--duration-fill, 420ms) var(--ease-progress, cubic-bezier(0.22, 1, 0.36, 1));
+  }
+  .pb-liquid-sheen {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(115deg, transparent 20%, rgba(255, 255, 255, 0.55) 50%, transparent 80%);
+    animation: pb-caustic var(--duration-shimmer, 1850ms) linear infinite;
+  }
+  .pb-liquid-pill {
+    position: absolute;
+    top: -30px;
+    transform: translateX(-50%);
+    padding: 2px 8px;
+    border-radius: var(--radius-pill, 9999px);
+    background: rgba(255, 255, 255, 0.92);
+    border: 1px solid var(--color-border, #e2e8f0);
+    font-family: var(--font-mono, "JetBrains Mono", monospace);
+    font-size: 0.7rem;
+    font-weight: 600;
+    font-variant-numeric: tabular-nums;
+    box-shadow: 0 4px 12px -4px rgba(15, 23, 42, 0.18);
+    transition: left var(--duration-fill, 420ms) var(--ease-progress, cubic-bezier(0.22, 1, 0.36, 1));
+  }
+  @keyframes pb-caustic {
+    from { transform: translateX(-120%); }
+    to { transform: translateX(120%); }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .pb-liquid-fill,
+    .pb-liquid-pill { transition-duration: 0.01ms; }
+    .pb-liquid-sheen { animation: none; opacity: 0; }
+  }
+</style>

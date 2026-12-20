@@ -16,7 +16,9 @@
     "contribute": "Contribute",
     "github": "GitHub",
     "mainNavAria": "Main navigation",
-    "switchLangAria": "Switch interface language"
+    "switchLangAria": "Switch interface language",
+    "pages": "Pages",
+    "components": "Components"
   },
   "categories": {
     "hardware": "Hardware & Product",
@@ -24,7 +26,10 @@
     "brand-editorial": "Brand & Official Site",
     "creative-showcase": "Kinetic & Showcase",
     "enterprise": "Enterprise & B2B",
-    "developer-saas": "Developer SaaS"
+    "developer-saas": "Developer SaaS",
+    "progress": "Progress & Steppers",
+    "loading": "Loading & Waiting",
+    "feedback": "Feedback & Controls"
   },
   "hero": {
     "badge": "CURATED OPEN-SOURCE DESIGN STANDARDS FOR AI",
@@ -56,7 +61,12 @@
     "copyPrompt": "Copy AI Prompt",
     "copied": "Copied",
     "verifiedLabel": "Tested",
-    "paletteAria": "Color palette"
+    "paletteAria": "Color palette",
+    "kindAria": "Browse by library type",
+    "kindPages": "Full-Page Styles",
+    "kindComponents": "UI Components",
+    "allItems": "All",
+    "copyQuickAria": "Copy AI prompt for {name}"
   },
   "workbench": {
     "backToGallery": "All Standards",
@@ -123,6 +133,11 @@
       "cursorTipBody": "Paste the /specs URL into Cursor, Claude Code, or Antigravity and ask the agent to fetch it before scaffolding your UI.",
       "urlTipTitle": "Prompt Bundle Copy",
       "urlTipBody": "Click 'Copy AI Prompt' above, then append one sentence describing your own product or business domain."
+    },
+    "backToComponents": "All UI Components",
+    "kinds": {
+      "page": "Full-Page Style",
+      "component": "UI Component Kit"
     }
   },
   "contributing": {

@@ -1,6 +1,7 @@
 {
   "slug": "hardware-minimal",
   "version": "1.0.0",
+  "kind": "page",
   "name": {
     "en": "Flagship Hardware Narrative",
     "zh-CN": "旗舰硬件极简叙事风",

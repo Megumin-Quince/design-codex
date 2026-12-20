@@ -1,0 +1,46 @@
+<!-- Tactile Micro-Controls: Swiss Neo-Brutalist Hard-Press Keycap -->
+<button class="tc-keycap" type="button">
+  <span>Deploy Now</span>
+  <kbd class="tc-kbd">↵</kbd>
+</button>
+
+<style>
+  .tc-keycap {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.6rem;
+    padding: 0.72rem 1.25rem;
+    font-family: var(--font-display, system-ui, sans-serif);
+    font-size: 0.92rem;
+    font-weight: 700;
+    color: var(--color-text, #111111);
+    background: var(--color-yellow, #ffd43b);
+    border: 2px solid var(--color-text, #111111);
+    border-radius: var(--radius-keycap, 8px);
+    box-shadow: var(--shadow-keycap, 4px 4px 0 #111111);
+    cursor: pointer;
+    transition: transform 80ms ease-out, box-shadow 80ms ease-out, background 120ms ease;
+  }
+  .tc-keycap:hover {
+    background: var(--color-yellow-hover, #fcc419);
+  }
+  .tc-keycap:active {
+    transform: translate(2px, 2px);
+    box-shadow: var(--shadow-keycap-active, 2px 2px 0 #111111);
+  }
+  .tc-keycap:focus-visible {
+    outline: 2px solid var(--color-accent, #0066ff);
+    outline-offset: 3px;
+  }
+  .tc-kbd {
+    font-family: var(--font-mono, monospace);
+    font-size: 0.75rem;
+    padding: 0.1rem 0.35rem;
+    border: 1.5px solid var(--color-text, #111111);
+    border-radius: 5px;
+    background: var(--color-surface, #ffffff);
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .tc-keycap { transition: none; }
+  }
+</style>

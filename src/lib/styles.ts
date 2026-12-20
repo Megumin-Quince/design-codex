@@ -119,7 +119,13 @@ export function getStyleBySlug(slug: string): StyleRecord | null {
     return null;
   }
 
-  const meta = JSON.parse(fs.readFileSync(metaPath, "utf8")) as StyleMeta;
+  const rawMeta = JSON.parse(
+    fs.readFileSync(metaPath, "utf8")
+  ) as Partial<StyleMeta> & Omit<StyleMeta, "kind">;
+  const meta: StyleMeta = {
+    ...rawMeta,
+    kind: rawMeta.kind === "component" ? "component" : "page",
+  };
   const designMd = fs.readFileSync(designPath, "utf8").trim();
   const tokensCss = fs.readFileSync(tokensPath, "utf8").trim();
   const snippetHtml = fs.readFileSync(snippetPath, "utf8").trim();

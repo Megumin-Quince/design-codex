@@ -31,7 +31,7 @@ export function SiteFooter({ styleSlugs }: { styleSlugs: string[] }) {
             <p className="text-xs font-semibold uppercase tracking-wider text-neutral-500">
               {t.footer.endpoints}
             </p>
-            <ul className="mt-3 grid grid-cols-1 gap-x-6 gap-y-2 text-xs text-neutral-600 sm:grid-cols-2">
+            <ul className="mt-3 grid grid-cols-1 gap-x-4 gap-y-1.5 text-xs text-neutral-600 sm:grid-cols-2 md:grid-cols-3">
               <li>
                 <a
                   href="/llms.txt"
@@ -64,7 +64,15 @@ export function SiteFooter({ styleSlugs }: { styleSlugs: string[] }) {
             <ul className="mt-3 space-y-2 text-xs text-neutral-600">
               <li>
                 <LocalizedLink href="/" className="hover:text-neutral-950">
-                  {t.nav.explore}
+                  {t.nav.pages}
+                </LocalizedLink>
+              </li>
+              <li>
+                <LocalizedLink
+                  href="/#components"
+                  className="hover:text-neutral-950"
+                >
+                  {t.nav.components}
                 </LocalizedLink>
               </li>
               <li>

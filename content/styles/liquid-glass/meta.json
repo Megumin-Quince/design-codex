@@ -1,6 +1,7 @@
 {
   "slug": "liquid-glass",
   "version": "1.0.0",
+  "kind": "page",
   "name": {
     "en": "Spatial Liquid Glass",
     "zh-CN": "流体液态玻璃风",

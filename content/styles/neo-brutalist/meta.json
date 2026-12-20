@@ -1,6 +1,7 @@
 {
   "slug": "neo-brutalist",
   "version": "1.0.0",
+  "kind": "page",
   "name": {
     "en": "Swiss Neo-Brutalist Pop",
     "zh-CN": "新野兽派高对比潮流风",

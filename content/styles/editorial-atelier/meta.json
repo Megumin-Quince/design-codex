@@ -1,6 +1,7 @@
 {
   "slug": "editorial-atelier",
   "version": "1.0.0",
+  "kind": "page",
   "name": {
     "en": "Editorial Brand Flagship",
     "zh-CN": "典雅杂志感品牌官网",
